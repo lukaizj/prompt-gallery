@@ -334,7 +334,7 @@ dialog[open]{animation:dialogIn .22s var(--ease)}
     <section class="facet-panel" id="facetPanel" hidden aria-label="性感写真标签筛选"></section>
 
     <div class="listbar">
-      <div class="results" id="results" aria-live="polite"></div>
+      <div class="results" id="results" aria-live="polite">正在加载作品…</div>
       <span class="listbar-line" aria-hidden="true"></span>
       <span class="listbar-note">按收录顺序 / BY SEQ</span>
     </div>
@@ -348,7 +348,7 @@ dialog[open]{animation:dialogIn .22s var(--ease)}
       <button type="button" id="reset">清空筛选</button>
     </div>
 
-    <div class="load-more-wrap"><button class="load-more" id="more" type="button">加载更多</button></div>
+    <div class="load-more-wrap"><button class="load-more" id="more" type="button" hidden>加载更多</button></div>
 
     <footer class="foot">
       <span>奇点造物所 · Prompt Gallery</span>
@@ -400,49 +400,13 @@ dialog[open]{animation:dialogIn .22s var(--ease)}
 'use strict';
 var W = Array.isArray(window.PG_WORKS) ? window.PG_WORKS : [];
 var CATS = Array.isArray(window.PG_CATEGORIES) ? window.PG_CATEGORIES : [];
+var promptCache = new Map();
+var promptPromises = new Map();
+var promptIndexState = 'idle';
+var promptIndexLastTry = 0;
 var PAGE_SIZE = 60;
 var SEXY_CATEGORY = '性感写真';
-var FACETS = [
-  {key:'scene', label:'场景', tags:[
-    {key:'bedroom', label:'卧室', terms:['卧室','寝室','bedroom']},
-    {key:'bathroom', label:'浴室', terms:['浴室','浴缸','卫生间','bathroom']},
-    {key:'street', label:'街头', terms:['街头','街拍','街道','巷弄','夜巷','street','urban']},
-    {key:'beach', label:'海滩 / 泳池', terms:['海滩','海边','沙滩','泳池','游泳池','水上乐园','pool','beach']},
-    {key:'night', label:'夜景', terms:['夜景','夜色','夜晚','深夜','夜店','夜雨','night']},
-    {key:'window', label:'窗边', terms:['窗边','窗前','落地窗','window']},
-    {key:'car', label:'车内', terms:['车内','副驾','车厢','car']},
-    {key:'rooftop', label:'天台 / 露台', terms:['天台','露台','屋顶','rooftop','terrace']}
-  ]},
-  {key:'outfit', label:'穿搭', tags:[
-    {key:'swimwear', label:'泳装 / 比基尼', terms:['泳装','比基尼','泳衣','swimsuit','bikini']},
-    {key:'lace', label:'蕾丝', terms:['蕾丝','lace']},
-    {key:'lingerie', label:'内衣', terms:['内衣','胸衣','bra','lingerie']},
-    {key:'stockings', label:'丝袜 / 网袜', terms:['丝袜','网袜','长筒袜','stockings','thigh-high']},
-    {key:'qipao', label:'旗袍', terms:['旗袍','qipao']},
-    {key:'maid', label:'女仆装', terms:['女仆','女仆装','maid']},
-    {key:'uniform', label:'制服', terms:['制服','校服','水手服','uniform']},
-    {key:'heels', label:'高跟鞋', terms:['高跟','高跟鞋','heels']}
-  ]},
-  {key:'style', label:'风格', tags:[
-    {key:'photo', label:'写实摄影', terms:['写实','摄影','照片','photo','photography','realistic']},
-    {key:'ccd', label:'CCD / 胶片', terms:['ccd','胶片','film','数码相机']},
-    {key:'anime', label:'二次元 / 动漫', terms:['动漫','二次元','插画','cosplay','cos']},
-    {key:'ancient', label:'古风', terms:['古风','汉服','仙侠','唐代','宋代','古装','和服']},
-    {key:'gothic', label:'哥特', terms:['哥特','暗黑','gothic']},
-    {key:'cyber', label:'赛博朋克', terms:['赛博','朋克','霓虹','cyberpunk']},
-    {key:'y2k', label:'Y2K', terms:['y2k','千禧']},
-    {key:'sport', label:'运动', terms:['运动','网球','羽毛球','篮球','健身','sport']}
-  ]},
-  {key:'composition', label:'构图', tags:[
-    {key:'selfie', label:'自拍', terms:['自拍','镜自拍','手机']},
-    {key:'closeup', label:'特写', terms:['特写','近景','close-up','close up']},
-    {key:'half', label:'半身', terms:['半身','上半身']},
-    {key:'full', label:'全身', terms:['全身','立像','全身像']},
-    {key:'sitting', label:'坐姿', terms:['坐姿','坐在','坐于','沙发']},
-    {key:'lying', label:'躺姿', terms:['躺','侧卧','仰卧','卧床','躺椅']},
-    {key:'standing', label:'站姿', terms:['站姿','站立','standing']}
-  ]}
-];
+var FACETS = [{"key":"scene","label":"场景","tags":[{"key":"bedroom","label":"卧室","terms":["卧室","寝室","bedroom"]},{"key":"bathroom","label":"浴室","terms":["浴室","浴缸","卫生间","bathroom"]},{"key":"street","label":"街头","terms":["街头","街拍","街道","巷弄","夜巷","street","urban"]},{"key":"beach","label":"海滩 / 泳池","terms":["海滩","海边","沙滩","泳池","游泳池","水上乐园","pool","beach"]},{"key":"night","label":"夜景","terms":["夜景","夜色","夜晚","深夜","夜店","夜雨","night"]},{"key":"window","label":"窗边","terms":["窗边","窗前","落地窗","window"]},{"key":"car","label":"车内","terms":["车内","副驾","车厢","car"]},{"key":"rooftop","label":"天台 / 露台","terms":["天台","露台","屋顶","rooftop","terrace"]}]},{"key":"outfit","label":"穿搭","tags":[{"key":"swimwear","label":"泳装 / 比基尼","terms":["泳装","比基尼","泳衣","swimsuit","bikini"]},{"key":"lace","label":"蕾丝","terms":["蕾丝","lace"]},{"key":"lingerie","label":"内衣","terms":["内衣","胸衣","bra","lingerie"]},{"key":"stockings","label":"丝袜 / 网袜","terms":["丝袜","网袜","长筒袜","stockings","thigh-high"]},{"key":"qipao","label":"旗袍","terms":["旗袍","qipao"]},{"key":"maid","label":"女仆装","terms":["女仆","女仆装","maid"]},{"key":"uniform","label":"制服","terms":["制服","校服","水手服","uniform"]},{"key":"heels","label":"高跟鞋","terms":["高跟","高跟鞋","heels"]}]},{"key":"style","label":"风格","tags":[{"key":"photo","label":"写实摄影","terms":["写实","摄影","照片","photo","photography","realistic"]},{"key":"ccd","label":"CCD / 胶片","terms":["ccd","胶片","film","数码相机"]},{"key":"anime","label":"二次元 / 动漫","terms":["动漫","二次元","插画","cosplay","cos"]},{"key":"ancient","label":"古风","terms":["古风","汉服","仙侠","唐代","宋代","古装","和服"]},{"key":"gothic","label":"哥特","terms":["哥特","暗黑","gothic"]},{"key":"cyber","label":"赛博朋克","terms":["赛博","朋克","霓虹","cyberpunk"]},{"key":"y2k","label":"Y2K","terms":["y2k","千禧"]},{"key":"sport","label":"运动","terms":["运动","网球","羽毛球","篮球","健身","sport"]}]},{"key":"composition","label":"构图","tags":[{"key":"selfie","label":"自拍","terms":["自拍","镜自拍","手机"]},{"key":"closeup","label":"特写","terms":["特写","近景","close-up","close up"]},{"key":"half","label":"半身","terms":["半身","上半身"]},{"key":"full","label":"全身","terms":["全身","立像","全身像"]},{"key":"sitting","label":"坐姿","terms":["坐姿","坐在","坐于","沙发"]},{"key":"lying","label":"躺姿","terms":["躺","侧卧","仰卧","卧床","躺椅"]},{"key":"standing","label":"站姿","terms":["站姿","站立","standing"]}]}];
 var byId = function(id){ return document.getElementById(id); };
 var grid = byId('grid'), catsEl = byId('cats'), subEl = byId('sub'), qEl = byId('q'), qclearEl = byId('qclear');
 var facetPanel = byId('facetPanel'), resultsEl = byId('results'), emptyEl = byId('empty'), moreEl = byId('more');
@@ -453,8 +417,22 @@ var vprev = byId('vprev'), vnext = byId('vnext'), vcount = byId('vcount'), vfilm
 var vno = byId('vno'), vcat = byId('vcat'), vchars = byId('vchars');
 var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-var tagCache = new WeakMap();
+if (!W.length) {
+  resultsEl.textContent = '数据加载失败，请检查网络后刷新重试';
+  moreEl.hidden = true;
+  emptyEl.hidden = false;
+  emptyEl.replaceChildren();
+  var errGlyph = document.createElement('div'); errGlyph.className = 'glyph'; errGlyph.setAttribute('aria-hidden', 'true'); errGlyph.textContent = '!';
+  var errTitle = document.createElement('p'); errTitle.textContent = '作品索引加载失败';
+  var errHint = document.createElement('p'); errHint.className = 'hint'; errHint.textContent = '请检查网络连接，或稍后刷新页面重试。';
+  var errBtn = document.createElement('button'); errBtn.type = 'button'; errBtn.textContent = '重新加载';
+  errBtn.addEventListener('click', function(){ window.location.reload(); });
+  emptyEl.append(errGlyph, errTitle, errHint, errBtn);
+  return;
+}
+
 var searchCache = new WeakMap();
+var noteEl = document.querySelector('.listbar-note');
 var state = {cat:'', sub:'', q:'', tags:new Set(), visibleCount:PAGE_SIZE};
 var filteredWorks = [];
 var renderedCount = 0;
@@ -481,28 +459,42 @@ function imageEntries(work){
   }
   return entries;
 }
+function promptOf(work){
+  if (!work || !work.hasPrompt) return '';
+  if (window.PG_PROMPTS && Object.prototype.hasOwnProperty.call(window.PG_PROMPTS, work.id)) return window.PG_PROMPTS[work.id];
+  if (promptCache.has(work.id)) return promptCache.get(work.id);
+  return '';
+}
+function ensurePrompt(work){
+  if (!work || !work.hasPrompt) return Promise.resolve('');
+  var have = promptOf(work);
+  if (have !== '') return Promise.resolve(have);
+  if (promptPromises.has(work.id)) return promptPromises.get(work.id);
+  var p = fetch('../items/' + encodeURIComponent(work.id) + '.txt').then(function(res){
+    if (!res.ok) throw new Error('HTTP ' + res.status);
+    return res.text();
+  }).then(function(text){
+    var prompt = text.replace(/\n$/, '');
+    promptCache.set(work.id, prompt);
+    promptPromises.delete(work.id);
+    return prompt;
+  }).catch(function(error){
+    promptPromises.delete(work.id);
+    throw error;
+  });
+  promptPromises.set(work.id, p);
+  return p;
+}
 function workText(work){
   var value = searchCache.get(work);
   if (value === undefined) {
-    value = [work.title, work.prompt, work.category, work.subcategory].filter(Boolean).join(' ').toLocaleLowerCase();
+    value = [work.title, work.category, work.subcategory, work.hasPrompt ? promptOf(work) : ''].filter(Boolean).join(' ').toLocaleLowerCase();
     searchCache.set(work, value);
   }
   return value;
 }
 function tagsFor(work){
-  var value = tagCache.get(work);
-  if (value) return value;
-  var text = workText(work);
-  value = new Set();
-  for (var f = 0; f < FACETS.length; f++) {
-    var facet = FACETS[f];
-    for (var t = 0; t < facet.tags.length; t++) {
-      var tag = facet.tags[t];
-      if (tag.terms.some(function(term){ return text.includes(term.toLocaleLowerCase()); })) value.add(facet.key + ':' + tag.key);
-    }
-  }
-  tagCache.set(work, value);
-  return value;
+  return new Set(Array.isArray(work.facets) ? work.facets : []);
 }
 function selectedInFacet(facetKey){
   var out = [];
@@ -642,13 +634,40 @@ function legacyCopy(text){
     return ok;
   } catch (error) { return false; }
 }
+function updateListNote(){
+  if (!noteEl) return;
+  if (state.q.trim() && promptIndexState === 'loading') noteEl.textContent = '正在加载提示词索引…';
+  else if (state.q.trim() && promptIndexState === 'error') noteEl.textContent = '提示词索引加载失败，仅匹配标题/分类';
+  else noteEl.textContent = '按收录顺序 / BY SEQ';
+}
+function loadPromptIndex(){
+  if (promptIndexState === 'loading' || promptIndexState === 'ready') return;
+  if (promptIndexState === 'error' && Date.now() - promptIndexLastTry < 8000) return;
+  promptIndexState = 'loading'; promptIndexLastTry = Date.now(); updateListNote();
+  var script = document.createElement('script');
+  script.src = 'prompts.js'; script.async = true;
+  script.onload = function(){
+    if (!window.PG_PROMPTS) { promptIndexState = 'error'; updateListNote(); return; }
+    promptIndexState = 'ready'; searchCache = new WeakMap(); updateListNote();
+    if (state.q.trim()) applyFilters();
+  };
+  script.onerror = function(){ promptIndexState = 'error'; updateListNote(); };
+  document.head.appendChild(script);
+}
 function quickCopy(work, button){
-  copyText(work.prompt || '').then(function(ok){
-    if (ok) {
-      button.textContent = '已复制'; button.classList.add('is-done');
+  if (!work.hasPrompt || button.dataset.busy === '1') return;
+  button.dataset.busy = '1';
+  if (!promptOf(work)) button.textContent = '读取中…';
+  ensurePrompt(work).then(function(prompt){
+    return copyText(prompt).then(function(ok){
+      button.dataset.busy = '0';
+      if (!ok) { button.textContent = '失败'; showToast('复制失败，请打开后手动复制'); }
+      else { button.textContent = '已复制'; button.classList.add('is-done'); showToast('提示词已复制'); }
       window.setTimeout(function(){ button.textContent = '复制'; button.classList.remove('is-done'); }, 1300);
-      showToast('提示词已复制');
-    } else showToast('复制失败，请打开后手动复制');
+    });
+  }).catch(function(){
+    button.dataset.busy = '0'; button.textContent = '复制';
+    showToast('提示词加载失败，请稍后重试');
   });
 }
 function cardFor(work){
@@ -669,9 +688,11 @@ function cardFor(work){
   var extraCount = Array.isArray(work.extraImages) ? work.extraImages.length : 0;
   if (extraCount) { var multi = document.createElement('span'); multi.className = 'multi'; multi.textContent = '+' + extraCount + ' 图'; badges.appendChild(multi); }
   media.appendChild(badges);
-  var peek = document.createElement('span'); peek.className = 'peek';
-  peek.textContent = String(work.prompt || '').replace(/\s+/g, ' ').slice(0, 140);
-  media.appendChild(peek);
+  if (work.excerpt) {
+    var peek = document.createElement('span'); peek.className = 'peek';
+    peek.textContent = work.excerpt;
+    media.appendChild(peek);
+  }
   img.addEventListener('load', function(){ media.classList.add('is-loaded'); }, {once:true});
   img.addEventListener('error', function(){ media.classList.add('is-loaded'); img.alt = '缩略图暂不可用'; }, {once:true});
   if (img.complete && img.naturalWidth) media.classList.add('is-loaded');
@@ -683,7 +704,7 @@ function cardFor(work){
   openBtn.appendChild(caption);
   openBtn.addEventListener('click', function(){ openViewer(work, openBtn); });
   article.appendChild(openBtn);
-  if (work.prompt && work.prompt.trim()) {
+  if (work.hasPrompt) {
     var qc = document.createElement('button');
     qc.type = 'button'; qc.className = 'quick-copy'; qc.textContent = '复制';
     qc.title = '复制这条提示词';
@@ -705,6 +726,7 @@ function renderGrid(reset){
   moreEl.hidden = renderedCount >= filteredWorks.length;
   moreEl.textContent = moreEl.hidden ? '' : '加载更多 · 还有 ' + formatCount(filteredWorks.length - renderedCount) + ' 条 ↓';
   randomEl.disabled = filteredWorks.length === 0;
+  updateListNote();
 }
 function syncUrl(){
   var url = new URL(window.location.href);
@@ -788,8 +810,32 @@ function openViewer(work, trigger){
   vno.textContent = 'No. ' + String(work.seq).padStart(3, '0');
   vcat.textContent = [work.category, work.subcategory].filter(Boolean).join(' / ');
   vmeta.replaceChildren();
-  vchars.textContent = work.prompt ? work.prompt.length + ' 字' : '';
-  vprompt.textContent = work.prompt || '(无提示词)';
+  window.clearTimeout(copyTimer);
+  vcopy.classList.remove('is-ok'); vcopy.dataset.busy = '0';
+  if (!work.hasPrompt) {
+    vchars.textContent = '';
+    vprompt.textContent = '(无提示词)';
+    vcopy.disabled = true; vcopy.textContent = '无提示词';
+  } else {
+    var cachedPrompt = promptOf(work);
+    vchars.textContent = work.promptLen ? work.promptLen + ' 字' : '';
+    if (cachedPrompt) {
+      vprompt.textContent = cachedPrompt;
+      vcopy.disabled = false; vcopy.textContent = '复制提示词';
+    } else {
+      vprompt.textContent = '提示词加载中…';
+      vcopy.disabled = true; vcopy.textContent = '读取中…';
+      ensurePrompt(work).then(function(prompt){
+        if (currentWork !== work) return;
+        vprompt.textContent = prompt || '(无提示词)';
+        vcopy.disabled = false; vcopy.textContent = '复制提示词';
+      }).catch(function(){
+        if (currentWork !== work) return;
+        vprompt.textContent = '提示词加载失败，请点击「重试」';
+        vcopy.disabled = false; vcopy.textContent = '重试';
+      });
+    }
+  }
   addMeta('分类', work.category);
   addMeta('小类', work.subcategory);
   addMeta('画幅', work.width && work.height ? work.width + ' × ' + work.height : '');
@@ -798,8 +844,6 @@ function openViewer(work, trigger){
   if (work.date) addMeta('日期', work.date);
   if (work.likes !== undefined) addMeta('热度', '♥ ' + formatCount(work.likes));
   addMeta('图数', currentImages.length + ' 张');
-  window.clearTimeout(copyTimer);
-  vcopy.textContent = '复制提示词'; vcopy.classList.remove('is-ok');
   buildFilm();
   setViewerImage(0);
   dlg.showModal();
@@ -808,11 +852,27 @@ function openViewer(work, trigger){
 function closeViewer(){ if (dlg.open) dlg.close(); }
 function copyPrompt(){
   if (!currentWork) return;
-  copyText(currentWork.prompt || '').then(function(ok){
+  var work = currentWork;
+  if (!work.hasPrompt) { showToast('这条没有提示词'); return; }
+  if (vcopy.dataset.busy === '1') return;
+  vcopy.dataset.busy = '1';
+  if (!promptOf(work)) { vcopy.disabled = true; vcopy.textContent = '读取中…'; }
+  ensurePrompt(work).then(function(prompt){
+    if (currentWork !== work) return null;
+    vprompt.textContent = prompt || '(无提示词)';
+    vcopy.disabled = false;
+    return copyText(prompt);
+  }).then(function(ok){
+    vcopy.dataset.busy = '0';
+    if (ok === null) return;
     if (ok) { vcopy.textContent = '已复制 ✓'; vcopy.classList.add('is-ok'); showToast('提示词已复制'); }
-    else vcopy.textContent = '复制失败';
+    else { vcopy.textContent = '复制失败'; }
     window.clearTimeout(copyTimer);
     copyTimer = window.setTimeout(function(){ vcopy.textContent = '复制提示词'; vcopy.classList.remove('is-ok'); }, 1600);
+  }).catch(function(){
+    vcopy.dataset.busy = '0'; vcopy.disabled = false; vcopy.textContent = '重试';
+    if (currentWork === work) vprompt.textContent = '提示词加载失败，请点击「重试」';
+    showToast('提示词加载失败，请稍后重试');
   });
 }
 function isTypingTarget(target){
@@ -827,6 +887,7 @@ qclearEl.hidden = !state.q;
 renderCategories();
 fillSubs();
 applyFilters();
+if (state.q.trim()) loadPromptIndex();
 
 catsEl.addEventListener('click', function(event){
   var button = event.target.closest('button[data-cat]');
@@ -844,10 +905,13 @@ facetPanel.addEventListener('click', function(event){
   if (state.tags.has(key)) state.tags.delete(key); else state.tags.add(key);
   syncUrl(); applyFilters();
 });
+qEl.addEventListener('focus', function(){ loadPromptIndex(); });
 qEl.addEventListener('input', function(){
   state.q = qEl.value;
   qclearEl.hidden = !qEl.value;
   syncUrl();
+  loadPromptIndex();
+  updateListNote();
   window.clearTimeout(searchTimer);
   searchTimer = window.setTimeout(applyFilters, 120);
 });

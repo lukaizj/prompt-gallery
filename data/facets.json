@@ -1,0 +1,343 @@
+[
+ {
+  "key": "scene",
+  "label": "场景",
+  "tags": [
+   {
+    "key": "bedroom",
+    "label": "卧室",
+    "terms": [
+     "卧室",
+     "寝室",
+     "bedroom"
+    ]
+   },
+   {
+    "key": "bathroom",
+    "label": "浴室",
+    "terms": [
+     "浴室",
+     "浴缸",
+     "卫生间",
+     "bathroom"
+    ]
+   },
+   {
+    "key": "street",
+    "label": "街头",
+    "terms": [
+     "街头",
+     "街拍",
+     "街道",
+     "巷弄",
+     "夜巷",
+     "street",
+     "urban"
+    ]
+   },
+   {
+    "key": "beach",
+    "label": "海滩 / 泳池",
+    "terms": [
+     "海滩",
+     "海边",
+     "沙滩",
+     "泳池",
+     "游泳池",
+     "水上乐园",
+     "pool",
+     "beach"
+    ]
+   },
+   {
+    "key": "night",
+    "label": "夜景",
+    "terms": [
+     "夜景",
+     "夜色",
+     "夜晚",
+     "深夜",
+     "夜店",
+     "夜雨",
+     "night"
+    ]
+   },
+   {
+    "key": "window",
+    "label": "窗边",
+    "terms": [
+     "窗边",
+     "窗前",
+     "落地窗",
+     "window"
+    ]
+   },
+   {
+    "key": "car",
+    "label": "车内",
+    "terms": [
+     "车内",
+     "副驾",
+     "车厢",
+     "car"
+    ]
+   },
+   {
+    "key": "rooftop",
+    "label": "天台 / 露台",
+    "terms": [
+     "天台",
+     "露台",
+     "屋顶",
+     "rooftop",
+     "terrace"
+    ]
+   }
+  ]
+ },
+ {
+  "key": "outfit",
+  "label": "穿搭",
+  "tags": [
+   {
+    "key": "swimwear",
+    "label": "泳装 / 比基尼",
+    "terms": [
+     "泳装",
+     "比基尼",
+     "泳衣",
+     "swimsuit",
+     "bikini"
+    ]
+   },
+   {
+    "key": "lace",
+    "label": "蕾丝",
+    "terms": [
+     "蕾丝",
+     "lace"
+    ]
+   },
+   {
+    "key": "lingerie",
+    "label": "内衣",
+    "terms": [
+     "内衣",
+     "胸衣",
+     "bra",
+     "lingerie"
+    ]
+   },
+   {
+    "key": "stockings",
+    "label": "丝袜 / 网袜",
+    "terms": [
+     "丝袜",
+     "网袜",
+     "长筒袜",
+     "stockings",
+     "thigh-high"
+    ]
+   },
+   {
+    "key": "qipao",
+    "label": "旗袍",
+    "terms": [
+     "旗袍",
+     "qipao"
+    ]
+   },
+   {
+    "key": "maid",
+    "label": "女仆装",
+    "terms": [
+     "女仆",
+     "女仆装",
+     "maid"
+    ]
+   },
+   {
+    "key": "uniform",
+    "label": "制服",
+    "terms": [
+     "制服",
+     "校服",
+     "水手服",
+     "uniform"
+    ]
+   },
+   {
+    "key": "heels",
+    "label": "高跟鞋",
+    "terms": [
+     "高跟",
+     "高跟鞋",
+     "heels"
+    ]
+   }
+  ]
+ },
+ {
+  "key": "style",
+  "label": "风格",
+  "tags": [
+   {
+    "key": "photo",
+    "label": "写实摄影",
+    "terms": [
+     "写实",
+     "摄影",
+     "照片",
+     "photo",
+     "photography",
+     "realistic"
+    ]
+   },
+   {
+    "key": "ccd",
+    "label": "CCD / 胶片",
+    "terms": [
+     "ccd",
+     "胶片",
+     "film",
+     "数码相机"
+    ]
+   },
+   {
+    "key": "anime",
+    "label": "二次元 / 动漫",
+    "terms": [
+     "动漫",
+     "二次元",
+     "插画",
+     "cosplay",
+     "cos"
+    ]
+   },
+   {
+    "key": "ancient",
+    "label": "古风",
+    "terms": [
+     "古风",
+     "汉服",
+     "仙侠",
+     "唐代",
+     "宋代",
+     "古装",
+     "和服"
+    ]
+   },
+   {
+    "key": "gothic",
+    "label": "哥特",
+    "terms": [
+     "哥特",
+     "暗黑",
+     "gothic"
+    ]
+   },
+   {
+    "key": "cyber",
+    "label": "赛博朋克",
+    "terms": [
+     "赛博",
+     "朋克",
+     "霓虹",
+     "cyberpunk"
+    ]
+   },
+   {
+    "key": "y2k",
+    "label": "Y2K",
+    "terms": [
+     "y2k",
+     "千禧"
+    ]
+   },
+   {
+    "key": "sport",
+    "label": "运动",
+    "terms": [
+     "运动",
+     "网球",
+     "羽毛球",
+     "篮球",
+     "健身",
+     "sport"
+    ]
+   }
+  ]
+ },
+ {
+  "key": "composition",
+  "label": "构图",
+  "tags": [
+   {
+    "key": "selfie",
+    "label": "自拍",
+    "terms": [
+     "自拍",
+     "镜自拍",
+     "手机"
+    ]
+   },
+   {
+    "key": "closeup",
+    "label": "特写",
+    "terms": [
+     "特写",
+     "近景",
+     "close-up",
+     "close up"
+    ]
+   },
+   {
+    "key": "half",
+    "label": "半身",
+    "terms": [
+     "半身",
+     "上半身"
+    ]
+   },
+   {
+    "key": "full",
+    "label": "全身",
+    "terms": [
+     "全身",
+     "立像",
+     "全身像"
+    ]
+   },
+   {
+    "key": "sitting",
+    "label": "坐姿",
+    "terms": [
+     "坐姿",
+     "坐在",
+     "坐于",
+     "沙发"
+    ]
+   },
+   {
+    "key": "lying",
+    "label": "躺姿",
+    "terms": [
+     "躺",
+     "侧卧",
+     "仰卧",
+     "卧床",
+     "躺椅"
+    ]
+   },
+   {
+    "key": "standing",
+    "label": "站姿",
+    "terms": [
+     "站姿",
+     "站立",
+     "standing"
+    ]
+   }
+  ]
+ }
+]
