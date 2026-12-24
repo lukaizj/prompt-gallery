@@ -1,10 +1,12 @@
 #!/usr/bin/env node
 /**
  * 生成统一静态画廊 site/：
- *   site/index.html  页面（分类索引、标签、搜索、随机翻牌、多图详情）
- *   site/works.js    window.PG_WORKS + window.PG_CATEGORIES
+ *   site/index.html        页面（分类索引、标签、搜索、随机翻牌、多图详情）
+ *   site/works.js          紧凑编码的索引（启动时还原为 window.PG_WORKS / PG_CATEGORIES / PG_PROMPT_SHARDS）
+ *   site/prompts/<slug>.json 按分类分片的提示词 JSON（搜索时并发按需拉取）
+ *   data/by-category/*.json  按分类拆分的完整数据
  *
- * 数据：data/works.json、data/categories.json
+ * 数据：data/works.json、data/categories.json、data/facets.json
  */
 const fs = require('fs');
 const path = require('path');
@@ -14,33 +16,72 @@ const works = require(path.join(ROOT, 'data', 'works.json'));
 const cats = require(path.join(ROOT, 'data', 'categories.json'));
 const facets = require(path.join(ROOT, 'data', 'facets.json'));
 const SEXY_CATEGORY = '性感写真';
+const RELEASE_TAG = 'originals-2026-12-24';
 
-// 轻量索引：不带完整 prompt 正文，首屏只下载这一份
-const slim = works.map((w) => {
-  const hasPrompt = !!(w.prompt && w.prompt.trim());
-  const o = {
-    id: w.id, seq: w.seq, title: w.title, category: w.category, subcategory: w.subcategory,
-    width: w.width, height: w.height, image: w.image, thumb: w.thumb,
-    hasPrompt, promptLen: w.prompt ? w.prompt.length : 0,
-  };
-  if (w.extraImages && w.extraImages.length) o.extraImages = w.extraImages;
-  if (w.model) o.model = w.model;
-  if (w.date) o.date = w.date;
-  if (w.likes !== undefined) o.likes = w.likes;
-  const excerpt = String(w.prompt || '').replace(/\s+/g, ' ').trim().slice(0, 60);
-  if (excerpt) o.excerpt = excerpt;
-  if (w.category === SEXY_CATEGORY) {
-    const text = [w.title, w.prompt, w.category, w.subcategory].filter(Boolean).join(' ').toLocaleLowerCase();
-    const keys = [];
-    for (const facet of facets) for (const tag of facet.tags) if (tag.terms.some((term) => text.includes(term.toLocaleLowerCase()))) keys.push(facet.key + ':' + tag.key);
-    o.facets = keys;
-  }
-  return o;
-});
 const CAT_SLUG = {
   '人像写真':'portrait', '动漫二次元':'anime', '海报设计':'poster', '性感写真':'sexy', '随手拍':'snapshot',
   '插画艺术':'illustration', '其他':'other', '产品电商':'product', '车辆机械':'vehicle', '游戏':'game', '建筑空间':'architecture'
 };
+
+// 字典压缩表：消除重复字符串与可推导路径，大幅减小 site/works.js 体积
+const dictIndex = (list, map, val) => {
+  if (!val) return -1;
+  let idx = map.get(val);
+  if (idx === undefined) { idx = list.length; list.push(val); map.set(val, idx); }
+  return idx;
+};
+const catList = cats.categories.map((c) => c.name);
+const catMap = new Map(catList.map((name, i) => [name, i]));
+const subList = [], subMap = new Map();
+const modelList = [], modelMap = new Map();
+const imgExtList = [], imgExtMap = new Map();
+const thumbExtList = [], thumbExtMap = new Map();
+const facetKeyList = [], facetKeyMap = new Map();
+
+const compactRows = works.map((w) => {
+  const promptStr = String(w.prompt || '');
+  const hasPrompt = !!promptStr.trim();
+  const promptLen = hasPrompt ? promptStr.length : 0;
+  const excerpt = hasPrompt ? promptStr.replace(/\s+/g, ' ').trim().slice(0, 60) : '';
+  const imgExt = w.image.startsWith('images/' + w.id + '.') ? w.image.slice(('images/' + w.id).length) : w.image;
+  const thumbExt = w.thumb.startsWith('images/thumbs/' + w.id + '.') ? w.thumb.slice(('images/thumbs/' + w.id).length) : w.thumb;
+  const extras = Array.isArray(w.extraImages) && w.extraImages.length
+    ? w.extraImages.map((e) => (e.startsWith('images/extra/') ? e.slice('images/extra/'.length) : e))
+    : null;
+  let facetIdxs = null;
+  if (w.category === SEXY_CATEGORY) {
+    const text = [w.title, w.prompt, w.category, w.subcategory].filter(Boolean).join(' ').toLocaleLowerCase();
+    const keys = [];
+    for (const facet of facets) {
+      for (const tag of facet.tags) {
+        if (tag.terms.some((term) => text.includes(term.toLocaleLowerCase()))) {
+          keys.push(dictIndex(facetKeyList, facetKeyMap, facet.key + ':' + tag.key));
+        }
+      }
+    }
+    if (keys.length) facetIdxs = keys;
+  }
+  const row = [
+    w.id,
+    w.title || '',
+    dictIndex(catList, catMap, w.category),
+    dictIndex(subList, subMap, w.subcategory),
+    w.width || 0,
+    w.height || 0,
+    dictIndex(imgExtList, imgExtMap, imgExt),
+    dictIndex(thumbExtList, thumbExtMap, thumbExt),
+    promptLen,
+    excerpt || null,
+    w.model ? dictIndex(modelList, modelMap, w.model) : null,
+    w.date || null,
+    w.likes !== undefined ? w.likes : null,
+    extras,
+    facetIdxs,
+  ];
+  while (row.length > 9 && row[row.length - 1] === null) row.pop();
+  return row;
+});
+
 const SHARD_MAX = 800;
 const promptsDir = path.join(ROOT, 'site', 'prompts');
 fs.rmSync(promptsDir, { recursive: true, force: true });
@@ -54,7 +95,7 @@ for (const c of cats.categories) {
     const slug = parts > 1 ? CAT_SLUG[c.name] + '-' + (i + 1) : CAT_SLUG[c.name];
     const map = {};
     for (const w of part) map[w.id] = w.prompt;
-    fs.writeFileSync(path.join(promptsDir, slug + '.js'), 'Object.assign(window.PG_PROMPTS = window.PG_PROMPTS || {}, ' + JSON.stringify(map) + ');\n');
+    fs.writeFileSync(path.join(promptsDir, slug + '.json'), JSON.stringify(map) + '\n');
     shards.push({ slug, cat: c.name, count: part.length });
   }
 }
@@ -74,20 +115,49 @@ for (const c of cats.categories) {
 }
 fs.writeFileSync(path.join(byCatDir, 'index.json'), JSON.stringify(catIndex, null, 1) + '\n');
 
-fs.writeFileSync(
-  path.join(ROOT, 'site', 'works.js'),
-  'window.PG_WORKS = ' + JSON.stringify(slim) + ';\nwindow.PG_CATEGORIES = ' + JSON.stringify(cats.categories) + ';\nwindow.PG_PROMPT_SHARDS = ' + JSON.stringify(shards) + ';\n'
-);
+const packed = {
+  c: catList,
+  s: subList,
+  m: modelList,
+  ie: imgExtList,
+  te: thumbExtList,
+  f: facetKeyList,
+  r: compactRows,
+};
+const worksJs =
+  '(function(d){\n' +
+  'var c=d.c,s=d.s,m=d.m,ie=d.ie,te=d.te,fk=d.f,r=d.r,out=new Array(r.length);\n' +
+  'for(var i=0;i<r.length;i++){\n' +
+  'var x=r[i],id=x[0],ix=ie[x[6]],tx=te[x[7]],pl=x[8];\n' +
+  'var o={id:id,seq:i+1,title:x[1],category:c[x[2]]||"",subcategory:s[x[3]]||"",width:x[4],height:x[5],' +
+  'image:ix[0]==="."?"images/"+id+ix:ix,thumb:tx[0]==="."?"images/thumbs/"+id+tx:tx,hasPrompt:pl>0,promptLen:pl};\n' +
+  'if(x[9])o.excerpt=x[9];\n' +
+  'if(x[10]!=null)o.model=m[x[10]];\n' +
+  'if(x[11])o.date=x[11];\n' +
+  'if(x[12]!=null)o.likes=x[12];\n' +
+  'if(x[13]){var ex=x[13],ea=new Array(ex.length);for(var j=0;j<ex.length;j++)ea[j]=ex[j].indexOf("/")>=0?ex[j]:"images/extra/"+ex[j];o.extraImages=ea;}\n' +
+  'if(x[14]){var fi=x[14],fa=new Array(fi.length);for(var k=0;k<fi.length;k++)fa[k]=fk[fi[k]];o.facets=fa;}\n' +
+  'out[i]=o;\n' +
+  '}\n' +
+  'window.PG_WORKS=out;\n' +
+  '})(' + JSON.stringify(packed) + ');\n' +
+  'window.PG_CATEGORIES=' + JSON.stringify(cats.categories) + ';\n' +
+  'window.PG_PROMPT_SHARDS=' + JSON.stringify(shards) + ';\n';
+
+fs.writeFileSync(path.join(ROOT, 'site', 'works.js'), worksJs);
+
+const totalFormatted = works.length.toLocaleString('en-US');
 
 let html = String.raw`<!doctype html>
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="奇点造物所 Prompt Gallery · 7,531 张 AI 图像与可复制提示词合集，支持分类、标签、搜索和随机翻牌。">
+<meta name="description" content="奇点造物所 Prompt Gallery · __PG_TOTAL__ 张 AI 图像与可复制提示词合集，支持分类、标签、搜索和随机翻牌。">
 <meta name="theme-color" content="#0d0c0b">
 <title>Prompt Gallery · 奇点造物所</title>
 <link rel="icon" href="../assets/singularity-mark.png" type="image/png">
+<link rel="preload" href="works.js" as="script">
 <style>
 :root{
   --bg: oklch(0.145 0.006 75);
@@ -209,8 +279,9 @@ select:hover{border-color:var(--line-2)}
 .listbar-line{flex:1;height:1px;background:var(--line-soft)}
 .listbar-note{font:10px/1 var(--mono);letter-spacing:.14em;color:var(--fg-3);white-space:nowrap}
 
-.grid{column-width:250px;column-gap:16px;padding:0 0 6px}
-.work{position:relative;break-inside:avoid;-webkit-column-break-inside:avoid;page-break-inside:avoid;margin:0 0 24px}
+.grid{display:flex;align-items:flex-start;gap:16px;padding:0 0 6px}
+.grid-col{flex:1 1 0;min-width:0;display:flex;flex-direction:column;gap:24px}
+.work{position:relative;margin:0}
 .work-open{display:block;width:100%;padding:0;border:0;background:none;color:inherit;text-align:left;cursor:zoom-in}
 .media{position:relative;display:block;width:100%;overflow:hidden;border-radius:10px;background:var(--surface);isolation:isolate}
 .media img{position:relative;z-index:1;display:block;width:100%;height:100%;object-fit:cover;transition:transform .65s var(--ease)}
@@ -260,7 +331,8 @@ dialog[open]{animation:dialogIn .22s var(--ease)}
 .viewer{display:grid;grid-template-columns:minmax(0,1fr) 400px;height:min(88vh,920px);min-height:0}
 .stage{position:relative;display:flex;align-items:center;justify-content:center;min-width:0;min-height:0;overflow:hidden;background:#050505}
 .stage-img{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;padding:46px 54px 78px}
-.stage-img img{max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain}
+.stage-img img{max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain;transition:opacity .16s var(--ease)}
+.stage-img img.is-loading{opacity:.25}
 .stage-top{position:absolute;left:16px;right:16px;top:14px;z-index:3;display:flex;justify-content:space-between;align-items:center;pointer-events:none}
 .stage-top .mono{font:10.5px/1 var(--mono);letter-spacing:.1em;color:rgba(255,255,255,.78)}
 .iconbtn{width:32px;height:32px;display:inline-flex;align-items:center;justify-content:center;padding:0;border:1px solid rgba(255,255,255,.22);border-radius:50%;background:rgba(8,8,8,.55);color:#fff;font-size:18px;line-height:1;pointer-events:auto;transition:border-color .18s,color .18s}
@@ -305,8 +377,8 @@ dialog[open]{animation:dialogIn .22s var(--ease)}
 
 /* ---------- responsive ---------- */
 @media (max-width:1180px){
-  .grid{column-width:210px;column-gap:12px}
-  .work{margin-bottom:20px}
+  .grid{gap:12px}
+  .grid-col{gap:20px}
 }
 @media (max-width:860px){
   .shell{display:block}
@@ -335,7 +407,7 @@ dialog[open]{animation:dialogIn .22s var(--ease)}
   .shuffle{height:40px;padding:0 12px}
   .listbar-note{display:none}
   .results{font-size:10px}
-  .grid{column-width:200px;column-gap:12px;padding-top:2px}
+  .grid{gap:12px;padding-top:2px}
   .panel h2{font-size:20px}
   .viewer{grid-template-columns:1fr;grid-template-rows:46vh minmax(0,1fr);height:88vh;max-height:92vh}
   .panel{border-left:0;border-top:1px solid var(--line)}
@@ -345,8 +417,8 @@ dialog[open]{animation:dialogIn .22s var(--ease)}
   dialog{width:calc(100vw - 16px);max-height:calc(100vh - 16px)}
 }
 @media (max-width:620px){
-  .grid{column-width:auto;column-count:2;column-gap:10px}
-  .work{margin-bottom:18px}
+  .grid{gap:10px}
+  .grid-col{gap:18px}
   .caption{padding-top:6px}
   .c-title{font-size:12px}
   .c-cat{display:none}
@@ -388,7 +460,7 @@ dialog[open]{animation:dialogIn .22s var(--ease)}
           <p class="mast-sub">为灵感而编的 AI 图像与提示词档案，持续更新中。每一张图，都带着完整的创作指令。</p>
           <div class="mast-links">
             <a class="mast-link" href="https://github.com/lukaizj/prompt-gallery" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
-            <a class="mast-link" href="https://github.com/lukaizj/prompt-gallery/releases/tag/originals-2026-12-24" target="_blank" rel="noopener">原图 Release <span aria-hidden="true">↗</span></a>
+            <a class="mast-link" href="https://github.com/lukaizj/prompt-gallery/releases/tag/__PG_RELEASE__" target="_blank" rel="noopener">原图 Release <span aria-hidden="true">↗</span></a>
           </div>
         </div>
       </div>
@@ -433,7 +505,7 @@ dialog[open]{animation:dialogIn .22s var(--ease)}
 
     <footer class="foot">
       <span>奇点造物所 · Prompt Gallery</span>
-      <span>7,531 条 · 持续更新 · 2026</span>
+      <span>__PG_TOTAL__ 条 · 持续更新 · 2026</span>
     </footer>
   </main>
 </div>
@@ -481,13 +553,14 @@ dialog[open]{animation:dialogIn .22s var(--ease)}
 'use strict';
 var W = Array.isArray(window.PG_WORKS) ? window.PG_WORKS : [];
 var CATS = Array.isArray(window.PG_CATEGORIES) ? window.PG_CATEGORIES : [];
-var promptCache = new Map();
-var promptPromises = new Map();
 var PROMPT_SHARDS = Array.isArray(window.PG_PROMPT_SHARDS) ? window.PG_PROMPT_SHARDS : [];
+var promptMap = window.PG_PROMPTS || (window.PG_PROMPTS = Object.create(null));
+var promptPromises = new Map();
 var loadedShards = new Set();
 var failedShards = new Set();
+var inFlightShards = new Map();
 var promptQueue = [];
-var promptLoading = false;
+var SHARD_CONCURRENCY = 3;
 var PAGE_SIZE = 60;
 var SEXY_CATEGORY = '性感写真';
 var FACETS = __PG_FACETS__;
@@ -515,16 +588,36 @@ if (!W.length) {
   return;
 }
 
+// 仅本地开发环境尝试优先加载全分辨率原图；线上 GitHub Pages 直接走缩略图，避免每次打开详情必发 404
+var host = window.location.hostname;
+var fullImageAvailable = window.location.protocol === 'file:' || host === 'localhost' || host === '127.0.0.1' || host === '[::1]';
+
+// 预建 id -> work 索引和标签 Set 缓存，避免重复分配
+var workById = new Map();
+var shardBySlug = new Map();
+for (var wi = 0; wi < W.length; wi++) {
+  var item = W[wi];
+  workById.set(item.id, item);
+  if (Array.isArray(item.facets) && item.facets.length) item._tagSet = new Set(item.facets);
+}
+for (var si = 0; si < PROMPT_SHARDS.length; si++) shardBySlug.set(PROMPT_SHARDS[si].slug, PROMPT_SHARDS[si]);
+
 var searchCache = new WeakMap();
 var noteEl = document.querySelector('.listbar-note');
 var state = {cat:'', sub:'', q:'', tags:new Set(), visibleCount:PAGE_SIZE};
 var filteredWorks = [];
 var renderedCount = 0;
+var gridCols = [];
+var colHeights = [];
+var renderedCards = [];
 var currentWork = null;
 var currentImages = [];
 var currentImageIndex = 0;
 var lastTrigger = null;
+var isComposing = false;
 var searchTimer = 0;
+var shardRefreshTimer = 0;
+var resizeRaf = 0;
 var toastTimer = 0;
 var copyTimer = 0;
 
@@ -545,9 +638,8 @@ function imageEntries(work){
 }
 function promptOf(work){
   if (!work || !work.hasPrompt) return '';
-  if (window.PG_PROMPTS && Object.prototype.hasOwnProperty.call(window.PG_PROMPTS, work.id)) return window.PG_PROMPTS[work.id];
-  if (promptCache.has(work.id)) return promptCache.get(work.id);
-  return '';
+  var p = promptMap[work.id];
+  return typeof p === 'string' ? p : '';
 }
 function ensurePrompt(work){
   if (!work || !work.hasPrompt) return Promise.resolve('');
@@ -559,7 +651,8 @@ function ensurePrompt(work){
     return res.text();
   }).then(function(text){
     var prompt = text.replace(/\n$/, '');
-    promptCache.set(work.id, prompt);
+    promptMap[work.id] = prompt;
+    searchCache.delete(work);
     promptPromises.delete(work.id);
     return prompt;
   }).catch(function(error){
@@ -577,9 +670,6 @@ function workText(work){
   }
   return value;
 }
-function tagsFor(work){
-  return new Set(Array.isArray(work.facets) ? work.facets : []);
-}
 function selectedInFacet(facetKey){
   var out = [];
   for (var f = 0; f < FACETS.length; f++) {
@@ -591,7 +681,8 @@ function selectedInFacet(facetKey){
 function matchesFacet(work, facetKey){
   var sel = selectedInFacet(facetKey);
   if (!sel.length) return true;
-  var tags = tagsFor(work);
+  var tags = work._tagSet;
+  if (!tags) return false;
   for (var i = 0; i < sel.length; i++) if (tags.has(facetKey + ':' + sel[i].key)) return true;
   return false;
 }
@@ -652,19 +743,26 @@ function renderFacetPanel(baseList){
     var group = document.createElement('div'); group.className = 'facet-group';
     var label = document.createElement('span'); label.className = 'facet-label'; label.textContent = facet.label;
     group.appendChild(label);
-    // counts for this facet are computed after applying every OTHER facet's selections
-    var basis = baseList.filter(function(work){
+    // 单次遍历统计当前维度下每个标签的命中数
+    var counts = Object.create(null);
+    var prefix = facet.key + ':';
+    for (var w = 0; w < baseList.length; w++) {
+      var work = baseList[w];
+      var matchOthers = true;
       for (var j = 0; j < FACETS.length; j++) {
         if (FACETS[j].key === facet.key) continue;
-        if (!matchesFacet(work, FACETS[j].key)) return false;
+        if (!matchesFacet(work, FACETS[j].key)) { matchOthers = false; break; }
       }
-      return true;
-    });
+      if (!matchOthers || !work.facets) continue;
+      for (var k = 0; k < work.facets.length; k++) {
+        var fk = work.facets[k];
+        if (fk.indexOf(prefix) === 0) counts[fk] = (counts[fk] || 0) + 1;
+      }
+    }
     for (var t = 0; t < facet.tags.length; t++) {
       var tag = facet.tags[t];
-      var key = facet.key + ':' + tag.key;
-      var total = 0;
-      for (var w = 0; w < basis.length; w++) if (tagsFor(basis[w]).has(key)) total++;
+      var key = prefix + tag.key;
+      var total = counts[key] || 0;
       if (!total && !state.tags.has(key)) continue;
       var button = document.createElement('button');
       button.type = 'button';
@@ -718,59 +816,104 @@ function legacyCopy(text){
     return ok;
   } catch (error) { return false; }
 }
-function updateListNote(){
-  if (!noteEl) return;
-  if (!state.q.trim()) { noteEl.textContent = '按收录顺序 / BY SEQ'; return; }
-  if (promptLoading) { noteEl.textContent = '正在加载提示词索引…'; return; }
-  var needed = neededPromptShards();
-  for (var i = 0; i < needed.length; i++) if (failedShards.has(needed[i].slug)) { noteEl.textContent = '部分提示词索引加载失败，仅匹配已加载内容'; return; }
-  noteEl.textContent = '按收录顺序 / BY SEQ';
-}
 function neededPromptShards(){
   return PROMPT_SHARDS.filter(function(s){ return !state.cat || s.cat === state.cat; });
 }
-function loadShard(shard){
-  return new Promise(function(resolve, reject){
-    var script = document.createElement('script');
-    script.src = 'prompts/' + shard.slug + '.js';
-    script.async = true;
-    script.onload = function(){ resolve(); };
-    script.onerror = function(){ reject(new Error('shard ' + shard.slug)); };
-    document.head.appendChild(script);
+function updateListNote(){
+  if (!noteEl) return;
+  if (!state.q.trim()) { noteEl.textContent = '按收录顺序 / BY SEQ'; return; }
+  var needed = neededPromptShards();
+  var done = 0, failed = 0, active = 0;
+  for (var i = 0; i < needed.length; i++) {
+    var slug = needed[i].slug;
+    if (loadedShards.has(slug)) done++;
+    else if (failedShards.has(slug)) failed++;
+    else if (inFlightShards.has(slug) || promptQueue.indexOf(slug) >= 0) active++;
+  }
+  if (active > 0) {
+    noteEl.textContent = '正在加载提示词索引 ' + done + '/' + needed.length + '…';
+    return;
+  }
+  if (failed > 0) {
+    noteEl.textContent = '部分提示词索引加载失败，仅匹配已加载内容';
+    return;
+  }
+  noteEl.textContent = '按收录顺序 / BY SEQ';
+}
+function cancelIrrelevantShards(){
+  var neededSet = new Set();
+  if (state.q.trim()) {
+    var needed = neededPromptShards();
+    for (var i = 0; i < needed.length; i++) neededSet.add(needed[i].slug);
+  }
+  promptQueue = promptQueue.filter(function(slug){ return neededSet.has(slug); });
+  inFlightShards.forEach(function(controller, slug){
+    if (!neededSet.has(slug)) {
+      controller.abort();
+      inFlightShards.delete(slug);
+    }
   });
 }
+function scheduleShardRefresh(){
+  if (shardRefreshTimer || !state.q.trim()) return;
+  shardRefreshTimer = window.setTimeout(function(){
+    shardRefreshTimer = 0;
+    if (state.q.trim()) applyFilters();
+  }, 160);
+}
+function loadShard(slug){
+  var controller = typeof AbortController === 'function' ? new AbortController() : null;
+  if (controller) inFlightShards.set(slug, controller);
+  else inFlightShards.set(slug, {abort:function(){}});
+  return fetch('prompts/' + slug + '.json', controller ? {signal: controller.signal} : undefined).then(function(res){
+    if (!res.ok) throw new Error('HTTP ' + res.status);
+    return res.json();
+  }).then(function(map){
+    inFlightShards.delete(slug);
+    loadedShards.add(slug);
+    var keyword = state.q.trim().toLocaleLowerCase();
+    var hasNewHit = false;
+    var keys = Object.keys(map);
+    for (var i = 0; i < keys.length; i++) {
+      var id = keys[i], text = map[id];
+      promptMap[id] = text;
+      var w = workById.get(id);
+      if (w) searchCache.delete(w);
+      if (keyword && !hasNewHit && text && text.toLocaleLowerCase().indexOf(keyword) >= 0) hasNewHit = true;
+    }
+    if (hasNewHit) scheduleShardRefresh();
+  }).catch(function(err){
+    inFlightShards.delete(slug);
+    if (err && err.name === 'AbortError') return;
+    failedShards.add(slug);
+  }).then(function(){
+    pumpPromptQueue();
+  });
+}
+function pumpPromptQueue(){
+  if (!state.q.trim()) {
+    cancelIrrelevantShards();
+    updateListNote();
+    return;
+  }
+  while (inFlightShards.size < SHARD_CONCURRENCY && promptQueue.length) {
+    var slug = promptQueue.shift();
+    if (!slug || loadedShards.has(slug) || failedShards.has(slug) || inFlightShards.has(slug)) continue;
+    if (!shardBySlug.has(slug)) continue;
+    loadShard(slug);
+  }
+  updateListNote();
+}
 function queuePromptSearch(){
+  cancelIrrelevantShards();
   if (!state.q.trim()) { updateListNote(); return; }
   var needed = neededPromptShards();
   for (var i = 0; i < needed.length; i++) {
     var slug = needed[i].slug;
-    if (loadedShards.has(slug) || failedShards.has(slug) || promptQueue.indexOf(slug) >= 0) continue;
+    if (loadedShards.has(slug) || failedShards.has(slug) || inFlightShards.has(slug) || promptQueue.indexOf(slug) >= 0) continue;
     promptQueue.push(slug);
   }
-  if (!promptLoading) processPromptQueue();
-  else updateListNote();
-}
-function processPromptQueue(){
-  if (promptLoading) return;
-  if (!state.q.trim()) { promptQueue = []; promptLoading = false; updateListNote(); return; }
-  var slug = promptQueue.shift();
-  if (!slug) { promptLoading = false; updateListNote(); applyFilters(); return; }
-  if (loadedShards.has(slug)) { processPromptQueue(); return; }
-  var shard = null;
-  for (var i = 0; i < PROMPT_SHARDS.length; i++) if (PROMPT_SHARDS[i].slug === slug) shard = PROMPT_SHARDS[i];
-  if (!shard || failedShards.has(slug)) { processPromptQueue(); return; }
-  promptLoading = true;
-  updateListNote();
-  loadShard(shard).then(function(){
-    promptLoading = false;
-    loadedShards.add(slug);
-    searchCache = new WeakMap();
-    processPromptQueue();
-  }).catch(function(){
-    promptLoading = false;
-    failedShards.add(slug);
-    processPromptQueue();
-  });
+  pumpPromptQueue();
 }
 function quickCopy(work, button){
   if (!work.hasPrompt || button.dataset.busy === '1') return;
@@ -788,7 +931,7 @@ function quickCopy(work, button){
     showToast('提示词加载失败，请稍后重试');
   });
 }
-function cardFor(work){
+function cardFor(work, idx){
   var article = document.createElement('article');
   article.className = 'work';
   var openBtn = document.createElement('button');
@@ -797,7 +940,10 @@ function cardFor(work){
   var media = document.createElement('span'); media.className = 'media';
   media.style.aspectRatio = (work.width && work.height) ? (work.width + ' / ' + work.height) : '4 / 5';
   var img = document.createElement('img');
-  img.loading = 'lazy'; img.decoding = 'async'; img.alt = '';
+  img.loading = idx < 8 ? 'eager' : 'lazy';
+  img.decoding = 'async';
+  if (idx < 4) img.fetchPriority = 'high';
+  img.alt = '';
   img.src = assetPath(work.thumb);
   media.appendChild(img);
   var badges = document.createElement('span'); badges.className = 'badges';
@@ -832,13 +978,74 @@ function cardFor(work){
   }
   return article;
 }
+function calcColCount(){
+  var vw = window.innerWidth;
+  if (vw <= 620) return 2;
+  var minW = vw <= 860 ? 200 : (vw <= 1180 ? 210 : 250);
+  var gap = vw <= 1180 ? 12 : 16;
+  var gw = grid.clientWidth || (vw - (vw > 860 ? 340 : 32));
+  return Math.max(2, Math.floor((gw + gap) / (minW + gap)));
+}
+function cardWeight(work){
+  var ratio = (work.width && work.height) ? (work.height / work.width) : 1.25;
+  return Math.min(2.6, Math.max(0.45, ratio)) + 0.22;
+}
+function shortestColIndex(){
+  var idx = 0, min = colHeights[0];
+  for (var i = 1; i < colHeights.length; i++) {
+    if (colHeights[i] < min) { min = colHeights[i]; idx = i; }
+  }
+  return idx;
+}
+function initColumns(count){
+  grid.replaceChildren();
+  gridCols = new Array(count);
+  colHeights = new Array(count);
+  var frag = document.createDocumentFragment();
+  for (var i = 0; i < count; i++) {
+    var col = document.createElement('div');
+    col.className = 'grid-col';
+    gridCols[i] = col;
+    colHeights[i] = 0;
+    frag.appendChild(col);
+  }
+  grid.appendChild(frag);
+}
+function relayoutColumns(){
+  var count = calcColCount();
+  if (count === gridCols.length || !renderedCards.length) return;
+  initColumns(count);
+  var frags = gridCols.map(function(){ return document.createDocumentFragment(); });
+  for (var i = 0; i < renderedCards.length; i++) {
+    var entry = renderedCards[i];
+    var ci = shortestColIndex();
+    frags[ci].appendChild(entry.el);
+    colHeights[ci] += cardWeight(entry.work);
+  }
+  for (var c = 0; c < gridCols.length; c++) gridCols[c].appendChild(frags[c]);
+}
 function renderGrid(reset){
-  if (reset) { grid.replaceChildren(); renderedCount = 0; }
+  if (reset) {
+    renderedCount = 0;
+    renderedCards = [];
+    initColumns(calcColCount());
+  } else if (!gridCols.length) {
+    initColumns(calcColCount());
+  }
   var target = Math.min(state.visibleCount, filteredWorks.length);
-  var fragment = document.createDocumentFragment();
-  for (var i = renderedCount; i < target; i++) fragment.appendChild(cardFor(filteredWorks[i]));
-  grid.appendChild(fragment);
-  renderedCount = target;
+  if (target > renderedCount) {
+    var frags = gridCols.map(function(){ return document.createDocumentFragment(); });
+    for (var i = renderedCount; i < target; i++) {
+      var work = filteredWorks[i];
+      var el = cardFor(work, i);
+      var ci = shortestColIndex();
+      frags[ci].appendChild(el);
+      colHeights[ci] += cardWeight(work);
+      renderedCards.push({work:work, el:el});
+    }
+    for (var c = 0; c < gridCols.length; c++) if (frags[c].childNodes.length) gridCols[c].appendChild(frags[c]);
+    renderedCount = target;
+  }
   resultsEl.textContent = '共 ' + formatCount(filteredWorks.length) + ' 条 · 已显示 ' + formatCount(renderedCount) + ' 条';
   emptyEl.hidden = filteredWorks.length !== 0;
   moreEl.hidden = renderedCount >= filteredWorks.length;
@@ -846,14 +1053,17 @@ function renderGrid(reset){
   randomEl.disabled = filteredWorks.length === 0;
   updateListNote();
 }
-function syncUrl(){
+function syncUrl(push){
   var url = new URL(window.location.href);
   url.search = '';
   if (state.q) url.searchParams.set('q', state.q);
   if (state.cat) url.searchParams.set('cat', state.cat);
   if (state.sub) url.searchParams.set('sub', state.sub);
   if (state.tags.size) url.searchParams.set('tags', Array.from(state.tags).join(','));
-  window.history.replaceState(null, '', url.pathname + (url.search ? url.search : '') + url.hash);
+  var next = url.pathname + (url.search ? url.search : '') + url.hash;
+  if (next === window.location.pathname + window.location.search + window.location.hash) return;
+  if (push) window.history.pushState(null, '', next);
+  else window.history.replaceState(null, '', next);
 }
 function readUrl(){
   var params = new URLSearchParams(window.location.search);
@@ -862,6 +1072,7 @@ function readUrl(){
   state.cat = CATS.some(function(item){ return item.name === wantedCat; }) ? wantedCat : '';
   var wantedSub = params.get('sub') || '';
   state.sub = availableSubcategories(state.cat).some(function(item){ return item.name === wantedSub; }) ? wantedSub : '';
+  state.tags.clear();
   if (state.cat === SEXY_CATEGORY) {
     var valid = new Set();
     FACETS.forEach(function(facet){ facet.tags.forEach(function(tag){ valid.add(facet.key + ':' + tag.key); }); });
@@ -888,15 +1099,25 @@ function setViewerImage(index){
   currentImageIndex = (index + currentImages.length) % currentImages.length;
   var entry = currentImages[currentImageIndex];
   var label = (currentWork && currentWork.title ? currentWork.title : '作品') + '，第 ' + (currentImageIndex + 1) + ' 张';
+  var primarySrc = (fullImageAvailable && entry.full) ? entry.full : entry.thumb;
   vimg.alt = label;
-  vimg.dataset.fallback = '0';
+  vimg.dataset.fallback = primarySrc === entry.thumb ? '1' : '0';
+  vimg.classList.add('is-loading');
+  vimg.onload = function(){ vimg.classList.remove('is-loading'); };
   vimg.onerror = function(){
-    if (vimg.dataset.fallback === '1') { vimg.alt = label + '（图片暂不可用）'; return; }
+    if (vimg.dataset.fallback === '1') {
+      vimg.classList.remove('is-loading');
+      vimg.alt = label + '（图片暂不可用）';
+      return;
+    }
+    fullImageAvailable = false;
     vimg.dataset.fallback = '1';
+    vopen.href = entry.thumb;
     vimg.src = entry.thumb;
   };
-  vimg.src = entry.full || entry.thumb;
-  vopen.href = entry.thumb;
+  vimg.src = primarySrc;
+  if (vimg.complete && vimg.naturalWidth) vimg.classList.remove('is-loading');
+  vopen.href = primarySrc;
   vcount.hidden = currentImages.length < 2;
   vcount.textContent = currentImages.length > 1 ? (currentImageIndex + 1) + ' / ' + currentImages.length : '';
   vprev.disabled = currentImages.length < 2;
@@ -998,6 +1219,16 @@ function isTypingTarget(target){
   var tag = target.tagName;
   return tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT' || target.isContentEditable;
 }
+function triggerSearch(){
+  state.q = qEl.value;
+  qclearEl.hidden = !qEl.value;
+  window.clearTimeout(searchTimer);
+  searchTimer = window.setTimeout(function(){
+    syncUrl(false);
+    applyFilters();
+    queuePromptSearch();
+  }, 180);
+}
 
 readUrl();
 qEl.value = state.q;
@@ -1007,39 +1238,63 @@ fillSubs();
 applyFilters();
 if (state.q.trim()) queuePromptSearch();
 
+if (typeof ResizeObserver === 'function') {
+  new ResizeObserver(function(){
+    if (resizeRaf) return;
+    resizeRaf = window.requestAnimationFrame(function(){ resizeRaf = 0; relayoutColumns(); });
+  }).observe(grid);
+} else {
+  window.addEventListener('resize', function(){
+    if (resizeRaf) return;
+    resizeRaf = window.requestAnimationFrame(function(){ resizeRaf = 0; relayoutColumns(); });
+  });
+}
+
+window.addEventListener('popstate', function(){
+  readUrl();
+  qEl.value = state.q;
+  qclearEl.hidden = !state.q;
+  renderCategories();
+  fillSubs();
+  applyFilters();
+  queuePromptSearch();
+});
+
 catsEl.addEventListener('click', function(event){
   var button = event.target.closest('button[data-cat]');
   if (!button) return;
-  state.cat = button.dataset.cat || '';
+  var nextCat = button.dataset.cat || '';
+  if (nextCat === state.cat && !state.sub && !state.tags.size) return;
+  state.cat = nextCat;
   state.sub = ''; state.tags.clear();
-  renderCategories(); fillSubs(); syncUrl(); applyFilters();
-  if (state.q.trim()) queuePromptSearch();
+  renderCategories(); fillSubs(); syncUrl(true); applyFilters();
+  queuePromptSearch();
 });
-subEl.addEventListener('change', function(event){ state.sub = event.target.value; syncUrl(); applyFilters(); });
+subEl.addEventListener('change', function(event){ state.sub = event.target.value; syncUrl(true); applyFilters(); });
 facetPanel.addEventListener('click', function(event){
-  if (event.target.closest('[data-clear]')) { state.tags.clear(); syncUrl(); applyFilters(); return; }
+  if (event.target.closest('[data-clear]')) { state.tags.clear(); syncUrl(false); applyFilters(); return; }
   var button = event.target.closest('button[data-tag]');
   if (!button) return;
   var key = button.dataset.tag;
   if (state.tags.has(key)) state.tags.delete(key); else state.tags.add(key);
-  syncUrl(); applyFilters();
+  syncUrl(false); applyFilters();
 });
+qEl.addEventListener('compositionstart', function(){ isComposing = true; });
+qEl.addEventListener('compositionend', function(){ isComposing = false; triggerSearch(); });
 qEl.addEventListener('input', function(){
-  state.q = qEl.value;
   qclearEl.hidden = !qEl.value;
-  syncUrl();
-  queuePromptSearch();
-  updateListNote();
-  window.clearTimeout(searchTimer);
-  searchTimer = window.setTimeout(applyFilters, 120);
+  if (!isComposing) triggerSearch();
 });
 qclearEl.addEventListener('click', function(){
-  qEl.value = ''; state.q = ''; qclearEl.hidden = true; syncUrl(); applyFilters(); qEl.focus();
+  window.clearTimeout(searchTimer);
+  qEl.value = ''; state.q = ''; qclearEl.hidden = true;
+  cancelIrrelevantShards(); syncUrl(false); applyFilters(); qEl.focus();
 });
 resetEl.addEventListener('click', function(){
+  window.clearTimeout(searchTimer);
   state.q = ''; state.cat = ''; state.sub = ''; state.tags.clear();
   qEl.value = ''; qclearEl.hidden = true;
-  renderCategories(); fillSubs(); syncUrl(); applyFilters(); qEl.focus();
+  cancelIrrelevantShards(); renderCategories(); fillSubs(); syncUrl(true); applyFilters(); qEl.focus();
 });
 randomEl.addEventListener('click', function(){
   var pool = filteredWorks.length ? filteredWorks : baseFilter();
@@ -1070,6 +1325,9 @@ document.addEventListener('keydown', function(event){
 </body>
 </html>
 `;
-html = html.replace('__PG_FACETS__', JSON.stringify(facets));
+html = html
+  .replace(/__PG_TOTAL__/g, totalFormatted)
+  .replace(/__PG_RELEASE__/g, RELEASE_TAG)
+  .replace('__PG_FACETS__', JSON.stringify(facets));
 fs.writeFileSync(path.join(ROOT, 'site', 'index.html'), html);
 console.log('site rebuilt:', works.length, 'works,', cats.categories.length, 'categories,', shards.length, 'prompt shards');
