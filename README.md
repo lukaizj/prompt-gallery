@@ -2,7 +2,7 @@
   <img src="assets/singularity-logo.png" alt="奇点造物所 Prompt Gallery" width="120">
   <h1>Prompt Gallery</h1>
   <p><b>为灵感而编的 AI 图像与提示词档案</b></p>
-  <p>7,531 张 AI 图片 · 11 大类 · 81 种小类 · 每条都带可复制提示词</p>
+  <p>7,531 张 AI 图片 · 11 大类 · 81 种小类 · 每条都带可复制提示词 · 持续更新</p>
   <p>
     <a href="https://lukaizj.github.io/prompt-gallery/"><b>在线画廊 ↗</b></a>
     &nbsp;·&nbsp;
@@ -20,7 +20,7 @@
   <img src="docs/samples.webp" alt="作品示例：人像写真 / 产品海报 / 插画 / 动漫" width="880">
 </p>
 
-个人整理的 AI 图片与提示词合集，支持分类浏览、搜索和复制 Prompt。
+个人整理的 AI 图片与提示词合集，持续更新中；支持分类浏览、搜索和复制 Prompt。
 
 ## 核心功能
 
