@@ -324,7 +324,7 @@ dialog[open]{animation:dialogIn .22s var(--ease)}
       <div class="mast-row">
         <h1 class="mast-title">Prompt <em>Gallery</em></h1>
         <div class="mast-aside">
-          <p class="mast-sub">为灵感而编的 AI 图像与提示词档案。每一张图，都带着完整的创作指令。</p>
+          <p class="mast-sub">为灵感而编的 AI 图像与提示词档案，持续更新中。每一张图，都带着完整的创作指令。</p>
           <div class="mast-links">
             <a class="mast-link" href="https://github.com/lukaizj/prompt-gallery" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
             <a class="mast-link" href="https://github.com/lukaizj/prompt-gallery/releases/tag/originals-2026-12-24" target="_blank" rel="noopener">原图 Release <span aria-hidden="true">↗</span></a>
@@ -372,7 +372,7 @@ dialog[open]{animation:dialogIn .22s var(--ease)}
 
     <footer class="foot">
       <span>奇点造物所 · Prompt Gallery</span>
-      <span>7,531 条 · 持续整理 · 2026</span>
+      <span>7,531 条 · 持续更新 · 2026</span>
     </footer>
   </main>
 </div>
