@@ -1,0 +1,19 @@
+{
+  "id": "36501",
+  "title": "角色设计图，动漫与现代插画风格参考",
+  "category": "动漫二次元",
+  "subcategory": "角色板or三视图",
+  "width": 1024,
+  "height": 1024,
+  "prompt": "I just found this Midjourney style reference for character design sheets and I want to share it with all of you:\n\n--sref 2487252379\n\nIt’s a character concept art style with anime influence mixed with modern Western illustration.\n\nYou don’t need to specify anything in the prompt other than the character.",
+  "image": "images/36501.jpg",
+  "thumb": "images/thumbs/36501.webp",
+  "likes": 0,
+  "person": false,
+  "seq": 3832,
+  "extraImages": [
+    "images/extra/36501-1.jpg",
+    "images/extra/36501-2.jpg",
+    "images/extra/36501-3.jpg"
+  ]
+}

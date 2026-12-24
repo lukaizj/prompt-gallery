@@ -1,0 +1,14 @@
+{
+  "id": "14390",
+  "title": "科幻电影封面生成",
+  "category": "海报设计",
+  "subcategory": "电影封面",
+  "width": 800,
+  "height": 1200,
+  "prompt": "创作一张 {argument name=\"genre\" default=\"科幻\"} 电影海报",
+  "image": "images/14390.jpg",
+  "thumb": "images/thumbs/14390.webp",
+  "likes": 11,
+  "person": false,
+  "seq": 4031
+}

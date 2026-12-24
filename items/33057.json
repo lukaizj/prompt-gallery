@@ -1,0 +1,14 @@
+{
+  "id": "33057",
+  "title": "现代美术馆视觉设计，融合古典雕塑与UI",
+  "category": "海报设计",
+  "subcategory": "文字+人物海报",
+  "width": 1024,
+  "height": 1536,
+  "prompt": "Design Style:\r\nName: \"Neo Museum\"\r\n\r\nConcept: >\r\n現代美術館の展示ビジュアル、\r\nデザインカンファレンス、\r\nテクノロジーアート、\r\nプレミアムブランドの\r\nエディトリアルデザインから着想を得た\r\nミニマルアートプレゼンテーション。\r\n\r\nクラシカルな彫刻と\r\n現代的なグラデーションUIを融合し、\r\n知性と未来感を両立する。\r\n\r\nCanvas:\r\nRatio: \"16:9\"\r\n\r\nMood:\r\n- Contemporary\r\n- Premium\r\n- Minimal\r\n- Intelligent\r\n- Editorial\r\n- Artistic\r\n- Futuristic\r\n- Elegant\r\n\r\nColor Palette:\r\n\r\nBackground:\r\nPrimary: \"#F2F2F2\"\r\n\r\nText:\r\nPrimary: \"#121212\"\r\nSecondary: \"#4F4F4F\"\r\n\r\nAccent:\r\nBlue: \"#3D8BFF\"\r\nGreen: \"#4CAF50\"\r\nYellow: \"#F7C443\"\r\nPink: \"#FF7DAF\"\r\nRed: \"#FF5A4A\"\r\n\r\nIllustration:\r\n\r\nStyle:\r\nContemporary Art Editorial\r\n\r\nSubjects:\r\n- Classical sculpture\r\n- Museum objects\r\n- Monochrome portraits\r\n- Abstract geometric shapes\r\n- Contemporary art imagery\r\n\r\nRendering:\r\nBlack and white photography\r\nHigh contrast\r\nFine grain texture\r\nEditorial composition\r\n\r\nTypography:\r\n\r\nHeadings:\r\nStyle: Geometric Sans\r\nWeight: 600\r\n\r\nBody:\r\nStyle: Modern Sans\r\nWeight: 400\r\n\r\nLayout:\r\n\r\nStructure:\r\n- Large asymmetrical composition\r\n- Strong visual hierarchy\r\n- Museum poster layout\r\n- Wide whitespace\r\n\r\nComponents:\r\n\r\nCover:\r\n- Hero sculpture image\r\n- Large editorial title\r\n\r\nSection Divider:\r\n- Minimal section number\r\n- Abstract graphic accents\r\n\r\nContent:\r\n- Card-based information blocks\r\n- Editorial image placement\r\n- Large statistics\r\n\r\nClosing:\r\n- Full visual statement slide\r\n\r\nGraphics:\r\n\r\nElements:\r\n- Gradient bars\r\n- Soft glow effects\r\n- Abstract stars\r\n- Dotted patterns\r\n- Circular outlines\r\n- Geometric frames\r\n\r\nEffects:\r\n\r\nGlow:\r\nSoft RGB bloom\r\n\r\nGradients:\r\nMulti-color spectrum\r\n\r\nTexture:\r\nVery subtle grain\r\n\r\nRules:\r\n- Use monochrome imagery\r\n- Add vibrant gradient accents\r\n- Maintain museum-quality aesthetics\r\n- Prioritize whitespace\r\n- Avoid decorative clutter\r\n- Use large editorial typography\r\n- Keep layouts asymmetrical\r\n- Balance art and business readability",
+  "image": "images/33057.png",
+  "thumb": "images/thumbs/33057.webp",
+  "likes": 4,
+  "person": false,
+  "seq": 4760
+}

@@ -1,0 +1,7 @@
+Generate an image of an analysis report.
+
+First, analyze the head shape in the reference photo, and then visualize the results on the left.
+
+Based on head shape analysis, four best hairstyles are recommended and placed on the upper right side, while four worst hairstyles are given and placed on the lower right side.
+
+The overall report is highly readable and has a sophisticated feel.

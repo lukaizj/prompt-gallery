@@ -1,0 +1,85 @@
+Bath time
+
+Nano Banana Pro via Gemini:
+
+{
+
+"type": "photorealistic_image_generation",
+
+"subject": {
+
+"gender": "Beautiful young Japanese woman with an athletic full hourglass figure",
+
+"hair": {
+
+"color": "Platinum blonde",
+
+"style": "Long, straight, with full bangs",
+
+},
+
+"face": {
+
+"expression": "Posing, hand gently touching lip",
+
+"makeup": "Soft, natural glam, winged eyeliner, dark almond-shaped eyes"
+
+}
+
+},
+
+"fashion": {
+
+"top": "White lace lingerie bra",
+
+"bottom": "Matching white lace panties",
+
+"style": "Sensual, elegant aesthetic"
+
+},
+
+"pose": {
+
+"action": "Sitting on bathroom counter",
+
+"type": "Mirror selfie",
+
+"details": "Holding black smartphone, profile view of body turned toward mirror"
+
+},
+
+"environment": {
+
+"location": "Modern luxury bathroom",
+
+"lighting": "Bright natural light, soft white interior",
+
+"background_elements": [
+
+"White freestanding bathtub",
+
+"Wooden bath caddy tray",
+
+"Marble countertop",
+
+"Modern silver chandelier",
+
+"Large jar candle on counter",
+
+"Chrome faucet"
+
+]
+
+},
+
+"photography_style": {
+
+"perspective": "Mirror reflection",
+
+"quality": "High definition, sharp focus, smartphone photography aesthetic",
+
+"color_palette": "Neutral whites, greys, and black contrast"
+
+}
+
+}

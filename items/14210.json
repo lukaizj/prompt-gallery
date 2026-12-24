@@ -1,0 +1,14 @@
+{
+  "id": "14210",
+  "title": "摇滚新世代封面：夜坂瑠璃，暗黑美学舞台肖像",
+  "category": "动漫二次元",
+  "subcategory": "角色板or三视图",
+  "width": 800,
+  "height": 1200,
+  "prompt": "{\n  \"type\": \"音乐杂志艺人传记页面\",\n  \"theme\": \"暗黑颓废摇滚美学，深色背景配以微妙的舞台灯光\",\n  \"header\": {\n    \"left\": \"摇滚新世代\",\n    \"right\": \"MUSIC EDGE VOL.186 2025 年 6 月刊\"\n  },\n  \"character\": {\n    \"name\": \"{argument name=\\\"character name\\\" default=\\\"夜坂瑠璃\\\"}\",\n    \"romaji\": \"Yosaka Ruri\",\n    \"role\": \"主唱 & 贝斯手\",\n    \"band\": \"{argument name=\\\"band name\\\" default=\\\"Rusted Chrome\\\"}\",\n    \"appearance\": {\n      \"hair\": \"{argument name=\\\"hair color\\\" default=\\\"黑色\\\"} 波波头\",\n      \"eyes\": \"红色\",\n      \"outfit\": \"黑色连帽衫、红黑条纹衬衫、红黑格纹短裙、带有星月图案的渔网袜、黑色靴子、颈圈\",\n      \"instrument\": \"{argument name=\\\"instrument\\\" default=\\\"黑色贝斯吉他\\\"}\"\n    }\n  },\n  \"layout\": {\n    \"centerpiece\": \"角色手持贝斯吉他站在舞台上的全身肖像\",\n    \"top_right_insets\": {\n      \"count\": 2,\n      \"descriptions\": [\"角色对着麦克风歌唱\", \"角色在舞台上演奏贝斯\"]\n    },\n    \"quote\": \"{argument name=\\\"quote text\\\" default=\\\"言葉にしきれない感情は、服と音でなら表現できる気がする。\\\"}\",\n    \"sections\": [\n      {\n        \"title\": \"个人档案\",\n        \"position\": \"左上\",\n        \"content_type\": \"个人资料文本列表\"\n      },\n      {\n        \"title\": \"关于瑠璃\",\n        \"position\": \"左中\",\n        \"content_type\": \"文本描述\",\n        \"inset_images\": {\n          \"count\": 3,\n          \"descriptions\": [\"颈圈与条纹衬衫特写\", \"格纹短裙与渔网袜特写\", \"黑色靴子特写\"]\n        }\n      },\n      {\n        \"title\": \"性格\",\n        \"position\": \"左下\",\n        \"content_type\": \"项目符号文本列表\"\n      },\n      {\n        \"title\": \"时尚风格\",\n        \"position\": \"左下\",\n        \"content_type\": \"文本描述\"\n      },\n      {\n        \"title\": \"表情与神态\",\n        \"position\": \"右中\",\n        \"count\": 4,\n        \"labels\": [\"通常\", \"照れ\", \"集中\", \"微笑み\"]\n      },\n      {\n        \"title\": \"故事\",\n        \"position\": \"中下\",\n        \"content_type\": \"长文本段落\"\n      },\n      {\n        \"title\": \"音乐根源\",\n        \"position\": \"右中\",\n        \"content_type\": \"带有乐队现场剪影插图的文本\"\n      },\n      {\n        \"title\": \"人际关系\",\n        \"position\": \"右下\",\n        \"content_type\": \"带有 2 张剪影插图（女孩交谈与舞台乐队）的文本\"\n      },\n      {\n        \"title\": \"唱片目录\",\n        \"position\": \"中下\",\n        \"count\": 3,\n        \"labels\": [\"1st 单曲 Digital Ghost\", \"2nd 单曲 Static Sea\", \"3rd 单曲 Imitation Arrow\"],\n        \"inset_images\": {\n          \"count\": 3,\n          \"descriptions\": [\"黄昏时的城市景观\", \"深邃海洋\", \"抽象光束\"]\n        }\n      },\n      {\n        \"title\": \"梦想与目标\",\n        \"position\": \"右下\",\n        \"content_type\": \"带有手写签名“Ruri”和猫咪图标的项目符号文本列表\"\n      }\n    ]\n  }\n}",
+  "image": "images/14210.jpg",
+  "thumb": "images/thumbs/14210.webp",
+  "likes": 42,
+  "person": false,
+  "seq": 2737
+}

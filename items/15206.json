@@ -1,0 +1,14 @@
+{
+  "id": "15206",
+  "title": "真实历史场景再现，高清历史图片",
+  "category": "人像写真",
+  "subcategory": "古风女生",
+  "width": 900,
+  "height": 1200,
+  "prompt": "基于 {argument name=\"person\" default=\"杨玉环\"} 的真实历史描述，生成一张 {argument name=\"description\" default=\"杨贵妃的写实照片\"}，图像质量需达到 {argument name=\"device\" default=\"iPhone 15 Pro\"} 的水平",
+  "image": "images/15206.jpg",
+  "thumb": "images/thumbs/15206.webp",
+  "likes": 58,
+  "person": false,
+  "seq": 885
+}

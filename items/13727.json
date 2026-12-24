@@ -1,0 +1,14 @@
+{
+  "id": "13727",
+  "title": "夹克无扣设计拼贴",
+  "category": "海报设计",
+  "subcategory": "9宫格",
+  "width": 1024,
+  "height": 1024,
+  "prompt": "一件 {argument name=\"clothing item\" default=\"jacket\"}，没有拉链、没有纽扣、没有扣件 —— 完美闭合。",
+  "image": "images/13727.jpg",
+  "thumb": "images/thumbs/13727.webp",
+  "likes": 7,
+  "person": false,
+  "seq": 4006
+}

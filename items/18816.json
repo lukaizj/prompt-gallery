@@ -1,0 +1,14 @@
+{
+  "id": "18816",
+  "title": "死神漫画角色封面",
+  "category": "动漫二次元",
+  "subcategory": "动漫个人海报",
+  "width": 900,
+  "height": 1200,
+  "prompt": "SFW {argument name=\"style\" default=\"illustration\"}。无裸露内容。",
+  "image": "images/18816.jpg",
+  "thumb": "images/thumbs/18816.webp",
+  "likes": 24,
+  "person": false,
+  "seq": 2949
+}

@@ -1,0 +1,14 @@
+{
+  "id": "110-1",
+  "title": "AI Generated Image",
+  "category": "人像写真",
+  "subcategory": "时尚人像",
+  "width": 940,
+  "height": 1673,
+  "prompt": "",
+  "image": "images/110-1.jpg",
+  "thumb": "images/thumbs/110-1.jpg",
+  "model": "SeeDream 5.0 Pro",
+  "date": "2026-10-20",
+  "seq": 1
+}

@@ -1,0 +1,1 @@
+生成一张以 {argument name="theme" default="'A Will Eternal'"} 为主题的古代 ARPG MMO 开放世界游戏截图。

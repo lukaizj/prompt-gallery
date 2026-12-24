@@ -1,0 +1,14 @@
+{
+  "id": "19475",
+  "title": "虚构音乐 CD 封套",
+  "category": "海报设计",
+  "subcategory": "电影封面",
+  "width": 1200,
+  "height": 1200,
+  "prompt": "一款虚构的音乐专辑 CD 封套风格设计。画面中央，{argument name=\"character appearance and pose\" default=\"[人物外观] 以 [姿势] 呈现\"}。背景为 {argument name=\"background\" default=\"[背景]\"}。在图像的 [位置] 处，醒目的粗体日文排版写着 “{argument name=\"title\" default=\"[标题]\"}”。整体美学风格为高对比度的 [颜色]，并带有 [精致的氛围]。",
+  "image": "images/19475.jpg",
+  "thumb": "images/thumbs/19475.webp",
+  "likes": 50,
+  "person": false,
+  "seq": 4207
+}

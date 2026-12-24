@@ -1,0 +1,14 @@
+{
+  "id": "22511",
+  "title": "Q版插画贴纸包：表情文字集",
+  "category": "其他",
+  "subcategory": "表情包",
+  "width": 800,
+  "height": 1200,
+  "prompt": "使用我的照片创建一个可爱的 {argument name=\"character style\" default=\"Q 版插画贴纸包\"}。干净的白色背景，垂直排版，带有粗白边。创建 {argument name=\"expressions\" default=\"多种可爱的表情：悲伤、大笑、哭泣、困倦、惊讶、困惑、进食、暴躁、可爱表情\"}。每个表情都应包含可爱的文字，例如：{argument name=\"sticker text\" default=\"Good morning!, On My Way, Whattt?, Huh?, Text Me, I’m reminding you!, Super sleepy, No Way!, Wow!, Approved!, Upset, Achoo!, Angry!, Huh???, Too cute, Walk?\"}",
+  "image": "images/22511.jpg",
+  "thumb": "images/thumbs/22511.webp",
+  "likes": 51,
+  "person": false,
+  "seq": 7022
+}

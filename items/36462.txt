@@ -1,0 +1,14 @@
+beach vibes againnn👙☀️
+
+Used Nano Banana Pro in https://t.co/z73I77J1qz
+
+{
+  "prompt": "A sunlit coastal travel photoshoot featuring a young red-haired woman standing on rocky seaside cliffs. She wears a retro-style orange and yellow striped bikini with high-waisted bottoms. Sunglasses rest on her head, and she smiles shyly while looking down with her arms crossed. Her skin is naturally glowing under warm daylight. Behind her is a colorful Mediterranean seaside village with pastel buildings stacked along the cliffside. The scene feels joyful, relaxed, and summery, capturing a candid vacation moment.",
+  "style": "photorealistic, lifestyle, travel editorial photography",
+  "lighting": "natural daylight, warm sunlight, soft shadows",
+  "camera": "50mm lens, shallow depth of field, crisp focus",
+  "quality": "8k, ultra high resolution, highly detailed",
+  "color_palette": "warm oranges, yellows, pastel buildings, blue sky",
+  "atmosphere": "bright, carefree, vacation mood",
+  "negative_prompt": "blurry, low quality, overprocessed, CGI, artificial skin, distorted anatomy, extra limbs, bad hands"
+}

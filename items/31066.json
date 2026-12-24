@@ -1,0 +1,19 @@
+{
+  "id": "31066",
+  "title": "乐高动漫人仔微缩摄影，夏日沙滩场景",
+  "category": "动漫二次元",
+  "subcategory": "日漫艺术创作",
+  "width": 941,
+  "height": 1672,
+  "prompt": "prompt template：\n---\n请生成4张独立9:16图片（不要拼接）：\n比例：9:16\n风格：乐高积木实物微缩摄影 + 真实塑料高光与接缝 + 棚拍柔光（不是扁平像素插画）\n主题：动漫角色「乐高人仔剧照」\n人物（每张一个，乐高化但仍可认出IP）：\n1) NARUTO中的漩涡鸣人\n2) ONE PIECE中的路飞\n3) 鬼灭之刃中的灶门炭治郎\n4) 龙珠中的孙悟空（成年）\n服装：清凉夏日积木服饰/泳装积木配件可有，可爱清晰\n构图：全身微缩场景（沙滩或街头积木底座），微距摄影感\n约束：真实乐高摄影感；可识别；禁止国旗；无logo水印",
+  "image": "images/31066.jpg",
+  "thumb": "images/thumbs/31066.webp",
+  "likes": 74,
+  "person": false,
+  "seq": 3523,
+  "extraImages": [
+    "images/extra/31066-1.jpg",
+    "images/extra/31066-2.jpg",
+    "images/extra/31066-3.jpg"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "id": "13772",
+  "title": "移动端直播App截图：微笑主播举牌致谢",
+  "category": "其他",
+  "subcategory": "直播画面",
+  "width": 675,
+  "height": 1199,
+  "prompt": "{\n  \"type\": \"移动端直播 App 截图\",\n  \"aspect_ratio\": \"9:16\",\n  \"subject\": {\n    \"description\": \"{argument name=\\\"subject description\\\" default=\\\"一位留着长黑发、穿着露肩白色上衣的漂亮年轻亚洲女性\\\"}\",\n    \"action\": \"对着镜头温暖微笑，双手举着一张白色纸质标语牌\",\n    \"sign_content\": \"{argument name=\\\"sign text\\\" default=\\\"谢谢 渣猫大哥 的大火箭！\\\"} 旁边画着一颗小爱心\"\n  },\n  \"background\": \"温馨且光线柔和的卧室，带有暖色调的装饰灯串，架子上摆放着泰迪熊和装饰灯\",\n  \"ui_elements\": {\n    \"top_header\": {\n      \"broadcaster_profile\": {\n        \"avatar\": \"女性肖像\",\n        \"name\": \"{argument name=\\\"broadcaster name\\\" default=\\\"小雅\\\"}\",\n        \"subtitle\": \"23.5 万本场点赞\"\n      },\n      \"follow_button\": \"关注\",\n      \"top_viewers_count\": 3,\n      \"total_viewers\": \"2.6 万\",\n      \"close_button\": \"X\"\n    },\n    \"floating_badges\": [\n      \"小时榜\",\n      \"更多直播 >\",\n      \"礼物展馆 0/24\"\n    ],\n    \"gift_overlay\": {\n      \"position\": \"左中\",\n      \"style\": \"紫色胶囊形状\",\n      \"content\": \"{argument name=\\\"gift sender name\\\" default=\\\"渣猫大哥\\\"} 送 {argument name=\\\"gift name\\\" default=\\\"大火箭\\\"}\",\n      \"icon\": \"3D 火箭\",\n      \"multiplier\": \"x1\"\n    },\n    \"chat_area\": {\n      \"position\": \"左下\",\n      \"message_count\": 6,\n      \"messages\": [\n        \"小甜心: 唱歌好听！\",\n        \"快乐每一天: 美美哒\",\n        \"{argument name=\\\"gift sender name\\\" default=\\\"渣猫大哥\\\"} 送出 {argument name=\\\"gift name\\\" default=\\\"大火箭\\\"} 🚀 x1\",\n        \"可爱多: 主播真漂亮\",\n        \"宝宝爱你哟: 支持支持支持\",\n        \"高冷男神: 来了\"\n      ]\n    },\n    \"bottom_toolbar\": {\n      \"input_placeholder\": \"说点什么...\",\n      \"icon_count\": 5,\n      \"icons\": [\"麦克风\", \"省略号\", \"爱心\", \"礼物盒\", \"省略号\"]\n    }\n  }\n}",
+  "image": "images/13772.jpg",
+  "thumb": "images/thumbs/13772.webp",
+  "likes": 52,
+  "person": false,
+  "seq": 6946
+}

@@ -1,0 +1,14 @@
+{
+  "id": "14790",
+  "title": "手机壁纸：都市夜景，摩天大楼，霓虹闪烁",
+  "category": "海报设计",
+  "subcategory": "体育海报",
+  "width": 675,
+  "height": 1199,
+  "prompt": "生成一张图片，设计一个 {argument name=\"player\" default=\"Marcus Rashford\"} 主题，背景为 {argument name=\"team\" default=\"inter milan\"}，高级设计水平，比例 9:16，手机壁纸，文字内容为 \"{argument name=\"text\" default=\"Welcome MR14\"}\"",
+  "image": "images/14790.jpg",
+  "thumb": "images/thumbs/14790.webp",
+  "likes": 33,
+  "person": false,
+  "seq": 4045
+}

@@ -1,0 +1,14 @@
+{
+  "id": "14315",
+  "title": "1960s法新浪潮剧海报，拼贴艺术风格",
+  "category": "插画艺术",
+  "subcategory": "构成主义",
+  "width": 849,
+  "height": 1200,
+  "prompt": "{argument name=\"style\" default=\"1960s French New Wave theatrical poster\"}，大胆的照片蒙太奇构图，撕纸拼贴质感，波普艺术色彩爆发，高对比度黑白影像，局部点缀红、蓝、黄色，手工胶印纹理，略微错位的油墨感，富有表现力的不对称设计，艺术影院海报风格，图形自发性，街头海报活力，以排版为主导的先锋设计。\n\n海报文字：\n- 底部大标题：\"{argument name=\"title\" default=\"GPT Image 2.0\"}\"\n- 顶部小标题：\"{argument name=\"headline\" default=\"Image generation with a point of view\"}\"\n- 底部小字：\"Coming soon\"\n保持所有可见文字为英文。使用戏剧海报构图。",
+  "image": "images/14315.jpg",
+  "thumb": "images/thumbs/14315.webp",
+  "likes": 35,
+  "person": false,
+  "seq": 6497
+}

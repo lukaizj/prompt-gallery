@@ -1,0 +1,14 @@
+{
+  "id": "26336",
+  "title": "90年代赛璐珞动漫角色插画",
+  "category": "动漫二次元",
+  "subcategory": "动漫or二次元",
+  "width": 675,
+  "height": 1199,
+  "prompt": "长宽比：9:16\n风格：动漫角色插画 + 精细笔触 + 90 年代动漫 + 赛璐珞上色 + {argument name=\"decoration style\" default=\"极繁主义\"}\n角色：{argument name=\"character\" default=\"SPY x FAMILY 家族\"}",
+  "image": "images/26336.jpg",
+  "thumb": "images/thumbs/26336.webp",
+  "likes": 43,
+  "person": false,
+  "seq": 3373
+}

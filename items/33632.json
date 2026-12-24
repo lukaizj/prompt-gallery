@@ -1,0 +1,14 @@
+{
+  "id": "33632",
+  "title": "爆裂食物截面，填充物飞溅",
+  "category": "产品电商",
+  "subcategory": "美食产品海报",
+  "width": 2048,
+  "height": 2048,
+  "prompt": "Exploding [food item] with [filling], broken into two pieces with [filling action]. [outer texture], [internal layers] visible, crumbs or particles suspended mid-air. Clean [background], studio lighting, high-end commercial food photography, ultra-detailed, sharp focus.",
+  "image": "images/33632.png",
+  "thumb": "images/thumbs/33632.webp",
+  "likes": 8,
+  "person": false,
+  "seq": 7250
+}

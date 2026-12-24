@@ -1,0 +1,14 @@
+{
+  "id": "20522",
+  "title": "插画角色背景重塑，光影调整",
+  "category": "动漫二次元",
+  "subcategory": "可爱动漫",
+  "width": 800,
+  "height": 1200,
+  "prompt": "为插画中的角色添加一个与角色风格相符的背景，替换原有的 {argument name=\"background state\" default=\"plain\"} 背景，并调整光影效果",
+  "image": "images/20522.jpg",
+  "thumb": "images/thumbs/20522.webp",
+  "likes": 43,
+  "person": false,
+  "seq": 3074
+}

@@ -1,0 +1,14 @@
+{
+  "id": "17274",
+  "title": "韩国偶像静谧角落，手机轻触，微光瞬间",
+  "category": "随手拍",
+  "subcategory": "随手拍",
+  "width": 800,
+  "height": 1200,
+  "prompt": "{argument name=\"aesthetic\" default=\"日系负片美学\"}, 安静的室内角落，柔和的自然光，轻微的过曝高光，低对比度，柔和色调，细腻颗粒感\n\n一位令人惊艳、可爱且美丽动人的 {argument name=\"subject\" default=\"韩国偶像\"} 随意地坐着，手机靠近耳边或松弛地拿在手中，目光游离或轻轻与镜头对视，姿态放松，毫无紧绷感\n\n极简背景，柔和阴影，不完美的构图，微妙的情感模糊感，安静的日常生活，“瞬间之间的瞬间” --2:3",
+  "image": "images/17274.jpg",
+  "thumb": "images/thumbs/17274.webp",
+  "likes": 68,
+  "person": false,
+  "seq": 5954
+}

@@ -1,0 +1,1 @@
+为 {argument name="genre" default="机器人动画"} 创建一张电影级主视觉图

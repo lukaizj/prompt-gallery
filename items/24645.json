@@ -1,0 +1,14 @@
+{
+  "id": "24645",
+  "title": "RAND跑前变轨页眉",
+  "category": "动漫二次元",
+  "subcategory": "角色板or三视图",
+  "width": 1199,
+  "height": 675,
+  "prompt": "创建一个 16:9 的图像。\n\n[项目卡]\n创建一个紧凑设计的页眉，不要使用表格。\n标题：{argument name=\"project title\" default=\"RAND / RUN BEFORE THE SHIFT\"}\n元数据行：{argument name=\"scene meta\" default=\"public chase intro / surreal glitch curse / rising panic\"}\n优先级：{argument name=\"camera shot\" default=\"one continuous front-tracking shot\"}, Rand",
+  "image": "images/24645.jpg",
+  "thumb": "images/thumbs/24645.webp",
+  "likes": 20,
+  "person": false,
+  "seq": 3301
+}

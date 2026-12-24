@@ -1,0 +1,17 @@
+{
+  "id": "33368",
+  "title": "原主体迷你版场景拼贴，温馨插画风格",
+  "category": "插画艺术",
+  "subcategory": "手绘标注",
+  "width": 1536,
+  "height": 2048,
+  "prompt": "Transform the provided reference image into a cozy aesthetic scrapbook-style composition while strictly preserving the original subject, identity, pose, lighting, and background.\r\n\r\nAdd multiple small “mini version” characters of the same person (chibi / doll-like style), placed naturally around the scene (on objects, table, shoulder, etc.). These mini figures must match the subject’s face, hairstyle, outfit, and vibe consistently, styled as cute 3D collectible figurines. Show them doing different activities (reading, posing, taking photos, relaxing).\r\n\r\nOverlay handwritten-style doodles and annotations across the image: arrows, hearts, stars, sparkles, icons, and playful captions connected to elements in the scene.\r\n\r\nUse a soft pastel color palette (white base with pink, peach, blue accents).\r\n\r\nKeep the frame visually rich and filled but balanced and clean.\r\n\r\nStyle: warm, cozy lighting, dreamy Instagram scrapbook aesthetic, soft depth of field, highly detailed, polished but playful.\r\n\r\nThe final result must look like the SAME original image enhanced with mini alter-egos and aesthetic annotations — not a recreated or different scene.",
+  "image": "images/33368.png",
+  "thumb": "images/thumbs/33368.webp",
+  "likes": 18,
+  "person": false,
+  "seq": 6858,
+  "extraImages": [
+    "images/extra/33368-1.png"
+  ]
+}

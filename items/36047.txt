@@ -1,0 +1,195 @@
+Gemini Nano Banana 3.0
+
+Prompt:
+
+{
+
+"scene_description"
+
+: "A young woman poses confidently outdoors in a sunny suburban neighborhood, leaning against the front of a sleek silver sports car on a palm-lined residential street.",
+
+"characters": [
+
+{
+
+"name": "Unknown",
+
+"age": "Early to mid-20s",
+
+"gender": "Female",
+
+"ethnicity": "Unclear / ambiguous",
+
+"skin_tone": "Light to light-medium",
+
+"hair": {
+
+"style": "Long, loose waves with a center part",
+
+"color": "Medium brown with subtle lighter highlights"
+
+},
+
+"clothing": {
+
+"head": "None",
+
+"torso": "Sleeveless fitted crop top",
+
+"legs": "High-waisted fitted shorts",
+
+"feet": "Not visible",
+
+"materials": ["Stretch fabric", "Cotton blend or athletic material"]
+
+},
+
+"pose": "Standing with one hip slightly cocked, one hand resting on the car hood and the other placed on her hip",
+
+"facial_expression": "Neutral to mildly confident, relaxed lips, direct gaze toward the camera",
+
+"accessories": [],
+
+"held_objects": [],
+
+"position_in_scene": "Foreground, center",
+
+"emotions": ["Confidence", "Calm", "Poise"]
+
+}
+
+],
+
+"environment": {
+
+"setting": "Outdoor suburban residential street",
+
+"background_elements": [
+
+"Palm trees",
+
+"Manicured bushes",
+
+"Single-family houses with tiled roofs",
+
+"Driveways",
+
+"Clear blue sky"
+
+],
+
+"architectural_features": [
+
+"Stucco houses",
+
+"Sloped tiled roofs",
+
+"Garage doors"
+
+],
+
+"weather": "Clear and sunny",
+
+"lighting": {
+
+"type": "Natural",
+
+"sources": ["Sunlight"],
+
+"shadows": "Soft, directional shadows visible on ground and car surface",
+
+"reflections": "Yes, visible on car hood and body panels"
+
+},
+
+"atmosphere": "Clean, bright, calm suburban ambiance"
+
+},
+
+"objects": [
+
+{
+
+"name": "Sports car",
+
+"type": "Vehicle",
+
+"position": "Foreground, center-right",
+
+"appearance": "Low-profile silver sports car with sharp angular headlights and glossy finish",
+
+"materials": ["Metal", "Glass", "Plastic"],
+
+"interaction": "Yes, the woman is leaning against the front hood"
+
+},
+
+{
+
+"name": "Palm trees",
+
+"type": "Vegetation",
+
+"position": "Background, left and right",
+
+"appearance": "Tall palm trees with long fronds",
+
+"materials": ["Organic"],
+
+"interaction": "No"
+
+},
+
+{
+
+"name": "Residential houses",
+
+"type": "Buildings",
+
+"position": "Background, center",
+
+"appearance": "Light-colored suburban homes with tiled roofs",
+
+"materials": ["Stucco", "Tile"],
+
+"interaction": "No"
+
+}
+
+],
+
+"logos_or_text": [],
+
+"mood": "Confident, relaxed, aspirational",
+
+"dominant_colors": [
+
+"# C0C0C0",
+
+"# 87CEEB",
+
+"# 228B22",
+
+"#000000",
+
+"# F5DEB3"
+
+],
+
+"camera": {
+
+"perspective": "Third-person",
+
+"angle": "Eye-level",
+
+"position": "Directly in front of the subject, slightly offset",
+
+"focal_length": "Standard",
+
+"depth_of_field": "Moderate, subject in sharp focus with slightly softened background",
+
+"composition": "Rule of thirds, subject centered with car creating leading lines"
+
+}
+
+}

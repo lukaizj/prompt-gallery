@@ -1,0 +1,19 @@
+{
+  "id": "36908",
+  "title": "现代亚洲模特概念肖像，水墨渐变背景",
+  "category": "海报设计",
+  "subcategory": "艺术女性海报",
+  "width": 1024,
+  "height": 1536,
+  "prompt": "Luxury editorial cover, title \"ZEN MODE\", featuring a conceptual portrait of a modern Asian model,\n\nbackground with ink wash gradients and abstract brush textures, light mist atmosphere,\n\nflowing fabric inspired by traditional garments, minimal and contemporary styling,\n\nsoft cinematic lighting, low contrast, gallery-level composition,\n\nink black, ivory, and muted gold palette,\n\nhigh fashion + contemporary art fusion, ultra refined, 8K --ar 2:3 --style raw",
+  "image": "images/36908.jpg",
+  "thumb": "images/thumbs/36908.webp",
+  "likes": 107,
+  "person": false,
+  "seq": 5027,
+  "extraImages": [
+    "images/extra/36908-1.jpg",
+    "images/extra/36908-2.jpg",
+    "images/extra/36908-3.jpg"
+  ]
+}

@@ -1,0 +1,67 @@
+Grok imagine
+
+Prompt
+
+{
+
+"subject": {
+
+"description": "A young woman with long, pale pastel pink hair, styled straight with a slight middle part.",
+
+"facial_features": "Soft facial features, blue eyes, light makeup with pink lip gloss, subtle smile.",
+
+"pose": "Kneeling on a white fluffy rug, taking a mirror selfie with a pink smartphone.",
+
+"clothing": [
+
+"White long-sleeved thermal henley top with lace trim around the V-neckline",
+
+"Ruffled grey mini skirt",
+
+"Light pink textured tights with decorative cutout patterns and small white bows"
+
+]
+
+},
+
+"aesthetic_and_style": {
+
+"core_style": "Coquette, Soft Girl, and Y2K aesthetic",
+
+"color_palette": ["Pastel pink", "Soft white", "Light grey", "Cream"],
+
+"lighting": "Bright, soft indoor lighting with a slight hazy, low-fidelity digital camera filter.",
+
+"atmosphere": "Cute, feminine, and cozy."
+
+},
+
+"environment": {
+
+"location": "A cluttered but aesthetic bedroom",
+
+"background_details": [
+
+"White dresser with various accessories",
+
+"Collection of tall pink platform boots on a shelf",
+
+"White plush shaggy rug",
+
+"Pink and white room decor items"
+
+]
+
+},
+
+"technical_parameters": {
+
+"camera_angle": "Eye-level mirror selfie",
+
+"composition": "Medium shot, centered subject",
+
+"image_quality": "Slightly grainy, high exposure, soft focus"
+
+}
+
+}

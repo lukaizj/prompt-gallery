@@ -1,0 +1,14 @@
+{
+  "id": "13620",
+  "title": "F1赛果信息图：霓虹青色科技仪表盘",
+  "category": "车辆机械",
+  "subcategory": "车",
+  "width": 675,
+  "height": 1199,
+  "prompt": "{\n  \"type\": \"体育广播信息图仪表盘\",\n  \"theme\": \"深色模式，时尚，现代，霓虹青色点缀，高科技 F1 图形\",\n  \"header\": {\n    \"title\": \"一级方程式赛车 {argument name=\\\"year\\\" default=\\\"2026\\\"} 年 {argument name=\\\"race name\\\" default=\\\"日本大奖赛\\\"} 比赛结果\",\n    \"winner_callout\": {\n      \"label\": \"比赛获胜者\",\n      \"driver\": \"{argument name=\\\"winner name\\\" default=\\\"KIMI ANTONELLI\\\"}\",\n      \"team\": \"{argument name=\\\"winning team\\\" default=\\\"梅赛德斯\\\"}\",\n      \"stats\": [\"蝉联冠军\", \"F1 史上最年轻的积分榜领跑者\"],\n      \"logo\": \"梅赛德斯之星\"\n    },\n    \"background_image\": \"一辆时尚的黑青色 F1 赛车在赛道上飞驰，强烈的动态模糊，背景为樱花和日本宝塔，头顶龙门架上写有 'SUZUKA CIRCUIT' 字样。\"\n  },\n  \"layout\": {\n    \"sections\": [\n      {\n        \"title\": \"领奖台选手\",\n        \"position\": \"中上\",\n        \"count\": 3,\n        \"labels\": [\n          \"1 - 身着黑色梅赛德斯赛车服的年轻男车手照片，KIMI ANTONELLI，梅赛德斯\",\n          \"2 - 身着橙色迈凯伦赛车服的年轻男车手照片，OSCAR PIASTRI，迈凯伦\",\n          \"3 - 身着红色法拉利赛车服的年轻男车手照片，CHARLES LECLERC，法拉利\"\n        ]\n      },\n      {\n        \"title\": \"关键比赛集锦\",\n        \"position\": \"中间\",\n        \"count\": 4,\n        \"labels\": [\n          \"安全车图标：战略性的安全车时机起到了决定性作用\",\n          \"方格旗图标：梅赛德斯延续了赛季初的统治地位\",\n          \"奖杯图标：Antonelli 扩大了积分榜领先优势\",\n          \"速度计图标：多支车队仍在适应 2026 年新规\"\n        ]\n      },\n      {\n        \"title\": \"车手积分榜\",\n        \"position\": \"左下\",\n        \"count\": 5,\n        \"labels\": [\n          \"1 Kimi Antonelli 梅赛德斯 72 分\",\n          \"2 George Russell 梅赛德斯 63 分\",\n          \"3 Charles Leclerc 法拉利 49 分\",\n          \"4 Lewis Hamilton 法拉利 41 分\",\n          \"5 Lando Norris 迈凯伦 25 分\"\n        ],\n        \"visuals\": \"每位车手对应车队颜色的水平条形图\"\n      },\n      {\n        \"title\": \"车队积分榜\",\n        \"position\": \"右下\",\n        \"count\": 5,\n        \"labels\": [\n          \"1 梅赛德斯 135 分\",\n          \"2 法拉利 90 分\",\n          \"3 迈凯伦 46 分\",\n          \"4 哈斯 18 分\",\n          \"5 阿尔派 16 分\"\n        ],\n        \"visuals\": \"每个排名旁显示车队 Logo\"\n      }\n    ]\n  },\n  \"footer\": {\n    \"content\": \"赛道布局的白色轮廓，{argument name=\\\"circuit name\\\" default=\\\"铃鹿赛道\\\"}，日本及国旗，2026 年 4 月 5 日，红色 F1 Logo。\"\n  }\n}",
+  "image": "images/13620.jpg",
+  "thumb": "images/thumbs/13620.webp",
+  "likes": 46,
+  "person": false,
+  "seq": 7273
+}

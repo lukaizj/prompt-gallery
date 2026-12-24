@@ -1,0 +1,14 @@
+{
+  "id": "18581",
+  "title": "昭和日式和服插画，凌霄花装饰玳瑁猫",
+  "category": "人像写真",
+  "subcategory": "古风女生",
+  "width": 1200,
+  "height": 1010,
+  "prompt": "一幅昭和时代早期日式绘画风格的女性和服插画。在画面中加入一些 {argument name=\"flower\" default=\"凌霄花\"} 作为装饰。添加一只 {argument name=\"cat pattern\" default=\"玳瑁色\"} 的猫。整理女性凌乱的头发，使其呈现出一种 {argument name=\"atmosphere\" default=\"清冷知性\"} 的氛围。",
+  "image": "images/18581.jpg",
+  "thumb": "images/thumbs/18581.webp",
+  "likes": 41,
+  "person": false,
+  "seq": 943
+}

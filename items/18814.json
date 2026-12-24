@@ -1,0 +1,14 @@
+{
+  "id": "18814",
+  "title": "宝可梦堕入黑暗插画",
+  "category": "动漫二次元",
+  "subcategory": "其他动漫",
+  "width": 1200,
+  "height": 1106,
+  "prompt": "{argument name=\"theme\" default=\"Pokemon\"} 风格，{argument name=\"status\" default=\"堕入黑暗\"}",
+  "image": "images/18814.jpg",
+  "thumb": "images/thumbs/18814.webp",
+  "likes": 30,
+  "person": false,
+  "seq": 2948
+}

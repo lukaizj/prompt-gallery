@@ -1,0 +1,35 @@
+Version 1 — At the organ, 50mm
+
+9:16 vertical, photoreal cinematic still. A perfumer's atelier in late afternoon. A wooden scent organ, hundreds of small glass bottles fanned in tight rows, fills the wall behind a worn worktable. A few blotter strips, a glass rod, a small brass tray. Tall window, dust hanging in a quiet stripe of side light, a little film grain.
+
+A 26-year-old adult woman, clearly adult. Warm ivory-beige skin, a faint rose at the cheeks. Shoulder-grazing warm chestnut hair, softly wavy, curtain bangs, one side tucked behind her ear. A soft oval face, dark brown almond eyes, straight quiet brows, a small muted-rose mouth, barely-there makeup. Slim waist, long legs, a full bust and a curvy figure. Reserved, still, her attention on the blotter, then just barely aware of the camera, no smile.
+
+She wears a pale sage shirt, open at the chest, as if it might slip further but doesn't quite. A short warm-stone skirt, the hem high on her thighs. In one hand, a thin paper blotter; the other rests on the worktable. Her weight soft, body turned three-quarters toward the window. Leave room for the look to feel accidental and alive.
+
+Late-afternoon side light from the tall window as the key, warm wood and bottle-glass fill, soft falloff into the organ, faint rim in her hair, specular highlights on skin, the bottles, and the edge of the shirt. 50mm, three-quarter figure, intimate lifestyle photograph.
+
+Negative prompt: underage, childlike face, plastic skin, extra fingers, broken anatomy, hard flash, text, watermark, logo, explicit nudity.
+
+Version 2 — Across the table, 35mm
+
+9:16 vertical, photoreal cinematic still. Shot from across the worn worktable of a perfumer's atelier in late afternoon, looking toward the wooden scent organ. Rows of small glass bottles recede behind her, a glass rod and a brass tray in the foreground, a quiet stripe of side light from the tall window, a little film grain.
+
+A 26-year-old adult woman, clearly adult. Warm ivory-beige skin, a faint rose at the cheeks. Shoulder-grazing warm chestnut hair, softly wavy, curtain bangs, one side tucked behind her ear. A soft oval face, dark brown almond eyes, straight quiet brows, a small muted-rose mouth, barely-there makeup. Slim waist, long legs, a full bust and a curvy figure. Reserved, standing in the stripe of light, blotter in one hand, her gaze just off the lens.
+
+She wears a pale sage shirt, open at the chest, as if it might slip further but doesn't quite. A short warm-stone skirt, the hem high on her thighs. Her other hand rests lightly on the table edge, her weight soft on one hip. Leave room for the look to feel accidental and alive.
+
+Slightly low camera across the table. Late-afternoon window light as the key, the organ falling softer behind the bottles, specular highlights on skin, glass, and the stretched shirt. 35mm, medium-full figure, intimate lifestyle photograph.
+
+Negative prompt: underage, childlike face, plastic skin, extra fingers, broken anatomy, hard flash, text, watermark, logo, explicit nudity.
+
+Version 3 — In the stripe, 85mm
+
+9:16 vertical, photoreal cinematic still. Tight crop inside a perfumer's atelier in late afternoon. A quiet stripe of window light wraps her, rows of small bottles falling soft and dark behind, a little film grain.
+
+A 26-year-old adult woman, clearly adult. Warm ivory-beige skin, a faint rose at the cheeks. Shoulder-grazing warm chestnut hair, softly wavy, curtain bangs, a few strands loose at her temple. A soft oval face, dark brown almond eyes, straight quiet brows, a small muted-rose mouth, barely-there makeup. Slim waist, a full bust and a curvy figure. Reserved, her gaze held just off the lens, no smile, the blotter lowered out of the tight frame.
+
+She wears a pale sage shirt, open at the chest, as if it might slip further but doesn't quite. Tight crop: her face close, late light wrapping her cheek and collarbones, the open shirt and full bust filling the lower frame, fabric still just covering. Leave room for the look to feel accidental and alive.
+
+Late-afternoon light wrapping her, the warm wood and bottle-glass of the organ behind, specular highlights on lips, skin, and the edge of the shirt. 85mm, intimate close crop, lifestyle photograph.
+
+Negative prompt: underage, childlike face, plastic skin, extra fingers, broken anatomy, hard flash, text, watermark, logo, explicit nudity.

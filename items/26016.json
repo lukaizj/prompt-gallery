@@ -1,0 +1,14 @@
+{
+  "id": "26016",
+  "title": "彩虹发色猫耳少女插画，笔触极简，数字油画风格",
+  "category": "插画艺术",
+  "subcategory": "涂鸦画",
+  "width": 1200,
+  "height": 960,
+  "prompt": "我想要一张笔触极简的手绘风格插画，描绘 {argument name=\"characters\" default=\"一位美丽的彩虹发色猫耳少女和她温柔的猫耳朋友\"}。你能生成一张类似 Midjourney 风格、质感清晰的数字油画吗？",
+  "image": "images/26016.jpg",
+  "thumb": "images/thumbs/26016.webp",
+  "likes": 38,
+  "person": false,
+  "seq": 6761
+}

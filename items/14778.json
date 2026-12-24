@@ -1,0 +1,14 @@
+{
+  "id": "14778",
+  "title": "古风ARPG永恒意志截图",
+  "category": "游戏",
+  "subcategory": "游戏",
+  "width": 1199,
+  "height": 675,
+  "prompt": "生成一张以 {argument name=\"theme\" default=\"'A Will Eternal'\"} 为主题的古代 ARPG MMO 开放世界游戏截图。",
+  "image": "images/14778.jpg",
+  "thumb": "images/thumbs/14778.webp",
+  "likes": 24,
+  "person": false,
+  "seq": 7386
+}

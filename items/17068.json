@@ -1,0 +1,14 @@
+{
+  "id": "17068",
+  "title": "花卉灵感女装设计",
+  "category": "产品电商",
+  "subcategory": "餐饮产品设计",
+  "width": 900,
+  "height": 1200,
+  "prompt": "以这款 {argument name=\"object\" default=\"花卉\"} 为灵感，设计一套 {argument name=\"style\" default=\"优雅风格\"} 的女性服装。",
+  "image": "images/17068.jpg",
+  "thumb": "images/thumbs/17068.webp",
+  "likes": 44,
+  "person": false,
+  "seq": 7173
+}

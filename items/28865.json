@@ -1,0 +1,14 @@
+{
+  "id": "28865",
+  "title": "时尚办公装：解扣白衬衫配蕾丝吊带",
+  "category": "性感写真",
+  "subcategory": "大凶美女",
+  "width": 900,
+  "height": 1200,
+  "prompt": "她穿着一件 {argument name=\"shirt color\" default=\"挺括的白色\"} 长袖衬衫，领口挺括，整体风格时尚，适合办公穿着。衬衫最上面的扣子解开，露出里面 {argument name=\"inner wear color\" default=\"酒红色\"} 的蕾丝吊带。她身材比例匀称。一条黑色领带 {argument name=\"tie pattern\" default=\"带有均匀分布的白色波点\"} 松散地挂在脖子上，垂在衬衫前襟。她手腕上戴着一块银色腕表，精致的耳环捕捉并反射着环境光。服装质感极其逼真，包括衬衫平滑的棉质面料、精细的蕾丝细节以及带有图案的领带。",
+  "image": "images/28865.jpg",
+  "thumb": "images/thumbs/28865.webp",
+  "likes": 49,
+  "person": false,
+  "seq": 5229
+}

@@ -1,0 +1,1 @@
+仅为该角色创建一份角色设定集。使角色的外观保持自然，头身比为 {argument name="head to body ratio" default="7.5-8.0"}。

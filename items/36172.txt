@@ -1,0 +1,153 @@
+sunshine...
+
+Nano banana Pro🍌
+
+{
+
+"meta": {
+
+"image_dna": {
+
+"type": "Photo",
+
+"orientation_lock": "LOCKED: Orientation preserved 21:9",
+
+"sensor_emulation": "Sony Alpha a7S III / Panoramic Crop"
+
+}
+
+},
+
+"spatial_orientation_engine": {
+
+"subject_facing_direction": "CAMERA (Face turned to lens)",
+
+"body_rotation": "Prone (lying on stomach), feet off-screen Left, Head on Right. Torso angled away from sun.",
+
+"camera_position_relative": "Ground Level / Low Angle (Eye-level with subject)"
+
+},
+
+"camera_optics_and_geometry": {
+
+"lens_profile": {
+
+"focal_length": "35mm (Environmental Portrait)",
+
+"aperture": "f/2.8 (Soft background separation)",
+
+"lens_character": "Golden Hour Warmth / Cinematic Flare"
+
+},
+
+"optical_flaws": [
+
+"Heavy Lens Flare (Left side)",
+
+"Atmospheric Haze",
+
+"Loss of contrast in shadow areas due to glare"
+
+]
+
+},
+
+"environment_and_physics": {
+
+"lighting_engine": {
+
+"primary_source": "Sunset (Directly behind subject to the Left)",
+
+"radiosity_color_bleed": "CRITICAL: Intense golden-orange rim light on left shoulder, hair, and cheek. Warm bounce from sand onto face.",
+
+"shadow_structure": "Face is in open shade, illuminated by ambient sky and sand bounce.",
+
+"volumetrics": "Hazy sea air, sun glowing through atmosphere"
+
+},
+
+"surface_physics": {
+
+"weather_impact": "Mild breeze (hair tousled), sand sticking to skin (buttocks)",
+
+"material_response": "Plastic earring specular highlights, Skin subsurface scattering intense on ear/shoulder due to backlight"
+
+}
+
+},
+
+"scene_text_ocr": {
+
+"detected": false,
+
+"content": []
+
+},
+
+"objects_and_actors": [
+
+{
+
+"id": "MAIN_SUBJECT",
+
+"role": "Identity Swap Target",
+
+"pose_engineering": {
+
+"skeletal_rig": "Lying prone on sand, back arched slightly, neck rotated to face camera.",
+
+"gaze_vector": "Direct eye contact with lens, slight pout/neutral expression.",
+
+"interaction_physics": "Body weight sinking into sand, elbows likely supporting weight (unseen)."
+
+},
+
+"physiological_state": {
+
+"body_temp_visuals": "Flushed/Sunburn blush on cheeks and nose.",
+
+"skin_light_interaction": "Velvety texture in shadow, bright rim light on edges."
+
+},
+
+"clothing_simulation": {
+
+"garment_stack": "Pink Bikini (Bottoms visible),
+
+"fabric_mechanics": "Bikini fabric tight against skin. Earrings dangling vertically due to gravity.",
+
+"texture_and_wear": "Sand grains adhering to skin on buttocks and lower back."
+
+},
+
+"identity_placeholders": {
+
+"skin_tone": "[[USE_REFERENCE_SKIN]]",
+
+"face_structure": "[[USE_REFERENCE_FACE]]",
+
+"hair_style": "[[USE_REFERENCE_HAIR]]"
+
+}
+
+}
+
+],
+
+"off_screen_context": {
+
+"reflections": "Sunset horizon line reflected in eyes",
+
+"implied_elements": "Ocean waves to the left, palm trees to the far right"
+
+},
+
+"generation_keywords": {
+
+"positive": "Photorealistic, Panoramic, Sunset, Beach, Golden Hour, Backl, Platinum Blonde, Sand texture, Lens Flare, Cinematic, 8k",
+
+"negative": "Midday sun, cold lighting, standing pose, studio background, cartoon, oversaturated"
+
+}
+
+}

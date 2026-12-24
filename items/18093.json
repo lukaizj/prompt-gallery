@@ -1,0 +1,14 @@
+{
+  "id": "18093",
+  "title": "原照温馨剪贴簿风编辑，迷你人偶互动",
+  "category": "插画艺术",
+  "subcategory": "手绘标注",
+  "width": 899,
+  "height": 1199,
+  "prompt": "Transform the reference image into a {argument name=\"style\" default=\"cozy scrapbook-style edit\"} while preserving the same subject, pose, lighting, and background. Add small {argument name=\"miniature style\" default=\"chibi mini versions\"} of the person around the scene (on shoulder, table, etc.), matching face, outfit, and vibe, doing activities like reading, posing, taking photos, relaxing. Overlay cute handwritten doodles (hearts, stars, arrows, sparkles) and short captions. Use a {argument name=\"color palette\" default=\"soft pastel palette (white, pink, peach, blue)\"} with a clean but visually rich layout.\nStyle: warm, dreamy, cozy Instagram aesthetic, soft depth of field, detailed and playful.\nFinal image must look like the same original photo enhanced not changed.",
+  "image": "images/18093.jpg",
+  "thumb": "images/thumbs/18093.webp",
+  "likes": 17,
+  "person": false,
+  "seq": 6578
+}

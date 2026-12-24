@@ -1,0 +1,14 @@
+{
+  "id": "36479",
+  "title": "黑衣泳装少女，户外石庭，自信姿态",
+  "category": "性感写真",
+  "subcategory": "大凶美女",
+  "width": 1080,
+  "height": 1444,
+  "prompt": "Comatozze Portrait.\n\n1. Open @Grok \n2. Select Your image \n3. Prompt Write \n\nPrompt:\n\n{\n  \"prompt_data\": {\n    \"subject\": {\n      \"demographics\": \"Young woman, 20s, female model, light complexion\",\n      \"hair\": \"Sleek brown hair, pulled back tightly into a bun or ponytail, neat hairline\",\n      \"face\": \"Neutral expression, slight pout, soft makeup, winged eyeliner, looking directly at camera\",\n      \"body\": \"Curvy hourglass figure, wide hips, voluptuous physique, visible tattoo script on upper chest/sternum\",\n      \"pose\": \"Standing facing forward, hands grasping waist/hips, accentuating curves, confident posture\"\n    },\n    \"apparel\": {\n      \"main_piece\": \"Black one-piece bodysuit or swimsuit, high-cut leg openings, halter neck style, deep neckline\",\n      \"accessories\": \"Detached black long sleeves (shrug style), creating a cutout effect at the shoulders\",\n      \"details\": \"White text logo reading '1win' on the upper waist/underbust area\"\n    },\n    \"environment\": {\n      \"location\": \"Outdoor luxury patio or terrace, day time\",\n      \"background_elements\": \"White classical stone balustrade (railing), blurred green foliage/trees, hints of pink bougainvillea flowers\",\n      \"lighting\": \"Natural sunlight, soft shadows, golden hour glow, bright outdoor ambience\"\n    },\n    \"technical_specs\": {\n      \"camera_style\": \"Portrait photography, medium shot, eye-level angle\",\n      \"visual_quality\": \"High resolution, 8k, photorealistic, sharp focus on subject, depth of field, bokeh background, highly detailed skin texture\",\n      \"aesthetic\": \"Instagram influencer aesthetic, summer vibes, glamorous\"\n    },\n    \"full_combined_prompt\": \"Photorealistic portrait of a young woman with a curvy hourglass figure standing on a sunny luxury patio. She has sleek brown hair pulled back tightly and is wearing a black high-cut one-piece bodysuit with the text '1win' printed in white on the front, paired with detached long black sleeves. She has a small script tattoo on her sternum. Her hands are placed on her wide hips. Background features a blurred white stone balustrade and lush greenery with pink flowers. Soft natural lighting, 8k resolution, highly detailed, depth of field.\"\n  }\n}",
+  "image": "images/36479.jpg",
+  "thumb": "images/thumbs/36479.webp",
+  "likes": 0,
+  "person": false,
+  "seq": 5647
+}

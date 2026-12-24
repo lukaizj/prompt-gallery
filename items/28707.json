@@ -1,0 +1,14 @@
+{
+  "id": "28707",
+  "title": "高达机甲拦截瞬间",
+  "category": "游戏",
+  "subcategory": "高达",
+  "width": 960,
+  "height": 1200,
+  "prompt": "{argument name=\"robot\" default=\"巨型机器人\"} 拦截完成",
+  "image": "images/28707.jpg",
+  "thumb": "images/thumbs/28707.webp",
+  "likes": 32,
+  "person": false,
+  "seq": 7416
+}

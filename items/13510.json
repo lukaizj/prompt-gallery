@@ -1,0 +1,14 @@
+{
+  "id": "13510",
+  "title": "日式饮料海报：清爽亚洲女性闭眼仰望",
+  "category": "产品电商",
+  "subcategory": "女性产品海报",
+  "width": 1200,
+  "height": 1200,
+  "prompt": "{\n  \"type\": \"日式饮料广告海报\",\n  \"subject\": {\n    \"description\": \"年轻亚洲女性，侧面视角，{argument name=\\\"subject vibe\\\" default=\\\"闭眼，向上看，感受清爽\\\"}\",\n    \"appearance\": \"湿发，湿润的皮肤，透明白色上衣\",\n    \"environment\": \"漂浮的水滴，明亮的蓝天，阳光明媚的灯光\"\n  },\n  \"product\": {\n    \"type\": \"铝制饮料罐\",\n    \"placement\": \"右下角\",\n    \"design\": \"白黄渐变色，带有冷凝水珠\",\n    \"branding\": \"{argument name=\\\"product name\\\" default=\\\"YUZU SPARK\\\"} 使用大号衬线字体，下方标注 'ユズスパーク'\",\n    \"illustration\": \"黄色 {argument name=\\\"flavor fruit\\\" default=\\\"柚子\\\"} 果实及绿叶\",\n    \"props\": \"罐后放置 2 个完整的黄色柚子及绿叶\"\n  },\n  \"layout\": {\n    \"top_left\": \"带有星爆图标和 'KIRARA' 的标志\",\n    \"main_copy_left\": \"大号竖排黑色文字：{argument name=\\\"main headline\\\" default=\\\"ゆず香る、新しいわたし。\\\"}\",\n    \"sub_copy_left\": \"黄色胶囊形状内的竖排黑色文字：'がんばる日々に、やさしいごほうびを。'\",\n    \"script_text\": \"黄色草书文字：'Refresh!'\",\n    \"right_copy\": \"带有下划线的白色手写文字：'私を、ほどくひとしゅわ。'\",\n    \"badges\": [\n      { \"position\": \"左下角\", \"style\": \"黄色圆圈\", \"text\": \"{argument name=\\\"badge text\\\" default=\\\"国産ゆず果汁3%\\\"}\" },\n      { \"position\": \"中右侧\", \"style\": \"黄色圆圈\", \"text\": \"NEW\" }\n    ],\n    \"bottom_text\": \"小号黑色文字：'すっきり、軽やか。やさしい甘さのご褒美時間。'\",\n    \"footer\": \"纯黄色横条，包含产品名称、标语 'やさしさ弾ける、ゆずの微炭酸。' 以及方框文字 '数量限定発売中'\"\n  }\n}",
+  "image": "images/13510.jpg",
+  "thumb": "images/thumbs/13510.webp",
+  "likes": 28,
+  "person": false,
+  "seq": 7136
+}

@@ -1,0 +1,14 @@
+{
+  "id": "17565",
+  "title": "伦敦微缩城，雪中俯视45°",
+  "category": "车辆机械",
+  "subcategory": "3D",
+  "width": 800,
+  "height": 1200,
+  "prompt": "等轴测 3D 卡通 / PBR 材质 / 天气集成 / 微缩城市 / 俯视 45° / {argument name=\"city name\" default=\"London\"} / {argument name=\"weather\" default=\"Snow\"}",
+  "image": "images/17565.jpg",
+  "thumb": "images/thumbs/17565.webp",
+  "likes": 46,
+  "person": false,
+  "seq": 7306
+}

@@ -1,0 +1,14 @@
+{
+  "id": "27695",
+  "title": "科技感未来城市 输入英文品牌名 产品展示海报",
+  "category": "产品电商",
+  "subcategory": "美食产品海报",
+  "width": 900,
+  "height": 1200,
+  "prompt": "[主题]: [{argument name=\"theme\" default=\"输入主题\"}]\n[英文品牌名]: [{argument name=\"English brand name\" default=\"输入英文品牌名\"}]\n[中文品牌名]: [{argument name=\"Chinese brand name\" default=\"输入中文品牌名\"}]\n[主标题]: [{argument name=\"main title\" default=\"输入大标题\"}]\n[英文副标题]: [输入英文副标题]\n[比例]: [3:4 / 4:5]\n[主色调]: [输入主色调]\n[点缀色]: [输入点缀色]\n[主要视觉主体]: [输入产品]",
+  "image": "images/27695.jpg",
+  "thumb": "images/thumbs/27695.webp",
+  "likes": 32,
+  "person": false,
+  "seq": 7227
+}

@@ -1,0 +1,1 @@
+将这张 {argument name="pet" default="猫咪"} 的照片转换为适合 {argument name="platform" default="社交媒体平台"} 的头像。请尽情发挥你的 {argument name="style" default="网络潮流感"}。

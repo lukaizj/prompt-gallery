@@ -1,0 +1,14 @@
+{
+  "id": "28714",
+  "title": "黑猫忍者冒险视觉图",
+  "category": "游戏",
+  "subcategory": "游戏",
+  "width": 960,
+  "height": 1200,
+  "prompt": "{argument name=\"profession\" default=\"独行冒险者\"} {argument name=\"attribute\" default=\"忍者\"} {argument name=\"race\" default=\"黑猫兽人\"}",
+  "image": "images/28714.jpg",
+  "thumb": "images/thumbs/28714.webp",
+  "likes": 7,
+  "person": false,
+  "seq": 7417
+}

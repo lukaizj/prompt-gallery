@@ -1,0 +1,14 @@
+{
+  "id": "22367",
+  "title": "角色分镜故事板生成",
+  "category": "动漫二次元",
+  "subcategory": "角色板or三视图",
+  "width": 1199,
+  "height": 675,
+  "prompt": "使用此图像创建一个 {argument name=\"layout\" default=\"3×3\"} 的分镜故事板。",
+  "image": "images/22367.jpg",
+  "thumb": "images/thumbs/22367.webp",
+  "likes": 34,
+  "person": false,
+  "seq": 3178
+}

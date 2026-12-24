@@ -1,0 +1,14 @@
+{
+  "id": "17279",
+  "title": "度假胜地无边泳池，日落剪影浪漫夜",
+  "category": "海报设计",
+  "subcategory": "商业海报",
+  "width": 1199,
+  "height": 675,
+  "prompt": "为位于 {argument name=\"location\" default=\"[地点]\"} 的 {argument name=\"resort name\" default=\"[度假村名称]\"} 生成一份豪华度假胜地广告，包含无边泳池、海洋日落、优雅的情侣剪影、温暖的自然光、高端酒店排版、宁静宽敞的布局，以及电影般的天堂氛围。",
+  "image": "images/17279.jpg",
+  "thumb": "images/thumbs/17279.webp",
+  "likes": 50,
+  "person": false,
+  "seq": 4158
+}

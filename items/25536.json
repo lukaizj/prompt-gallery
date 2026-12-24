@@ -1,0 +1,14 @@
+{
+  "id": "25536",
+  "title": "现代健身女神，光影交织海报",
+  "category": "人像写真",
+  "subcategory": "高端女性杂志",
+  "width": 1200,
+  "height": 960,
+  "prompt": "创作一张高端现代健身宣传海报，展示 {argument name=\"model\" default=\"一位美丽的运动型女性健身模特\"} 在单一艺术构图中融合的多种动态健身姿势（非独立方框或拼贴画框）。\n\n风格：奢华健身品牌广告，电影级灯光，高端商业摄影，超写实，8K 画质，焦点清晰，细腻的皮肤纹理，专业健身房环境。\n\n配色方案：{argument name=\"colors\" default=\"黑色、白色、银色以及霓虹粉色点缀\"}。\n\n背景：具有戏剧性灯光的现代豪华健身房，健身器材，微妙的烟雾效果，景深，充满动力的氛围。\n\n自然融入设计的文字元素：\n\n[ STRONGER EVERY DAY ]\n\nTrain Hard • Stay Consistent • Get Results\n\n✓ 力量\n✓ 自信\n✓ 活力\n✓ 健康\n\n[ NO EXCUSES • JUST RESULTS ]\n\n\"Your only competition is the person you were yesterday.\"\n\n[ PROGRESS > PERFECTION ]\n\nStart Today. Transform Tomorrow.\n\n排版应采用粗体、现代且高端的字体，并在关键短语周围使用高亮括号。布局简洁，社交媒体海报设计，Instagram 健身活动风格，构图引人注目，专业广告品质。\n\n纵横比：4:5 竖屏\n超写实\n商业健身品牌推广\n高细节\n高端海报设计",
+  "image": "images/25536.jpg",
+  "thumb": "images/thumbs/25536.webp",
+  "likes": 70,
+  "person": false,
+  "seq": 1145
+}

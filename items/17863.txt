@@ -1,0 +1,1 @@
+设计一款奢华印章，采用目前在儿童中流行的 {argument name="style" default="bonbon drop 贴纸风格"}，并兼具 {argument name="type" default="印章式"} 的质感。

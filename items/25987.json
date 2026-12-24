@@ -1,0 +1,14 @@
+{
+  "id": "25987",
+  "title": "电商产品信息图：高影响力产品展示",
+  "category": "产品电商",
+  "subcategory": "电子产品海报",
+  "width": 797,
+  "height": 1200,
+  "prompt": "制作一张高影响力的电商产品信息图，展示“{argument name=\"product name\" default=\"Apple Pods Pro 3\"}” {argument name=\"product type\" default=\"无线耳机\"}。",
+  "image": "images/25987.jpg",
+  "thumb": "images/thumbs/25987.webp",
+  "likes": 36,
+  "person": false,
+  "seq": 7215
+}

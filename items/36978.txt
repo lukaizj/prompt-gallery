@@ -1,0 +1,26 @@
+Create image: use the attached image. A quiet summer morning inside a charming European apartment overlooking a peaceful historic street. The subject sits comfortably on the floor beside open balcony doors while reading a well-loved book. One leg stretches toward the balcony railing while the other remains loosely bent beneath a soft knitted blanket. She appears completely absorbed in the pages, unaware of the camera. Her expression feels calm, wistful, dreamy, and emotionally distant, as if she has nowhere to be and no plans for the day. Windswept hair with natural movement drifts gently through the apartment from the breeze entering through the open balcony doors.
+
+She wears a simple orange bralette, sexy but not everly sexualized, delicate jewelry, and a cozy cream knitted blanket draped across her lap. A warm one cup of tea sits nearby beside an open book resting on the wooden floor. The balcony overlooks elegant cream-colored European architecture with wrought-iron railings, flowering balconies, leafy trees, and sunlit stone facades.
+
+The image is photographed from an awkward handheld angle as if someone quietly snapped a quick photo while walking past the room. The framing feels accidental rather than composed. The subject is not centered perfectly. Parts of the balcony doors, blanket, floor, and foreground objects are cropped awkwardly by the frame.
+
+Snapshot captured on a cheap 2000s low-resolution toy digital camera, heavy motion blur, intentionally crooked and tilted framing, accidental composition, harsh direct pop-up flash causing strange illumination despite the bright daylight, overexposed white highlights, intense digital noise and heavy sensor grain, low-fidelity slightly faded colors, mild contrasts, chromatic aberration at the edges, lens flare, prism, 0.3-megapixel quality, looks like an extreme blurry candid photo uploaded from an old toy camera, no AI-perfection, raw and amateurish, authentic nostalgic texture.
+
+Slight focus miss, motion smear, low-resolution facial details, sensor noise, JPEG artifacts, and compression damage are visible across the face exactly as they would appear from a cheap toy digital camera.
+
+Do not preserve modern beauty-photo clarity.
+
+Do not protect facial sharpness.
+
+The subject remains recognizable despite image degradation. The subject occupies 65% of the frame
+
+Large foreground obstruction from a partially clipped teacup, book, blanket folds, and balcony door frame occupies a significant portion of the frame. Extreme off-balance composition. Camera not leveled. Subject positioned awkwardly near one side of the frame. Parts of the room, balcony railing, and foreground elements are clipped by the frame edge.
+
+The image should feel like a forgotten candid photo uploaded to an old social-media site in the mid-2000s. Raw, amateurish, imperfect, accidental, nostalgic, and unpolished. Captured-memory realism rather than aesthetic photography.
+
+Add more blur across the entire photo. Add super thick plastic toy-lens softness, motion smear, focus miss, smeared highlights, low-resolution detail loss, heavy JPEG compression, sensor noise, and degraded detail on the subject's face, hair, hands, blanket, books, teacup, balcony, buildings, and sky.
+
+--ar 4:5
+
+Negative prompt:
+beauty filter, modern smartphone quality, DSLR quality, cinematic grading, HDR photography, professional composition, studio lighting, ultra sharp face, perfect skin, flawless focus, fashion editorial, influencer photo, polished digital rendering, AI perfection, hyper-detailed eyes, premium camera quality, luxury portrait photography

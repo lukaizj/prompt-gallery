@@ -1,0 +1,41 @@
+Generate a 3×3 photo grid.
+
+Fully preserve the face, hairstyle, and outfit from the uploaded image in all panels.
+
+The person should make a cute, funny, and slightly weird expression and pose, and the same expression & pose must be consistent across all 9 panels.
+
+Each panel should use a different camera angle.
+
+Use the following angles, in varied composition and framing:
+
+1. High angle (top-down)
+
+2. Low angle (from below)
+
+3. Eye-level straight-on
+
+4. Dutch angle (slightly tilted)
+
+5. Close-up low angle
+
+6. Over-the-shoulder angle
+
+7. Wide shot from the side
+
+8. 45-degree angle from the front
+
+9. Slight bird's-eye angle
+
+Style Requirements:
+
+•Photorealistic, clean lighting
+
+•Real camera lens rendering
+
+•No illustration or cartoon look
+
+•Same outfit, face, and hairstyle across all images
+
+•The pose and expression stay identical across the grid
+
+•Modern, minimal aesthetic

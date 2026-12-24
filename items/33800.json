@@ -1,0 +1,19 @@
+{
+  "id": "33800",
+  "title": "海边晒腿少女，iPhone超写实",
+  "category": "性感写真",
+  "subcategory": "大凶美女",
+  "width": 941,
+  "height": 1672,
+  "prompt": "腿比命长系列 - Demon Slayer特辑 - 写实风格\n---\n请使用下面的prompt生成8张独立的图片（注意，不是collage多张图片到一张图片，而是4张独立图片）：\n比例：9:16\n主题：{女孩}坐在海边沙滩上晒太阳，腿直直的伸向镜头方向\n风格：photorealistic 超写实；\n拍摄器材：iPhone16 Pro后置摄像头+人像模式+Live Photo\n构图：莫兰迪色调的纯色色块作为骨架\n镜头：worm eye view，超广角；有明显的透视畸变；\n人物：{女孩} random pick from adult female character from {Demon Slayer} ，东亚审美，韩系Kpop女神范儿，眼睛大而清透，水润唇彩，牛奶肌肤白皙；detailed skin texture with a few moles & clear detailed skin pores；高鼻梁，鹅蛋脸，尖下巴；身材纤细匀称，尤其腿苗条纤细笔直；\n负向约束：不要凸点；不要出现手指/脚趾缺失（或多余）等肢体瑕疵；",
+  "image": "images/33800.jpg",
+  "thumb": "images/thumbs/33800.webp",
+  "likes": 0,
+  "person": false,
+  "seq": 5395,
+  "extraImages": [
+    "images/extra/33800-1.jpg",
+    "images/extra/33800-2.jpg",
+    "images/extra/33800-3.jpg"
+  ]
+}

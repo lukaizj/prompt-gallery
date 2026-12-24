@@ -1,0 +1,1 @@
+为插画中的角色添加一个与角色风格相符的背景，替换原有的 {argument name="background state" default="plain"} 背景，并调整光影效果

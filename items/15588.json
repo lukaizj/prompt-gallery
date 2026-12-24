@@ -1,0 +1,14 @@
+{
+  "id": "15588",
+  "title": "VTuber形象插画创作提示",
+  "category": "动漫二次元",
+  "subcategory": "动漫",
+  "width": 900,
+  "height": 1200,
+  "prompt": "基于我们之前的对话内容，为我创作一张符合我个人风格的 {argument name=\"character type\" default=\"VTuber\"} 图像。",
+  "image": "images/15588.jpg",
+  "thumb": "images/thumbs/15588.webp",
+  "likes": 31,
+  "person": false,
+  "seq": 2802
+}

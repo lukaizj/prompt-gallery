@@ -1,0 +1,48 @@
+Gemini Nano Banana Pro 
+
+Prompt:
+{
+  "prompt_construction": {
+    "subject": {
+      "description": "Young woman with alternative aesthetic",
+      "hair": "long , chin-length bob, vibrant blue color, messy/tousled texture, bangs framing the face",
+      "face": "Pale complexion, soft makeup with eyeliner and rose-colored lips",
+      "body_art": [
+        "Abstract blackwork tattoo on sternum/chest featuring spiky, organic lines",
+        "Detailed illustrative tattoos on left and right arm and shoulder featuring floral and nature motifs"
+      ]
+    },
+    "attire": {
+      "top": "Cream/off-white bustier or corset top",
+      "details": "Lace trim, low-cut neckline showing cleavage, spaghetti straps, structured bodice",
+      "style": "Vintage lingerie aesthetic"
+    },
+    "accessories": {
+      "eyewear": "Round, thin metal-rimmed glasses",
+      "jewelry": [
+        "Layered necklaces with beads and silver pendants",
+        "Silver septum piercing",
+        "Vertical labret lip piercing",
+        "Multiple silver ear piercings including helix and lobe"
+      ]
+    },
+    "pose_and_action": {
+      "type": "Selfie angle",
+      "arm_position": "Right arm extended holding camera",
+      "hand_action": "Left hand resting on the side of the corset near the underarm",
+      "gaze": "Direct eye contact with the camera, mouth slightly open"
+    },
+    "environment": {
+      "location": "Indoor loft or attic space",
+      "architecture": "Slanted wooden panel ceiling, dark wood balustrade/railing in background",
+      "furniture": "Vintage floral patterned sofa (green and yellow tones)",
+      "lighting": "Warm indoor lighting, sconce or lamp visible in background",
+      "atmosphere": "Cozy, eclectic, wood-toned interior"
+    },
+    "technical_specs": {
+      "angle": "High-angle selfie",
+      "focal_length": "Wide angle (typical smartphone front camera)",
+      "lighting_quality": "Soft, diffused natural light mixed with warm ambient interior light"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "13918",
+  "title": "短视频界面：日女微笑自拍，温馨卧室背景",
+  "category": "其他",
+  "subcategory": "直播画面",
+  "width": 675,
+  "height": 1199,
+  "prompt": "{\n  \"type\": \"短视频应用界面模型\",\n  \"background_image\": {\n    \"subject\": \"{argument name=\\\"subject description\\\" default=\\\"留着长波浪深棕色头发、留着空气刘海的年轻日本女性，身穿白色罗纹上衣，化着柔和的自然妆容，对着镜头温柔微笑\\\"}\",\n    \"setting\": \"温馨的卧室，背景有床、木质搁板和干花，柔和的自然光，自拍视角\"\n  },\n  \"ui_overlay\": {\n    \"top_bar\": {\n      \"left\": \"LIVE 图标\",\n      \"center\": \"关注 | {argument name=\\\"active tab\\\" default=\\\"推荐\\\"}\",\n      \"right\": \"搜索图标\"\n    },\n    \"right_sidebar\": {\n      \"count\": 6,\n      \"elements\": [\n        \"带有粉色加号徽章的头像\",\n        \"带有 {argument name=\\\"like count\\\" default=\\\"12.4K\\\"} 的心形图标\",\n        \"带有 356 的气泡图标\",\n        \"带有 1,289 的书签图标\",\n        \"带有 204 的分享箭头图标\",\n        \"旋转的黑胶唱片图标\"\n      ]\n    },\n    \"bottom_left_caption\": {\n      \"username\": \"{argument name=\\\"username\\\" default=\\\"@ゆい | 日常をちょっとだけ♡\\\"}\",\n      \"description\": \"{argument name=\\\"caption text\\\" default=\\\"感谢大家今天的观看☺️ 祝大家度过美好的一天🕊️\\\"}\",\n      \"audio_track\": \"🎵 原创音乐 - ゆい\"\n    },\n    \"bottom_navigation\": {\n      \"count\": 5,\n      \"labels\": [\n        \"推荐\",\n        \"朋友\",\n        \"创作按钮\",\n        \"消息\",\n        \"个人资料\"\n      ]\n    }\n  }\n}",
+  "image": "images/13918.jpg",
+  "thumb": "images/thumbs/13918.webp",
+  "likes": 41,
+  "person": false,
+  "seq": 6959
+}

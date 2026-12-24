@@ -1,0 +1,14 @@
+{
+  "id": "14365",
+  "title": "蓝色闪电动画电影海报",
+  "category": "海报设计",
+  "subcategory": "电影封面",
+  "width": 848,
+  "height": 1200,
+  "prompt": "为一部名为 \"{argument name=\"title\" default=\"A Bolt from the Blue\"}\" 的虚构动画创作一张影院级电影海报。",
+  "image": "images/14365.jpg",
+  "thumb": "images/thumbs/14365.webp",
+  "likes": 15,
+  "person": false,
+  "seq": 4030
+}

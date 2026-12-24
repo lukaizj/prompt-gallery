@@ -1,0 +1,14 @@
+{
+  "id": "36264",
+  "title": "报纸编辑：报纸裙摆模特",
+  "category": "随手拍",
+  "subcategory": "随手拍",
+  "width": 832,
+  "height": 1248,
+  "prompt": "Create a Newspaper Editorial with Google Gemini Nano Banana pro 3.0\n\nPrompt\n\nUse the same face from the reference image without changing facial features \n{\n  \"subject\": {\n    \"description\": \"Young woman with soft, youthful features and long, wavy honey-blonde hair.\",\n    \"pose\": \"Frontal view, hands raised to the sides of her head running through her hair, looking directly at the camera with a neutral expression.\",\n    \"clothing\": \"A strapless, form-fitting dress constructed entirely from overlapping strips of newspaper with visible black text and headlines.\"\n  },\n  \"environment\": {\n    \"background\": \"A wall completely covered in layers of old newspaper pages, creating a monochromatic, text-heavy backdrop.\",\n    \"atmosphere\": \"Studio-style fashion photography, editorial aesthetic.\"\n  },\n  \"lighting_and_color\": {\n    \"lighting\": \"Soft, diffused front lighting; even illumination with minimal harsh shadows, highlighting the texture of the paper and the smoothness of the skin.\",\n    \"color_palette\": \"Muted and monochromatic tones of beige, cream, and grey from the newsprint, contrasted with warm, natural skin tones and blonde hair.\"\n  },\n  \"technical_details\": {\n    \"camera_settings\": \"Shot on 85mm lens, f/2.8, sharp focus on the eyes, shallow depth of field slightly softening the background texture.\",\n    \"quality\": \"High resolution, 8k, photorealistic, cinematic texture, detailed paper grain.\"\n  }\n}",
+  "image": "images/36264.jpg",
+  "thumb": "images/thumbs/36264.webp",
+  "likes": 0,
+  "person": false,
+  "seq": 6405
+}

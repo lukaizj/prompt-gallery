@@ -1,0 +1,14 @@
+{
+  "id": "17813",
+  "title": "品牌元素超现实物体 3D 广告设计",
+  "category": "海报设计",
+  "subcategory": "饮料甜品海报",
+  "width": 848,
+  "height": 1200,
+  "prompt": "为 {argument name=\"brand name\" default=\"[在此输入品牌名称]\"} 创作一个富有创意的 3D 广告，展示一个由该品牌元素构成的超现实物体。使用相匹配的背景色，在下方放置真实标语，并将 Logo 置于顶部。加入一个与该物体互动的小人，保持整体概念极简、巧妙且具有视觉冲击力。",
+  "image": "images/17813.jpg",
+  "thumb": "images/thumbs/17813.webp",
+  "likes": 29,
+  "person": false,
+  "seq": 4167
+}

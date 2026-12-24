@@ -1,0 +1,14 @@
+{
+  "id": "21318",
+  "title": "沙滩装人像拼贴，S曲线写实风格",
+  "category": "海报设计",
+  "subcategory": "9宫格",
+  "width": 901,
+  "height": 1200,
+  "prompt": "沙滩装，{argument name=\"mood style\" default=\"清纯感\"}，S 型曲线，写实风格",
+  "image": "images/21318.jpg",
+  "thumb": "images/thumbs/21318.webp",
+  "likes": 55,
+  "person": false,
+  "seq": 4285
+}

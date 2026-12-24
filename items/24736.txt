@@ -1,0 +1,3 @@
+主题：({argument name="theme" default="中国古代民间传说"})
+{argument name="story" default="八仙过海"}
+{argument name="scene" default="南柯一梦，终成空"}

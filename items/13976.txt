@@ -1,0 +1,1 @@
+生成一个 {argument name="platform" default="抖音"} 直播间界面，展示一位 {argument name="subject" default="美女"} 正在进行直播。

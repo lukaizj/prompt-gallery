@@ -1,0 +1,1 @@
+基于 {argument name="person" default="杨玉环"} 的真实历史描述，生成一张 {argument name="description" default="杨贵妃的写实照片"}，图像质量需达到 {argument name="device" default="iPhone 15 Pro"} 的水平

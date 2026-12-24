@@ -1,0 +1,14 @@
+{
+  "id": "36918",
+  "title": "Logo手绘涂鸦，鼠标乱画，粗细不一",
+  "category": "插画艺术",
+  "subcategory": "手绘标注",
+  "width": 1080,
+  "height": 1080,
+  "prompt": "[logo subject], extremely clumsy hand-drawn scribble, MS Paint style, drawn with a mouse, uneven shaky lines, messy overlapping strokes, low-quality doodle, badly filled scribbles, inconsistent proportions, childlike drawing, awkward and off, rough sketch, minimal detail, white background, 1:1 aspect ratio",
+  "image": "images/36918.jpg",
+  "thumb": "images/thumbs/36918.webp",
+  "likes": 5,
+  "person": false,
+  "seq": 6931
+}

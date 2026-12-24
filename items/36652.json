@@ -1,0 +1,17 @@
+{
+  "id": "36652",
+  "title": "江鶴旗袍，冷艳高定，3D写实人像",
+  "category": "动漫二次元",
+  "subcategory": "角色板or三视图",
+  "width": 1122,
+  "height": 1402,
+  "prompt": "{\n  \"character_id\": \"char001\",\n  \"name\": \"江鶴\",\n  \"age\": \"約35-40歲\",\n  \"gender\": \"女\",\n  \"height\": \"約168-172cm\",\n  \"body\": \"窈窕勻稱，身姿挺拔，穿著墨綠色旗袍時曲線優美\",\n  \"hair\": \"烏黑髮髻，插著一根綠得發亮的翡翠簪子\",\n  \"eyes\": \"微微上挑的丹鳳眼，眼角有一顆小小的淚痣\",\n  \"face\": \"皮膚白皙細膩，嘴唇飽滿，塗著深沉濃郁的暗紅色唇膏\",\n  \"skin\": \"白皙細膩，幾乎看不出歲月痕跡\",\n  \"clothing\": \"墨綠色真絲旗袍（剪裁合體），黑色高跟鞋\",\n  \"accessories\": [\n    \"翡翠簪子\",\n    \"香菸（經常夾在指間）\"\n  ],\n  \"personality\": [\n    \"elegant\",\n    \"calm\",\n    \"dominant\",\n    \"cold\",\n    \"calculating\",\n    \"obsessive\"\n  ],\n  \"default_expression\": \"嘴角噙著若有若無的笑意，眼神銳利審視\",\n  \"background\": \"南省江家現任家主，林星辰的秘密情人之一，為了保護林星辰之子重出江湖\",核心風格特徵\n繪畫技法：\n\nrealistic / photorealistic - 照片級寫實\n3D render / CG / AI generated - 3D渲染/AI生成\nkorean beauty / korean style - 韓系美學（臉部特徵）\nmasterpiece / best quality / ultra detailed - 最高品質\n8k / high resolution - 高解析度",
+  "image": "images/36652.png",
+  "thumb": "images/thumbs/36652.webp",
+  "likes": 1,
+  "person": false,
+  "seq": 3851,
+  "extraImages": [
+    "images/extra/36652-1.png"
+  ]
+}

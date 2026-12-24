@@ -1,0 +1,14 @@
+{
+  "id": "27161",
+  "title": "iPhone抓拍写实场景，超现实居家互动",
+  "category": "人像写真",
+  "subcategory": "纯人物摄影",
+  "width": 900,
+  "height": 1200,
+  "prompt": "写实风格的 iPhone 抓拍，充满趣味的超现实居家场景，一位真实的成年女性与一个微型手绘涂鸦小人互动，{argument name=\"interaction\" default=\"\"}",
+  "image": "images/27161.jpg",
+  "thumb": "images/thumbs/27161.webp",
+  "likes": 44,
+  "person": false,
+  "seq": 1218
+}

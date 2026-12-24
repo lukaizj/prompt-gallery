@@ -1,0 +1,171 @@
+this prompt needs to go viral. because the girl is very beautiful.
+
+Gemini Nano Banana Pro
+
+Prompt:
+
+{
+
+"subject": {
+
+"demographics": "Young adult female, early to mid 20s.",
+
+"hair": {
+
+"color": "Natural black.",
+
+"style": "Long, straight hair with a slight natural wave at the ends.",
+
+"texture": "Smooth, healthy strands, natural volume.",
+
+"movement": "Falling over shoulders and down the back, slightly swept to one side."
+
+},
+
+"face": {
+
+"shape": "Soft oval face.",
+
+"eyes": "Almond-shaped dark eyes, calm and neutral expression.",
+
+"nose": "Straight, proportionate nose.",
+
+"lips": "Full lips with natural pink tone, slightly glossy.",
+
+"skin_details": "Fair skin with smooth texture, light natural blush.",
+
+"micro_details": "Minimal makeup, clean complexion."
+
+},
+
+"body_proportions": {
+
+"build": "Curvy but natural body shape.",
+
+"upper_body": "Defined upper torso with a fitted silhouette.",
+
+"shoulders": "Soft, relaxed shoulder line.",
+
+"posture": "Upright but casual stance."
+
+},
+
+"clothing": {
+
+"top": "Fitted short-sleeve t-shirt in muted brown tone.",
+
+"fit": "Body-hugging but casual, simple neckline.",
+
+"bottom": "Light grey casual pants."
+
+},
+
+"accessories": {
+
+"jewelry": [
+
+"Minimal rings on fingers"
+
+]
+
+}
+
+},
+
+"pose": {
+
+"type": "Casual standing pose.",
+
+"orientation": "Front-facing with slight body angle.",
+
+"head_position": "Slight tilt, relaxed alignment.",
+
+"limbs": "One hand resting naturally near the waist.",
+
+"gaze": "Direct eye contact with the camera.",
+
+"spine_curvature": "Natural, relaxed posture."
+
+},
+
+"setting": {
+
+"environment": "Indoor room.",
+
+"background_elements": "Plain wall and a window with frosted glass.",
+
+"depth": "Moderate depth of field, background slightly softened."
+
+},
+
+"camera": {
+
+"shot_type": "Portrait photograph.",
+
+"angle": "Eye-level angle.",
+
+"focal_length": "Standard smartphone camera lens.",
+
+"framing": "Upper body to mid-torso framing.",
+
+"focus": "Sharp focus on face and upper body."
+
+},
+
+"lighting": {
+
+"source": "Soft indoor ambient lighting.",
+
+"direction": "Front-facing, slightly diffused.",
+
+"highlights": "Gentle highlights on face and hair.",
+
+"shadows": "Soft, minimal shadows.",
+
+"quality": "Natural and even lighting."
+
+},
+
+"mood_and_expression": {
+
+"tone": "Calm, confident, composed.",
+
+"expression": "Neutral to slightly serious.",
+
+"atmosphere": "Casual, intimate, everyday moment."
+
+},
+
+"style_and_realism": {
+
+"style": "Photorealistic.",
+
+"fidelity": "High realism with natural skin texture.",
+
+"imperfections": "Subtle natural details preserved, no heavy retouching."
+
+},
+
+"colors_and_tone": {
+
+"palette": "Neutral tones (brown, grey, skin tones).",
+
+"skin_tone": "Fair with warm undertones.",
+
+"white_balance": "Neutral indoor balance.",
+
+"contrast": "Medium contrast."
+
+},
+
+"technical_details": {
+
+"aspect_ratio": "3:4",
+
+"resolution": "High resolution.",
+
+"noise": "Minimal, natural digital grain."
+
+}
+
+}

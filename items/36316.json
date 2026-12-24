@@ -1,0 +1,18 @@
+{
+  "id": "36316",
+  "title": "18m高ロボット，新宿交差点背景",
+  "category": "动漫二次元",
+  "subcategory": "动漫",
+  "width": 1024,
+  "height": 1024,
+  "prompt": "ガンプラを元にAIで背景を付けディテールUPも指示してみた。#ChatGPT #nanobanana \n\n1枚目：Chat GPT　2枚目：Nano Banana Pro\n3枚目PGU 1/60ガンダム（原画）\n\nどちらも微妙に雰囲気が違いますが、Chat GPTのほうがディテールは荒れていますがガンダムの実機感があるように思います。\n\n【プロンプト】\n画像のロボットをよりリアルに描写して下さい、ロボットの身長は18mです、18mという高さはビルやマンションの6階くらいの高さだと言われていますのでそれを目安にロボットの高さを描写して下さい、背景は東京都新宿区の交差点風のどこか、ローアングル、リアルな写真スタイル、アスベクト比は1：1で出力して下さい",
+  "image": "images/36316.jpg",
+  "thumb": "images/thumbs/36316.webp",
+  "likes": 0,
+  "person": false,
+  "seq": 3822,
+  "extraImages": [
+    "images/extra/36316-1.jpg",
+    "images/extra/36316-2.png"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "id": "19465",
+  "title": "水果掉落溅射摄影",
+  "category": "海报设计",
+  "subcategory": "9宫格",
+  "width": 1200,
+  "height": 1200,
+  "prompt": "新鲜的 {argument name=\"food item\" default=\"水果/食物\"} 掉落至表面，产生微妙的溅射或弹跳效果，颗粒和果汁液滴悬浮在半空中，鲜艳的色彩对比，摄影棚灯光，高速捕捉，清晰对焦，极简背景。",
+  "image": "images/19465.jpg",
+  "thumb": "images/thumbs/19465.webp",
+  "likes": 16,
+  "person": false,
+  "seq": 4206
+}

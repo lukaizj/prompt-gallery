@@ -1,0 +1,17 @@
+{
+  "id": "33636",
+  "title": "电影角色概念艺术图，多角度头部特写",
+  "category": "动漫二次元",
+  "subcategory": "角色板or三视图",
+  "width": 1254,
+  "height": 1254,
+  "prompt": "Cinematic Character Concept Art Sheet (Realistic / Photorealistic Character Turnaround Style)-WHITE BACKGROUND\r\nhighly detailed, professional SHEET in a clean studio layout, similar to an animation/model sheet used in film or game production.\r\nCHARACTER CORE:\r\n- Name: {{character_name}}\r\n- Alias: {{alias}}\r\n- Gender: {{gender}}\r\n- Age: {{age}}\r\n- Height: {{height}}\r\n- Body Type: {{body_type}}\r\n- Ethnicity: {{ethnicity}}\r\n- Role: {{role}}\r\n- Archetype: {{archetype}}\r\n\r\nPERSONALITY & TRAITS:\r\n- Personality: {{personality_traits}}\r\n- Core Theme: {{core_theme}}\r\n- Emotional Range: {{emotional_range}}\r\n- Behavior Notes: {{behavior_notes}}\r\n- Speech Style / Accent: {{speech_style}}\r\n\r\n---\r\n\r\n### đ§ MAIN IDENTITY & SCALE SHEET\r\nShow full-body character turnaround:\r\n- Front view\r\n- 3/4 view\r\n- Side view\r\n- Back view\r\n\r\nCharacter should wear:\r\n{{default_outfit_description}}\r\n\r\nInclude:\r\n- Neutral pose\r\n- Consistent proportions\r\n- Clean silhouette readability\r\n\r\nAdd a vertical height scale beside the character (in cm or ft).\r\n\r\n---\r\n\r\n\r\n### đ§ HEAD DETAIL SHEET\r\nShow head from multiple angles:\r\n- Front\r\n- Side\r\n- 3/4\r\n- Top\r\n- Low angle\r\n- Dynamic angle\r\n\r\nFocus on:\r\n- Hair structure\r\n- Face proportions\r\n- Ear + jaw alignment\r\n\r\n---\r\n---\r\n\r\n### đ¨ COLOR PALETTE\r\nShow labeled swatches:\r\n{{color_palette}}\r\n\r\nInclude:\r\n- Skin tone\r\n- Hair color\r\n- Clothing palette\r\n- Accent colors\r\n\r\n---\r\n\r\n### đ WARDROBE / ACCESSORIES\r\nBreak down clothing pieces:\r\n- Top: {{top_description}}\r\n- Bottom: {{bottom_description}}\r\n- Shoes: {{shoes_description}}\r\n- Accessories: {{accessories}}\r\n\r\nOptional props:\r\n{{#if props}}\r\n- Props: {{props}}\r\n{{/if}}\r\n\r\n---\r\n\r\n### đ§ž NOTES PANEL\r\nInclude small annotation text:\r\n{{#each notes}}\r\n- {{this}}\r\n{{/each}}\r\n\r\n(e.g., ârolled sleeves for practicalityâ, âsoft layered hairâ, âalways slightly slouched postureâ)\r\n\r\n---\r\n\r\n\r\n### đŹ CLOSE-UP POSE\r\nAdd one cinematic close-up of the character:\r\n- Emotional moment\r\n- Soft lighting\r\n- Story hint\r\n\r\n---\r\n\r\nLAYOUT RULES:\r\n- Clean grid composition\r\n- Clear section headers\r\n- Balanced spacing\r\n- Minimal background noise\r\n- Professional art sheet presentation\r\n- Everything labeled and readable",
+  "image": "images/33636.png",
+  "thumb": "images/thumbs/33636.webp",
+  "likes": 35,
+  "person": false,
+  "seq": 3773,
+  "extraImages": [
+    "images/extra/33636-1.png"
+  ]
+}

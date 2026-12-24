@@ -1,0 +1,14 @@
+{
+  "id": "22581",
+  "title": "Vogue风插画，人物特征保留",
+  "category": "插画艺术",
+  "subcategory": "治愈风格",
+  "width": 900,
+  "height": 1200,
+  "prompt": "将 {argument name=\"source photo\" default=\"这张照片\"} 转换为 {argument name=\"fashion style\" default=\"Vogue 风格\"} 的时尚插画，同时保留人物身份与面部特征。极简手绘时尚草图，具有优雅的修长比例、大胆的黑色墨水轮廓、洒脱自信的线条、平涂马克笔色彩、抽象腮红点缀、图形化唇妆、风格化眼妆、富有表现力的墨水质感发丝以及简约的几何感服装。干净的白色背景，带有扫描纸张纹理，呈现现代奢华的编辑类时尚插画。",
+  "image": "images/22581.jpg",
+  "thumb": "images/thumbs/22581.webp",
+  "likes": 53,
+  "person": false,
+  "seq": 6695
+}

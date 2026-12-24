@@ -1,0 +1,17 @@
+{
+  "id": "32330",
+  "title": "分析报告头型可视化，推荐发型对比图",
+  "category": "动漫二次元",
+  "subcategory": "角色板or三视图",
+  "width": 1448,
+  "height": 1086,
+  "prompt": "Generate an image of an analysis report.\n\nFirst, analyze the head shape in the reference photo, and then visualize the results on the left.\n\nBased on head shape analysis, four best hairstyles are recommended and placed on the upper right side, while four worst hairstyles are given and placed on the lower right side.\n\nThe overall report is highly readable and has a sophisticated feel.",
+  "image": "images/32330.png",
+  "thumb": "images/thumbs/32330.webp",
+  "likes": 1,
+  "person": false,
+  "seq": 3660,
+  "extraImages": [
+    "images/extra/32330-1.png"
+  ]
+}

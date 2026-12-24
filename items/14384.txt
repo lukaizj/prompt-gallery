@@ -1,0 +1,1 @@
+一个数字手绘风格的困惑 {argument name="character style" default="动漫角色"} 涂鸦，拥有 {argument name="hair length" default="长"} 发和 {argument name="eye color" default="大大的蓝色"} 眼睛，无文字，无装饰，平涂柔和色调

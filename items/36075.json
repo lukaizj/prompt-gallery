@@ -1,0 +1,14 @@
+{
+  "id": "36075",
+  "title": "平安夜九宫格写真，简约圣诞配饰",
+  "category": "海报设计",
+  "subcategory": "9宫格",
+  "width": 896,
+  "height": 1200,
+  "prompt": "🔥最近九宫格很火啊，摸索了一套海马体精致写真，立省 399！😍\n\n刚好平安夜🎄也很应景，赶紧给前女友现女友整一套！\n\n提示词如下：\n\n{\n\n\"project_settings\": {\n\n\"task_type\": \"9-Grid Minimalist Portrait\",\n\n\"aspect_ratio\": \"3:4\",\n\n\"batch_size\": 1\n\n},\n\n\"theme_config\": {\n\n\"style\": \"Minimalist Christmas Accents\",\n\n\"intensity\": \"Subtle / Accessory only\",\n\n\"logic\": \"Keep original clean aesthetic, add only ONE festive accessory per panel\"\n\n},\n\n\"prompt_payload\": {\n\n\"structure\": \"A single contact sheet image containing a 3x3 photo grid matrix\",\n\n\"subject_base\": {\n\n\"identity\": \"Young Asian woman (Face ID)\",\n\n\"outfit\": \"Simple grey knit tank top or white t-shirt (Clean, modern look)\",\n\n\"makeup\": \"Natural, clean, fresh\"\n\n},\n\n\"festive_accents\": {\n\n\"option_1\": \"Wearing a small, cute red mini Santa hat\",\n\n\"option_2\": \"Wearing subtle brown reindeer antler headband\",\n\n\"option_3\": \"Wearing a simple red knitted scarf loosely\"\n\n},\n\n\"visual_style\": {\n\n\"background\": \"Solid light grey or white studio background (No busy Christmas trees)\",\n\n\"lighting\": \"Soft studio photography light, clean shadows\",\n\n\"color_palette\": \"Grey, White, Skin tone, with a pop of Red\"\n\n},\n\n\"expression_flow\": \"9 distinct playful expressions (Winking, Pouting, Laughing, Serious, etc.)\"\n\n}\n\n}\n\n评论放了不带圣诞元素的纯净风格👇",
+  "image": "images/36075.jpg",
+  "thumb": "images/thumbs/36075.webp",
+  "likes": 0,
+  "person": false,
+  "seq": 5005
+}

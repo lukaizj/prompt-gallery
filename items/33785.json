@@ -1,0 +1,19 @@
+{
+  "id": "33785",
+  "title": "女孩战斗特写，光影延时，莫兰迪色块",
+  "category": "性感写真",
+  "subcategory": "不漏诱惑",
+  "width": 941,
+  "height": 1672,
+  "prompt": "fierce fight ~ ONE PIECE ver.\n---\n请使用下面的prompt生成8张独立的图片（注意，不是collage多张图片到一张图片，而是8张独立图片）：\n比例：9:16\n主题：{女孩}在和敌人进行激烈战斗的特写（但敌人不入镜）；\n风格：photorealistic 超写实；\n拍摄器材：iPhone16 Pro后置摄像头+人像模式+Live Photo\n构图：莫兰迪色调的纯色色块作为骨架\n镜头：slight low angle view；快门=1s，有明显光影延时效应；\n人物：{女孩} random adult female character from {ONE PIECE} ，东亚审美，韩系Kpop女神范儿，眼睛大而清透，水润唇彩，牛奶肌肤白皙；detailed skin texture with a few moles & clear detailed skin pores；高鼻梁，鹅蛋脸，尖下巴；身材纤细匀称，尤其腿苗条纤细笔直；能看到少许但清晰的汗水；\n负向约束：不要出现手指/脚趾缺失（或多余）等肢体瑕疵；",
+  "image": "images/33785.jpg",
+  "thumb": "images/thumbs/33785.webp",
+  "likes": 0,
+  "person": false,
+  "seq": 5386,
+  "extraImages": [
+    "images/extra/33785-1.jpg",
+    "images/extra/33785-2.jpg",
+    "images/extra/33785-3.jpg"
+  ]
+}

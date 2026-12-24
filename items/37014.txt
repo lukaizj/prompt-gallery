@@ -1,0 +1,138 @@
+👇
+Create a premium social-media-style brand showcase board for “LULU Cookies”, vertical 4:5 composition, designed as a cohesive multi-panel content collage for a boutique cookie brand. The final image should feel like a polished Instagram campaign board with warm commercial photography, youthful sweetness, premium branding, and highly shareable visual energy.
+
+Overall structure:
+Build a clean multi-panel collage made of 5 to 6 content blocks in different sizes, similar to a premium social campaign layout. One large hero panel should dominate the composition, surrounded by smaller supporting panels featuring cookies, lifestyle interactions, product stacks, and branded poster-style ad tiles. The collage must feel unified, bright, sweet, modern, and commercially believable.
+
+Core brand identity:
+Brand name:
+“LULU Cookies”
+Chinese support name:
+“LULU曲奇”
+The brand should feel:
+sweet,
+warm,
+playful,
+freshly baked,
+soft-baked,
+youthful,
+boutique,
+premium,
+social-media friendly.
+Avoid cheap bakery branding or supermarket cookie aesthetics.
+
+Main hero panel:
+A mature Japanese-Korean Asian woman in her late 20s appears in the largest panel, smiling warmly and confidently. She has natural refined facial features, healthy elegant proportions, luminous realistic skin texture, soft glossy makeup, and long smooth dark hair. She holds one cookie near her eye or near her smile in a playful premium pose, while holding another cookie in the other hand. She wears soft neutral knitwear in warm beige, cream, or cookie-brown tones. Her expression feels joyful, stylish, and inviting, not influencer-cheap, but premium and friendly.
+
+Supporting panels:
+1. A product close-up panel showing two or three premium cookies stacked or floating, with rich chocolate chips and buttery texture.
+2. A lifestyle panel showing the same woman taking a bite of a cookie with a soft happy expression.
+3. A product poster panel featuring a cookie stack or cookie cluster with a short headline.
+4. A detailed food close-up panel showing broken cookie texture, gooey chocolate filling, and crumb detail.
+5. A simple branded social-copy panel with cookies and short campaign text.
+All panels should feel like parts of one brand content system.
+
+Cookie styling:
+The cookies must look ultra-realistic, rich, buttery, warm, and highly appetizing:
+golden-brown edges,
+soft chewy centers,
+dark chocolate chunks,
+slight cracked surface,
+fresh-baked warmth,
+a few floating crumbs,
+subtle chocolate pieces,
+premium bakery realism.
+The cookies should appear in almost every panel as repeating visual anchors.
+
+Floating elements:
+Scatter floating cookies, chocolate chips, and small crumbs across the collage edges to create a playful and immersive branded environment. Keep this controlled and premium, not messy.
+
+Color system:
+Use a warm, saturated dessert palette:
+golden yellow,
+cookie beige,
+vanilla cream,
+caramel brown,
+soft cocoa brown,
+small milk-chocolate accents.
+Background blocks should alternate between warm yellow and cream-beige, with soft circles or rounded shapes behind subjects to create a cheerful premium ad feel.
+
+Typography system:
+Typography must be highly art-directed and designed like a real premium social campaign. All Chinese and English text must feel rounded, youthful, polished, and visually branded. No crude bold black fonts, no default type, no messy social meme style.
+Use:
+rounded boutique display lettering,
+clean geometric sans-serif support text,
+soft premium headline hierarchy,
+careful spacing and balance,
+occasional sticker-like callout labels.
+The typography should feel sweet, modern, and professionally branded.
+
+Recommended visible text across the panels:
+Main brand:
+“LULU Cookies”
+Chinese support:
+“LULU曲奇”
+
+Campaign lines:
+“Fresh Baked, Soft Delight.”
+“Soft & Chewy”
+“Made with Love”
+“Warm Cookies. Good Mood.”
+“你的甜点时刻”
+“软心浓香”
+“一口就喜欢”
+“今日份小甜蜜”
+
+Optional feature line:
+“Classic Chocolate Chip”
+“Chocolate Filled Cookies”
+“Fresh Batch Daily”
+
+Text placement:
+Each panel can include one short line or one badge-like callout.
+Do not overload the collage with too much text.
+The largest text should appear in one or two poster-style panels only.
+Typography should integrate naturally with the product and portraits like real social campaign content.
+
+Brand applications:
+Packaging can appear subtly in some panels:
+cookie sleeve,
+small cookie bag,
+paper wrap,
+sticker seal.
+Keep packaging minimal and consistent with the same warm palette and logo.
+
+Lighting:
+Use premium warm studio lighting and soft natural bakery-style highlights:
+golden glow,
+soft shadows,
+clean skin detail,
+rich cookie texture,
+gentle contrast,
+commercial dessert photography finish,
+8K detail.
+
+Mood:
+sweet,
+playful,
+saturated,
+refined,
+friendly,
+premium,
+social-ready,
+high-appetite,
+young and warm.
+
+Style:
+premium cookie brand social campaign,
+multi-panel collage layout,
+boutique bakery advertising,
+warm dessert photography,
+editorial branding content,
+art-directed typography,
+ultra-realistic cookie texture,
+vertical 4:5,
+globally premium finish.
+
+Negative prompt:
+watermark, signature, UI, app interface, random text artifacts, unreadable text, gibberish logo, low-end fonts, crude bold black font, cheap social ad style, cluttered collage, greasy cookies, plastic-looking chocolate, low resolution, blurry panels, noisy image, childish bakery branding, overdone cartoon elements, inconsistent colors, awkward hands, distorted cookies

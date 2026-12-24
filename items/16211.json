@@ -1,0 +1,14 @@
+{
+  "id": "16211",
+  "title": "日本少女床榻悠闲时光",
+  "category": "随手拍",
+  "subcategory": "随手拍",
+  "width": 800,
+  "height": 1200,
+  "prompt": "{argument name=\"aesthetic\" default=\"柔和梦幻的编辑风美学\"}, 漫射自然光，轻微过曝，柔和高光晕染，低对比度，柔和色调，温和的粉色暖调，细腻颗粒感\n\n{argument name=\"subject\" default=\"年轻日本女性随意躺在床上\"}, 放松的姿势，宽松柔软的衣物，头发略显凌乱，面部清晰可见，柔和且失焦的目光看向镜头\n\n轻薄窗帘，发光氛围，柔和阴影，不完美的构图，{argument name=\"mood\" default=\"梦幻且亲密的氛围\"} --ar 2:3",
+  "image": "images/16211.jpg",
+  "thumb": "images/thumbs/16211.webp",
+  "likes": 67,
+  "person": false,
+  "seq": 5947
+}

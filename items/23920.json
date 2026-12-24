@@ -1,0 +1,14 @@
+{
+  "id": "23920",
+  "title": "东亚女性蹲机房入口，复古胶片光影",
+  "category": "性感写真",
+  "subcategory": "大凶美女",
+  "width": 604,
+  "height": 900,
+  "prompt": "一张引人入胜的迷人 {argument name=\"subject\" default=\"20 岁东亚女性\"}，优雅的沙漏型身材，比例匀称，面容独特，姿态优雅地蹲在地下机房入口附近，身穿 {argument name=\"outfit\" default=\"浅灰色挂脖抹胸上衣\"}，使用 24mm 镜头低角度拍摄，{argument name=\"film simulation\" default=\"Fujifilm Superia 400\"} 胶片模拟，阴影略带绿色，高对比度，真实的模拟胶片质感。",
+  "image": "images/23920.jpg",
+  "thumb": "images/thumbs/23920.webp",
+  "likes": 48,
+  "person": false,
+  "seq": 5136
+}

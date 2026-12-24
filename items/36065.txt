@@ -1,0 +1,23 @@
+Digital flash frozen time dreamy and real❄️
+
+What’s something nobody warned you about adulthood?
+
+Grok AI 📸
+
+{
+
+"prompt": "#prompt: Nighttime photograph of a young woman taken with an early-2000s digital camera, Canon IXUS, strong flash, compact camera style
+(keep the face and features identical to the original 100%, do not modify)
+
+A young woman stands taking a photo of herself in a mirror inside a bedroom with a white–gray color tone, clean and minimal atmosphere. She stands turned slightly to the right, her left hand holding a digital camera up at face level while calmly looking at the camera screen. She has long, straight dark hair flowing down her back. She wears a white strapless top with a cute cartoon print on the front and puffed short pants with a gray checkered pattern, clearly revealing a slim figure with naturally large breasts.
+
+Behind her is a bed covered with light-colored bedding, with several brown and cream teddy bears neatly arranged. Beside the bed is a white shelf; on it is a framed photo of the same woman, with a cream-colored teddy bear placed in front. Next to it are books, a small box, and small minimalist accessories. The room lighting is soft with a cool tone, making the image look clean, calm, and orderly.
+
+Same hairstyle, with small strands of hair partially covering the face, remove the flower from the ear. Hair slightly blowing, chic, cool, and sexy, with lightly messy layers. Pink blush on the cheeks, with a soft rosy tone on the cheeks and nose. Lips in a pink-orange shade.
+
+Looking directly at the camera, cute expression, dreamy, innocent, and playful.
+Pose: running fingers through the hair in a sexy way.
+
+Canon IXUS flash hitting the face directly."
+
+}

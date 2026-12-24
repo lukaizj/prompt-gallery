@@ -1,0 +1,14 @@
+{
+  "id": "36022",
+  "title": "九宫格创意人像摄影，统一表情与姿势",
+  "category": "海报设计",
+  "subcategory": "9宫格",
+  "width": 1024,
+  "height": 1024,
+  "prompt": "Generate a 3×3 photo grid.\n\nFully preserve the face, hairstyle, and outfit from the uploaded image in all panels.\n\nThe person should make a cute, funny, and slightly weird expression and pose, and the same expression & pose must be consistent across all 9 panels.\n\nEach panel should use a different camera angle.\n\nUse the following angles, in varied composition and framing:\n\n1. High angle (top-down)\n\n2. Low angle (from below)\n\n3. Eye-level straight-on\n\n4. Dutch angle (slightly tilted)\n\n5. Close-up low angle\n\n6. Over-the-shoulder angle\n\n7. Wide shot from the side\n\n8. 45-degree angle from the front\n\n9. Slight bird's-eye angle\n\nStyle Requirements:\n\n•Photorealistic, clean lighting\n\n•Real camera lens rendering\n\n•No illustration or cartoon look\n\n•Same outfit, face, and hairstyle across all images\n\n•The pose and expression stay identical across the grid\n\n•Modern, minimal aesthetic",
+  "image": "images/36022.jpg",
+  "thumb": "images/thumbs/36022.webp",
+  "likes": 0,
+  "person": false,
+  "seq": 4995
+}

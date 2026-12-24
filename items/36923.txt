@@ -1,0 +1,68 @@
+{
+  "type": "image_prompt",
+  "title": "Naruto Propaganda Poster",
+  "subject": {
+    "character": "Naruto",
+    "source": "Naruto anime",
+    "focus": "iconic propaganda-style artistic reinterpretation"
+  },
+  "composition": {
+    "structure": {
+      "top_section": {
+        "description": "Large iconic visual of Naruto's head, facial features, mask-like framing or half-body silhouette",
+        "purpose": "dominant symbolic focal point"
+      },
+      "middle_to_bottom_section": {
+        "description": "Full-body Naruto in stable stance or light dynamic motion",
+        "purpose": "secondary narrative subject and central grounding element"
+      }
+    },
+    "layout": {
+      "style": "hierarchical visual composition",
+      "balance": "center-weighted with left-right narrative tension",
+      "format": "A4 vertical poster"
+    }
+  },
+  "visual_style": {
+    "techniques": [
+      "double exposure",
+      "narrative collage",
+      "layered visual storytelling"
+    ],
+    "elements": {
+      "background_layers": [
+        "cloud textures",
+        "ink wash effects",
+        "white negative space fields",
+        "environmental backgrounds"
+      ],
+      "collage_elements": [
+        "secondary character fragments",
+        "action micro-scenes",
+        "symbolic objects",
+        "environment overlays"
+      ]
+    },
+    "aesthetic": {
+      "tone": "poetic Eastern aesthetic",
+      "finish": [
+        "ink diffusion edges",
+        "soft blur transitions",
+        "visual fragmentation effects"
+      ],
+      "color_style": "pop, vibrant, striking contrast colors",
+      "quality": "premium, cinematic, refined"
+    }
+  },
+  "composition_flow": {
+    "guiding_line": "vertical flowing visual path connecting top silhouette, collage layers, and full character",
+    "visual_continuity": true
+  },
+  "design_principles": [
+    "high negative space usage",
+    "strong visual hierarchy",
+    "narrative depth through layering",
+    "poster-series visual language",
+    "strong focal impact"
+  ]
+}

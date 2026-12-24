@@ -1,0 +1,14 @@
+{
+  "id": "14368",
+  "title": "Velvedia 角色设定图",
+  "category": "动漫二次元",
+  "subcategory": "角色板or三视图",
+  "width": 800,
+  "height": 1200,
+  "prompt": "{argument name=\"character name\" default=\"Velvedia\"} 参考图",
+  "image": "images/14368.jpg",
+  "thumb": "images/thumbs/14368.webp",
+  "likes": 43,
+  "person": false,
+  "seq": 2741
+}

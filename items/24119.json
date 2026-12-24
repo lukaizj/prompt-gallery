@@ -1,0 +1,14 @@
+{
+  "id": "24119",
+  "title": "杂志泳装广告页，日女模S曲线九宫格",
+  "category": "海报设计",
+  "subcategory": "9宫格",
+  "width": 1200,
+  "height": 1200,
+  "prompt": "时尚杂志的 {argument name=\"attire\" default=\"泳装\"} 广告页面。成年 {argument name=\"nationality\" default=\"日本\"} 女性模特。优美的 S 型身材曲线。采用 {argument name=\"frame count\" default=\"9\"} 宫格构图呈现，包含不同的姿势和风格，并保持面部一致性。",
+  "image": "images/24119.jpg",
+  "thumb": "images/thumbs/24119.webp",
+  "likes": 44,
+  "person": false,
+  "seq": 4413
+}

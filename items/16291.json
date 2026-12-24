@@ -1,0 +1,14 @@
+{
+  "id": "16291",
+  "title": "长发飘飘女性使用Over.X防脱洗发",
+  "category": "产品电商",
+  "subcategory": "女性产品海报",
+  "width": 959,
+  "height": 1200,
+  "prompt": "为“{argument name=\"brand name\" default=\"Over.X\"}”创作一个产品创意，这是一款“{argument name=\"product type\" default=\"防脱洗发水\"}”，画面中包含一位“{argument name=\"model\" default=\"可爱的女性\"}”",
+  "image": "images/16291.jpg",
+  "thumb": "images/thumbs/16291.webp",
+  "likes": 55,
+  "person": false,
+  "seq": 7171
+}

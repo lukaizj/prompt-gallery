@@ -1,0 +1,14 @@
+{
+  "id": "32704",
+  "title": "Lisa视角昏暗卧室内夜拍",
+  "category": "人像写真",
+  "subcategory": "纯人物摄影",
+  "width": 941,
+  "height": 1672,
+  "prompt": "{\r\n  \"meta\": {\r\n    \"camera\": \"iPhone 17 Pro\",\r\n    \"lens\": \"24mm\",\r\n    \"aspect_ratio\": \"9:16\",\r\n    \"style\": \"iphone flash shot, raw, high contrast, no editing\"\r\n  },\r\n\r\n  \"scene\": {\r\n    \"location\": \"dim bedroom\",\r\n    \"time\": \"night\",\r\n    \"atmosphere\": \"late night, slightly chaotic calm\"\r\n  },\r\n\r\n  \"lighting\": {\r\n    \"primary\": \"iphone flash\",\r\n    \"secondary\": \"very dim ambient\",\r\n    \"temperature\": \"neutral\",\r\n    \"effect\": [\r\n      \"sharp highlights on face\",\r\n      \"deep background shadows\",\r\n      \"glossy skin reflections\"\r\n    ]\r\n  },\r\n\r\n  \"camera\": {\r\n    \"angle\": \"close and slightly low\",\r\n    \"distance\": \"face + upper torso\",\r\n    \"framing\": \"tight crop, imperfect\"\r\n  },\r\n\r\n  \"subject\": {\r\n    \"identity\": \"BLACKPINK Lisa inspired, bold gaze, clean features\",\r\n    \"pose\": {\r\n      \"position\": \"leaning slightly toward camera\",\r\n      \"shoulders\": \"relaxed\"\r\n    },\r\n    \"expression\": {\r\n      \"eyes\": \"direct, intense, slightly teasing\",\r\n      \"lips\": \"soft but controlled\"\r\n    },\r\n    \"hair\": {\r\n      \"style\": \"slightly messy straight hair with bangs\"\r\n    },\r\n    \"outfit\": {\r\n      \"top\": {\r\n        \"type\": \"thin strap top\",\r\n        \"color\": \"grey\",\r\n        \"fit\": \"tight minimal\"\r\n      }\r\n    }\r\n  },\r\n\r\n  \"iphone_realism\": {\r\n    \"imperfections\": [\r\n      \"flash blowout\",\r\n      \"grain\",\r\n      \"lens distortion\"\r\n    ]\r\n  }\r\n}",
+  "image": "images/32704.png",
+  "thumb": "images/thumbs/32704.webp",
+  "likes": 48,
+  "person": false,
+  "seq": 1710
+}

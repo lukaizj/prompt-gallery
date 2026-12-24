@@ -1,0 +1,14 @@
+{
+  "id": "14773",
+  "title": "Hermes特工手绘海报",
+  "category": "插画艺术",
+  "subcategory": "人or物拆解",
+  "width": 1095,
+  "height": 1200,
+  "prompt": "生成一张手绘风格的宣传海报，用于介绍 {argument name=\"subject\" default=\"hermes agent\"}",
+  "image": "images/14773.jpg",
+  "thumb": "images/thumbs/14773.webp",
+  "likes": 32,
+  "person": false,
+  "seq": 6505
+}

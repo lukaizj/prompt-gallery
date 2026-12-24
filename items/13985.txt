@@ -1,0 +1,1 @@
+{argument name="animal" default="rabbit"} {argument name="character type" default="hiragana"} 学习表（浅色版）

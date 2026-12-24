@@ -1,0 +1,35 @@
+Comatozze Portrait.
+
+1. Open @Grok 
+2. Select Your image 
+3. Prompt Write 
+
+Prompt:
+
+{
+  "prompt_data": {
+    "subject": {
+      "demographics": "Young woman, 20s, female model, light complexion",
+      "hair": "Sleek brown hair, pulled back tightly into a bun or ponytail, neat hairline",
+      "face": "Neutral expression, slight pout, soft makeup, winged eyeliner, looking directly at camera",
+      "body": "Curvy hourglass figure, wide hips, voluptuous physique, visible tattoo script on upper chest/sternum",
+      "pose": "Standing facing forward, hands grasping waist/hips, accentuating curves, confident posture"
+    },
+    "apparel": {
+      "main_piece": "Black one-piece bodysuit or swimsuit, high-cut leg openings, halter neck style, deep neckline",
+      "accessories": "Detached black long sleeves (shrug style), creating a cutout effect at the shoulders",
+      "details": "White text logo reading '1win' on the upper waist/underbust area"
+    },
+    "environment": {
+      "location": "Outdoor luxury patio or terrace, day time",
+      "background_elements": "White classical stone balustrade (railing), blurred green foliage/trees, hints of pink bougainvillea flowers",
+      "lighting": "Natural sunlight, soft shadows, golden hour glow, bright outdoor ambience"
+    },
+    "technical_specs": {
+      "camera_style": "Portrait photography, medium shot, eye-level angle",
+      "visual_quality": "High resolution, 8k, photorealistic, sharp focus on subject, depth of field, bokeh background, highly detailed skin texture",
+      "aesthetic": "Instagram influencer aesthetic, summer vibes, glamorous"
+    },
+    "full_combined_prompt": "Photorealistic portrait of a young woman with a curvy hourglass figure standing on a sunny luxury patio. She has sleek brown hair pulled back tightly and is wearing a black high-cut one-piece bodysuit with the text '1win' printed in white on the front, paired with detached long black sleeves. She has a small script tattoo on her sternum. Her hands are placed on her wide hips. Background features a blurred white stone balustrade and lush greenery with pink flowers. Soft natural lighting, 8k resolution, highly detailed, depth of field."
+  }
+}

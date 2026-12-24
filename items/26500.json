@@ -1,0 +1,14 @@
+{
+  "id": "26500",
+  "title": "图像转剪纸插画：立体透视美学，豆豆眼腮红角色",
+  "category": "插画艺术",
+  "subcategory": "手工剪纸",
+  "width": 801,
+  "height": 1200,
+  "prompt": "将此图像转换为柔和的手工剪纸分层插画风格，灵感源自纸艺立体透视美学。使用 {argument name=\"shape style\" default=\"平滑圆润的形状\"}、简化的 {argument name=\"character style\" default=\"可爱的角色比例\"} 以及 {argument name=\"detail level\" default=\"极简的面部细节（豆豆眼、腮红）\"} 来营造温暖迷人的视觉效果。应用堆叠的纸张图层，展现可见的深度感、图层间的微妙阴影，以及类似激光切割卡纸的干净边缘。",
+  "image": "images/26500.jpg",
+  "thumb": "images/thumbs/26500.webp",
+  "likes": 62,
+  "person": false,
+  "seq": 6774
+}

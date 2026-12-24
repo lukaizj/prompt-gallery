@@ -1,0 +1,14 @@
+{
+  "id": "13851",
+  "title": "抖音网红肖像：夜色便利店少女",
+  "category": "随手拍",
+  "subcategory": "随手拍",
+  "width": 1199,
+  "height": 675,
+  "prompt": "一位 {argument name=\"age\" default=\"22\"} 岁的 {argument name=\"ethnicity\" default=\"East Asian\"} 女孩，圆润的青春脸庞，明亮的大眼睛配以自然睫毛，粉嫩脸颊，柔和的粉色唇彩，双侧松散编发并带有碎发。身穿 {argument name=\"clothing\" default=\"淡紫色超大款连帽衫\"}。背景：夜晚模糊的日本便利店室内，霓虹灯反射增添色彩感。表情：俏皮、活泼、真诚快乐。美学：抖音 / TikTok 网红肖像，柔和美颜滤镜质感，暖色调皮肤，自然光。超写实，8K，16:9",
+  "image": "images/13851.jpg",
+  "thumb": "images/thumbs/13851.webp",
+  "likes": 29,
+  "person": false,
+  "seq": 5918
+}

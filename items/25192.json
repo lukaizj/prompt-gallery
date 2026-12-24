@@ -1,0 +1,14 @@
+{
+  "id": "25192",
+  "title": "猫耳少女白裙拐角，粗犷抽象油画插画",
+  "category": "动漫二次元",
+  "subcategory": "可爱动漫",
+  "width": 960,
+  "height": 1200,
+  "prompt": "我想要一张 {argument name=\"style\" default=\"手绘风格\"} 的插画，主体是 {argument name=\"subject\" default=\"一位在老街拐角处穿着白裙的猫耳少女\"}，画面要极其粗犷，甚至可以被解读为一幅抽象画。你能生成一张风格类似 Midjourney 的、具有油画质感的锐利数字插画吗？",
+  "image": "images/25192.jpg",
+  "thumb": "images/thumbs/25192.webp",
+  "likes": 62,
+  "person": false,
+  "seq": 3327
+}

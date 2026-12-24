@@ -1,0 +1,14 @@
+{
+  "id": "14366",
+  "title": "JAL A350 头等舱插画",
+  "category": "动漫二次元",
+  "subcategory": "动漫",
+  "width": 1200,
+  "height": 960,
+  "prompt": "{argument name=\"aircraft\" default=\"JAL A350-1000\"} {argument name=\"class\" default=\"头等舱\"}",
+  "image": "images/14366.jpg",
+  "thumb": "images/thumbs/14366.webp",
+  "likes": 27,
+  "person": false,
+  "seq": 2740
+}

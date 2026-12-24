@@ -1,0 +1,14 @@
+{
+  "id": "14796",
+  "title": "西孟加拉城市建筑图",
+  "category": "建筑空间",
+  "subcategory": "建筑or空间",
+  "width": 1200,
+  "height": 800,
+  "prompt": "一座 {argument name=\"location\" default=\"west bengal\"} 的城市",
+  "image": "images/14796.jpg",
+  "thumb": "images/thumbs/14796.webp",
+  "likes": 11,
+  "person": false,
+  "seq": 7468
+}

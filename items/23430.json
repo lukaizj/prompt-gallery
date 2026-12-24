@@ -1,0 +1,14 @@
+{
+  "id": "23430",
+  "title": "全身肖像：自信模特，时尚姿势，奢华时尚海报",
+  "category": "人像写真",
+  "subcategory": "高端女性杂志",
+  "width": 960,
+  "height": 1200,
+  "prompt": "仅将上传的图片作为布局、构图、排版、时尚广告和摄像角度的参考。请将我上传的肖像作为严格的面部参考，并确保绝对的身份保留。保持我原本的面部结构、眼睛、鼻子、嘴唇、肤色、发型以及可识别的身份特征，严禁出现面部特征偏移。\n为我的品牌创作一张奢华时尚编辑风格的海报：\n{argument name=\"brand name\" default=\"FUTURE VIBES AI\"}\n海报应呈现我自信地站在画面中央，摆出全身时尚姿势，双手随意插兜，直视镜头，展现出冷静的自信与前瞻性的能量。\n服装\n未来主义创作者时尚美学：\n超大款高端飞行员夹克\nAI 灵感街头服饰\n工装裤\n奢华运动鞋\n精致的机能风细节\n电影级创作者美学\n奶油色、米色、黑色、银色和电光蓝点缀\n背景\n纯色高端渐变背景，采用：\nFuture Vibes AI 标志性色彩\n发光紫色\n电光蓝\n青色\n柔和的霓虹灯点缀\n身后巨大的超大排版文字：\n{argument name=\"brand name\" default=\"FUTURE VIBES AI\"}\n排版应像奢华时尚广告大片一样占据背景的大部分空间。\n标题文字\nNEW ERA OF CREATIVITY\nMAY • 2026\nPREMIUM AI CREATOR COLLECTION\n侧边文字\nCREATE WITHOUT LIMITS.\nTHINK BIGGER.\nBUILD THE FUTURE.\n底部品牌区域\nFUTURE VIBES AI\nCREATE. AUTOMATE. INSPIRE.\n附加元素\n精致的全息 UI 图形\n漂浮的 AI 粒子\n电影级光效\n奢华杂志美学\nApple 发布会级别的设计\n未来主义初创公司品牌形象\n高端宣传摄影\n氛围\n海报应呈现出以下感觉：\nNike 宣传活动\nApple 发布会\n奢华时尚杂志封面\nAI 初创公司品牌形象\n创作者运动宣言\n相机\n低角度时尚摄影\n全身肖像\n影棚灯光\n清晰对焦\n戏剧性视角\n专业商业摄影\n质量\n超写实、奢华编辑海报、时尚宣传、广告牌质量、杂志封面质量、电影级灯光、高端排版、超精细、8K 杰作、专业广告摄影、高端品牌形象设计、社交媒体即用型、屡获殊荣的创意指导。",
+  "image": "images/23430.jpg",
+  "thumb": "images/thumbs/23430.webp",
+  "likes": 73,
+  "person": false,
+  "seq": 1078
+}

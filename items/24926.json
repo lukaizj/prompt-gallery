@@ -1,0 +1,14 @@
+{
+  "id": "24926",
+  "title": "猫耳夏日绽放插画",
+  "category": "动漫二次元",
+  "subcategory": "可爱动漫",
+  "width": 1200,
+  "height": 960,
+  "prompt": "我想看到美丽的 {argument name=\"subject\" default=\"猫耳\"} 在夏日中绽放。你能以 {argument name=\"style\" default=\"NijiJourney\"} 的风格生成一张毛茸茸的数字插画吗？",
+  "image": "images/24926.jpg",
+  "thumb": "images/thumbs/24926.webp",
+  "likes": 39,
+  "person": false,
+  "seq": 3319
+}

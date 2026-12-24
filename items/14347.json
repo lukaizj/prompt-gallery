@@ -1,0 +1,14 @@
+{
+  "id": "14347",
+  "title": "Cosplay照中叛逆蹲姿",
+  "category": "性感写真",
+  "subcategory": "媚眼诱惑",
+  "width": 675,
+  "height": 1200,
+  "prompt": "风格：一张 {argument name=\"character\" default=\"Albedo\"} Cosplay 的 Instagram 快照；内容：{argument name=\"action\" default=\"蹲在地上直视镜头，双手做出夸张的叛逆手势，翻着白眼，表情傲慢且不屑\"}",
+  "image": "images/14347.jpg",
+  "thumb": "images/thumbs/14347.webp",
+  "likes": 32,
+  "person": false,
+  "seq": 5066
+}

@@ -1,0 +1,59 @@
+Gemini 3.0 | Nano Banana Pro - Grok Imagine Video
+
+Prompt:
+
+{
+
+"Subject": {
+
+"Person": "Young woman with long, wavy platinum silver hair",
+
+"Expression": "Slightly parted lips, looking in the mirror, confident posture",
+
+"Physics": "Curvy, athletic build"
+
+},
+
+"Clothing": {
+
+"Style": "Avant-garde sportswear, streetwear",
+
+"Dress": "Purple, turtleneck, sleeveless jumpsuit or romper",
+
+"Details": "Extreme lateral ladder cuts creating a cage effect with thin horizontal straps extending from the upper knee to the waist"
+
+},
+
+"Setting": {
+
+"Location": "Minimalist modern interior, dressing room",
+
+"Background": "Plain white door, neutral white walls, light-toned wood floor",
+
+"Accessories": "Purple smartphone held to take a selfie in the mirror"
+
+},
+
+"Composition_and_Lighting": {
+
+"shot_type": "Full body mirror selfie, kneeling pose",
+
+"lighting": "Soft, diffused indoor lighting, bright and even",
+
+"color_palette": "High-contrast purple white with a purple touch from the phone case"
+
+},
+
+"technical_meta_data": {
+
+"camera_simulation": "iPhone 15 Pro Max style, mobile photography",
+
+"aspect_ratio": "9:16",
+
+"focal_length": "24mm",
+
+"depth_of_field": "Deep focus, sharp details in subject and clothing texture"
+
+}
+
+}

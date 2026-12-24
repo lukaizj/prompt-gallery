@@ -1,0 +1,14 @@
+{
+  "id": "14010",
+  "title": "柔粉色封面：日本少女肌肤美妆秘籍",
+  "category": "产品电商",
+  "subcategory": "女性产品海报",
+  "width": 849,
+  "height": 1200,
+  "prompt": "{\n  \"type\": \"美妆杂志封面\",\n  \"color_palette\": \"{argument name=\\\"color palette\\\" default=\\\"柔粉色、白色及柔和玫瑰色\\\"}\",\n  \"subject\": {\n    \"description\": \"{argument name=\\\"model appearance\\\" default=\\\"年轻日本女性，拥有透亮无瑕的肌肤和自然柔和的妆容\\\"}\",\n    \"hair\": \"深棕色，扎起并留有修饰脸型的碎发\",\n    \"clothing\": \"浅粉色透视露肩薄纱上衣\",\n    \"pose\": \"直视镜头，温柔微笑，头部微倾\"\n  },\n  \"layout\": {\n    \"masthead\": {\n      \"main_title\": \"{argument name=\\\"magazine title\\\" default=\\\"BEAUTE\\\"}\",\n      \"subtitle\": \"TOKYO\",\n      \"issue_info\": \"{argument name=\\\"issue season\\\" default=\\\"2026 春夏刊\\\"}\"\n    },\n    \"main_headline\": {\n      \"text\": \"{argument name=\\\"main headline\\\" default=\\\"透明感は、肌から仕込む。\\\"}\",\n      \"position\": \"底部居中\"\n    },\n    \"sections\": [\n      {\n        \"position\": \"左侧栏\",\n        \"count\": 3,\n        \"labels\": [\n          \"2026 春夏新品护肤速报\",\n          \"光泽肌底妆完全手册\",\n          \"针对毛孔、暗沉、干燥的专业解答\"\n        ]\n      },\n      {\n        \"position\": \"右侧栏\",\n        \"count\": 2,\n        \"labels\": [\n          \"成熟女性的当季妆容正解\",\n          \"美容专家严选，真正好用的单品\"\n        ]\n      },\n      {\n        \"position\": \"圆形标签\",\n        \"count\": 2,\n        \"labels\": [\n          \"肌肤与心灵，迈向新季节\",\n          \"本月封面妆容深度解析\"\n        ]\n      }\n    ]\n  }\n}",
+  "image": "images/14010.jpg",
+  "thumb": "images/thumbs/14010.webp",
+  "likes": 53,
+  "person": false,
+  "seq": 7139
+}

@@ -1,0 +1,14 @@
+{
+  "id": "36132",
+  "title": "浴室时光：日本美少女，铂金长发，镜中自拍",
+  "category": "性感写真",
+  "subcategory": "大凶美女",
+  "width": 1199,
+  "height": 701,
+  "prompt": "Bath time\n\nNano Banana Pro via Gemini:\n\n{\n\n\"type\": \"photorealistic_image_generation\",\n\n\"subject\": {\n\n\"gender\": \"Beautiful young Japanese woman with an athletic full hourglass figure\",\n\n\"hair\": {\n\n\"color\": \"Platinum blonde\",\n\n\"style\": \"Long, straight, with full bangs\",\n\n},\n\n\"face\": {\n\n\"expression\": \"Posing, hand gently touching lip\",\n\n\"makeup\": \"Soft, natural glam, winged eyeliner, dark almond-shaped eyes\"\n\n}\n\n},\n\n\"fashion\": {\n\n\"top\": \"White lace lingerie bra\",\n\n\"bottom\": \"Matching white lace panties\",\n\n\"style\": \"Sensual, elegant aesthetic\"\n\n},\n\n\"pose\": {\n\n\"action\": \"Sitting on bathroom counter\",\n\n\"type\": \"Mirror selfie\",\n\n\"details\": \"Holding black smartphone, profile view of body turned toward mirror\"\n\n},\n\n\"environment\": {\n\n\"location\": \"Modern luxury bathroom\",\n\n\"lighting\": \"Bright natural light, soft white interior\",\n\n\"background_elements\": [\n\n\"White freestanding bathtub\",\n\n\"Wooden bath caddy tray\",\n\n\"Marble countertop\",\n\n\"Modern silver chandelier\",\n\n\"Large jar candle on counter\",\n\n\"Chrome faucet\"\n\n]\n\n},\n\n\"photography_style\": {\n\n\"perspective\": \"Mirror reflection\",\n\n\"quality\": \"High definition, sharp focus, smartphone photography aesthetic\",\n\n\"color_palette\": \"Neutral whites, greys, and black contrast\"\n\n}\n\n}",
+  "image": "images/36132.jpg",
+  "thumb": "images/thumbs/36132.webp",
+  "likes": 0,
+  "person": false,
+  "seq": 5625
+}

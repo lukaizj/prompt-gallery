@@ -1,0 +1,14 @@
+{
+  "id": "13726",
+  "title": "经典奇幻星空动漫主视觉图",
+  "category": "海报设计",
+  "subcategory": "电影封面",
+  "width": 800,
+  "height": 1200,
+  "prompt": "创建一个关于 {argument name=\"genre\" default=\"classic fantasy\"} 且以 {argument name=\"theme\" default=\"star\"} 为主题的动漫主视觉图",
+  "image": "images/13726.jpg",
+  "thumb": "images/thumbs/13726.webp",
+  "likes": 42,
+  "person": false,
+  "seq": 4005
+}

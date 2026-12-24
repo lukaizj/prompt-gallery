@@ -1,0 +1,14 @@
+{
+  "id": "25661",
+  "title": "产品环绕食材海报，温馨灯光设计",
+  "category": "海报设计",
+  "subcategory": "饮料甜品海报",
+  "width": 800,
+  "height": 1200,
+  "prompt": "为 {argument name=\"product\" default=\"[PRODUCT]\"} 创建一张精美的手绘水粉风格产品海报。\n\n以 {argument name=\"product\" default=\"[PRODUCT]\"} 为核心主体，周围环绕 {argument name=\"ingredients\" default=\"[INGREDIENTS]\"}，添加 [LIFESTYLE DETAILS]，运用温暖的编辑级灯光效果，打造高端商业海报设计。",
+  "image": "images/25661.jpg",
+  "thumb": "images/thumbs/25661.webp",
+  "likes": 13,
+  "person": false,
+  "seq": 4488
+}

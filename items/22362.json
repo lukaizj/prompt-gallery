@@ -1,0 +1,14 @@
+{
+  "id": "22362",
+  "title": "日本女性肖像摄影，4面板钻石珠宝光影",
+  "category": "海报设计",
+  "subcategory": "9宫格",
+  "width": 1200,
+  "height": 1200,
+  "prompt": "{\n  \"objective\": \"创建一个 2x2 的肖像网格，展示一位极具魅力的 {argument name=\"ethnicity\" default=\"日本\"} 女性，佩戴奢华的 {argument name=\"jewelry type\" default=\"钻石\"} 珠宝，采用自然的智能手机摄影美学，呈现柔和、逼真的光影效果。\",\n\n  \"aspect_ratio\": \"1:1\",\n\n  \"composition\": {\n    \"layout\": \"2x2 网格（4 个面板）\",\n    \"style\": \"肖像摄影系列\",\n    \"camera_type\": \"智能手机\",\n    \"aesthetic\": \"自然、轻微颗粒感、真实的皮肤纹理，不过度修饰\"\n  },\n\n  \"character\": {\n    \"ethnicity\": \"{argument name=\"ethnicity\" default=\"日本\"}\",\n    \"appearance\": \"极具魅力，面部特征柔和，皮肤通透且具有自然纹理，淡淡的腮红，光泽感的双唇\",\n    \"hair\": \"黑色长直发，顺滑且略带蓬松感\",\n    \"expression_range\": [\n      \"中性表情直视镜头\",\n      \"柔和地向下看\",\n      \"侧脸，手抚秀发\",\n      \"温柔微笑，向上看\"\n    ]\n  },\n\n  \"wardrobe_and_accessories\": {\n    \"top\": \"低领黑色上衣，优雅简约\",\n    \"jewelry\": [\n      \"{argument name=\"jewelry type\" default=\"钻石\"} 项链（清晰可见，优雅光泽）\",\n      \"{argument name=\"jewelry type\" default=\"钻石\"} 耳环（低调而闪耀）\",\n      \"{argument name=\"jewelry type\" default=\"钻石\"} 戒指（在手部姿势中可见）\"\n    ]\n  },\n\n  \"scenes\": [\n    \"面板 1：正面肖像，手托下巴，直视镜头，{argument name=\"jewelry type\" default=\"钻石\"} 项链清晰可见\",\n    \"面板 2：柔和向下看，表情平静，耳环捕捉光线\",\n    \"面板 3：侧脸，手抚秀发，{argument name=\"jewelry type\" default=\"钻石\"} 戒指可见，柔和阴影\",\n    \"面板 4：轻微微笑向上看，姿态放松，珠宝隐约闪烁\"\n  ],\n\n  \"environment\": {\n    \"background\": \"简约的深灰色摄影棚背景\",\n    \"lighting\": \"柔和的漫射光，自然的衰减，轻微的阴影以增加深度\"\n  },\n\n  \"style\": {\n    \"rendering\": \"照片级真实感\",\n    \"texture\": \"自然的皮肤纹理，可见毛孔，轻微的智能手机噪点\",\n    \"color_grading\": \"中性色调，略带暖色调的肤色\",\n    \"focus\": \"面部对焦清晰，轻微的景深效果\"\n  },\n\n  \"negative_prompt\": [\n    \"过度磨皮\",\n    \"塑料感\",\n    \"过度修图\",\n    \"强光\",\n    \"高光过曝\",\n    \"面部模糊\",\n    \"解剖结构扭曲\"\n  ]\n}",
+  "image": "images/22362.jpg",
+  "thumb": "images/thumbs/22362.webp",
+  "likes": 72,
+  "person": false,
+  "seq": 4331
+}

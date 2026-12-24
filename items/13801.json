@@ -1,0 +1,14 @@
+{
+  "id": "13801",
+  "title": "黑白女仆与黑发少年，樱花背景海报",
+  "category": "插画艺术",
+  "subcategory": "漫画",
+  "width": 960,
+  "height": 1200,
+  "prompt": "一张动漫宣传海报，描绘了 {argument name=\"female character description\" default=\"一位留着浅蓝色短发、身穿黑白女仆装的年轻女性\"} 与 {argument name=\"male character description\" default=\"一位留着黑色短发、身穿黑白橙三色运动夹克的年轻男性\"} 之间温柔拥抱的场景。她闭着双眼，平静地靠在他的胸前，而他正深情地低头注视着她，手臂环绕着她。背景是柔和、模糊的粉色樱花，伴有斑驳的阳光。左上角文字为“{argument name=\"series title\" default=\"Re:ZERO - Starting Life in Another World -\"}”的标志。左侧中间的手写文字为“{argument name=\"handwritten quote\" default=\"你就是我的英雄，昴…… ♡\"}”。右下角优雅的文字为“{argument name=\"tagline\" default=\"超越死亡的羁绊。\"}”，下方标注“TV 动画现正热播中！”。高质量官方动漫艺术风格。",
+  "image": "images/13801.jpg",
+  "thumb": "images/thumbs/13801.webp",
+  "likes": 54,
+  "person": false,
+  "seq": 6481
+}

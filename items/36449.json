@@ -1,0 +1,19 @@
+{
+  "id": "36449",
+  "title": "城市风光微缩模型",
+  "category": "车辆机械",
+  "subcategory": "3D",
+  "width": 2048,
+  "height": 2048,
+  "prompt": "旅行记忆\n\nBanana Prompt👇\n---\nPresent a clear, 45° top-down isometric miniature 3D cartoon diorama of [CITY/LOCATION NAME]. The scene should feature soft refined textures, realistic PBR materials, and immersive ambient lighting that reflects the local atmosphere. Create a small raised diorama-style base that automatically populates with a curated selection of the most iconic landmarks, local architectural styles, and natural environmental features unique to [CITY/LOCATION NAME]. Include tiny stylized figures in local attire or tourist poses if appropriate (no facial details). Use a clean solid [BACKGROUND COLOR] background. At the top-center, display \"[CITY/LOCATION NAME]\" in large bold text, and place a minimalist cultural icon or emblem associated with the location below the text. All text must automatically match the background contrast. Composition: perfectly centered layout, square 1080x1080, ultra-clean, high-clarity 3D diorama aesthetic.",
+  "image": "images/36449.jpg",
+  "thumb": "images/thumbs/36449.webp",
+  "likes": 0,
+  "person": false,
+  "seq": 7373,
+  "extraImages": [
+    "images/extra/36449-1.jpg",
+    "images/extra/36449-2.jpg",
+    "images/extra/36449-3.jpg"
+  ]
+}

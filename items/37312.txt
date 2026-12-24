@@ -1,0 +1,23 @@
+Series lock — use this for all three stills. The three stills must be the same person, in the same clothes, in the same setting. Only the camera and pose change.
+
+A vintage American diner after closing. The rooftop OPEN sign is already dark. Inside: a long chrome-edged counter, a row of red vinyl stools, a black-and-white checkerboard floor, booths receding into shadow, and a glowing jukebox against the wall. A few leftover neon tubes over the counter throw cream and rose light; the jukebox adds a warmer amber. Empty, quiet, a little film grain. No customers. No drinks in the frame.
+
+A 25-year-old adult woman, clearly adult. Cool fair skin with a soft pink undertone, a faint flush at the cheeks. Long, slightly tousled blue-black hair with a soft wave, a deep side part, one side clipped back with a small tortoiseshell clip, a few loose pieces at her cheek. A narrow face, wide-set deep green eyes, straight dark brows, a small pale-pink mouth, a tiny mole just beside it, barely-there makeup. Slim waist, long legs, a lush, full bust and a curvy figure. Reserved, quiet, absorbed in the jukebox, only faintly aware of the camera, no smile.
+
+She wears a soft dusty-rose shirt, open at the chest, as if it might slip further but doesn't quite. A short charcoal skirt, the hem high on her thighs. A thin silver chain at her throat.
+
+Leftover neon and the jukebox as the key light, chrome bounce, soft falloff into the dark booths, specular highlights on skin, the chrome edge, and the edge of the shirt.
+
+Negative prompt: underage, childlike face, plastic skin, extra fingers, broken anatomy, hard flash, text, watermark, logo, explicit nudity.
+
+Version 1 — At the jukebox, 50mm
+
+9:16 vertical, photoreal cinematic still. Same person, same clothes, same diner, same lighting as the series lock. She stands at the jukebox, three-quarter figure, her body turned three-quarters toward the title cards, one hand on the button panel, her weight on one hip, her gaze on the song list, not on the camera. Leave room for the look to feel accidental and alive. 50mm, intimate lifestyle photograph.
+
+Version 2 — From the counter, 35mm
+
+9:16 vertical, photoreal cinematic still. Same person, same clothes, same diner, same lighting as the series lock. Shot from across the chrome counter, the row of red vinyl stools in the foreground, the jukebox glowing in the mid-ground. She stands there in full-to-three-quarter figure, one hand still on the machine, her body slightly open toward the room, a quiet glance just past the camera as if she heard the door. Leave room for the look to feel accidental and alive. 35mm, intimate lifestyle photograph.
+
+Version 3 — Close on the buttons, 85mm
+
+9:16 vertical, photoreal cinematic still. Same person, same clothes, same diner, same lighting as the series lock. Tighter 85mm, from the chest up, neon color in her hair and on the open shirt. Profile to three-quarter, her face turned slightly down toward the title cards, fingers hovering over the buttons, the jukebox glass and chrome soft in the foreground. Leave room for the look to feel accidental and alive. Intimate lifestyle photograph.

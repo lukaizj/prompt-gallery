@@ -1,0 +1,14 @@
+{
+  "id": "13715",
+  "title": "抖音直播间：美女举牌谢赠游艇",
+  "category": "其他",
+  "subcategory": "直播画面",
+  "width": 675,
+  "height": 1200,
+  "prompt": "生成一张 {argument name=\"platform\" default=\"抖音\"} 直播间的截图，画面中有一位 {argument name=\"character\" default=\"美丽的中国女性\"} 正在进行直播。她手中拿着一块标语牌，上面写着：“{argument name=\"thank you message\" default=\"感谢水木易大哥送的大游艇！\"}”。图片比例为 9:16。",
+  "image": "images/13715.jpg",
+  "thumb": "images/thumbs/13715.webp",
+  "likes": 51,
+  "person": false,
+  "seq": 6941
+}

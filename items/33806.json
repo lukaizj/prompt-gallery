@@ -1,0 +1,19 @@
+{
+  "id": "33806",
+  "title": "真实人物与墨迹孪生像并排全身像",
+  "category": "插画艺术",
+  "subcategory": "涂鸦影子",
+  "width": 799,
+  "height": 1200,
+  "prompt": "Use the uploaded photo as the exact identity reference. Keep the face, skin tone, hairstyle, accessories, and outfit exactly the same. Create a vertical full-body image of the real person standing beside their ink-twin doodle. The real person should look photorealistic with a playful, slightly embarrassed expression and a natural pose. The ink twin should be a rough black charcoal sketch on a clean white or light gray wall, matching the person's hairstyle, outfit, and pose only as a silhouette, but with exaggerated, chaotic energy. Add a few simple doodle effects like motion lines, stars, or hearts. Use soft natural daylight with a clean minimal background. Do not change the person's appearance or outfit. Do not make the twin a real person, colored cartoon, or flat shadow. Avoid repeated poses, bad hands, extra limbs, clutter, text, or watermarks.",
+  "image": "images/33806.jpg",
+  "thumb": "images/thumbs/33806.webp",
+  "likes": 0,
+  "person": false,
+  "seq": 6866,
+  "extraImages": [
+    "images/extra/33806-1.jpg",
+    "images/extra/33806-2.jpg",
+    "images/extra/33806-3.jpg"
+  ]
+}

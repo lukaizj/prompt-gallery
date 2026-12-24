@@ -1,0 +1,14 @@
+{
+  "id": "13934",
+  "title": "夏洛特·福尔摩斯角色设定集",
+  "category": "动漫二次元",
+  "subcategory": "角色板or三视图",
+  "width": 1200,
+  "height": 960,
+  "prompt": "{\n  \"type\": \"动漫角色设定集\",\n  \"header\": {\n    \"title\": \"角色设定资料\",\n    \"character_name\": \"{argument name=\\\"character name\\\" default=\\\"夏洛特·福尔摩斯\\\"}\",\n    \"english_name\": \"Charlotte Holmes\"\n  },\n  \"character_design\": {\n    \"hair\": \"{argument name=\\\"hair color\\\" default=\\\"白色\\\"}，长发，黑色丝带发饰\",\n    \"eyes\": \"{argument name=\\\"eye color\\\" default=\\\"蓝色\\\"}\",\n    \"outfit\": \"{argument name=\\\"outfit description\\\" default=\\\"黑色长款大衣，带盘扣的白色马甲，黑色长裤，黑色靴子\\\"}\"\n  },\n  \"layout\": {\n    \"left_column\": [\n      {\n        \"section\": \"表情与面部\",\n        \"count\": 3,\n        \"labels\": [\"通常\", \"微笑\", \"冷静·思考\"]\n      },\n      {\n        \"section\": \"细节设计\",\n        \"count\": 6,\n        \"labels\": [\"领口与盘扣\", \"发饰（丝带）\", \"大衣：袖口\", \"大衣：背部腰带\", \"内搭（马甲）\", \"裤装与靴子\"]\n      },\n      {\n        \"section\": \"配色方案\",\n        \"count\": 8,\n        \"labels\": [\"头发\", \"皮肤\", \"眼睛\", \"丝带\", \"大衣\", \"内搭\", \"盘扣与金属件\", \"裤子与靴子\"],\n        \"includes\": \"十六进制颜色代码\"\n      },\n      {\n        \"section\": \"角色备注\",\n        \"content\": \"角色特征要点列表，身高 170 cm，年龄 20 多岁\"\n      }\n    ],\n    \"right_main_area\": {\n      \"section\": \"三视图\",\n      \"background\": \"0 到 170 cm 的身高测量网格\",\n      \"count\": 3,\n      \"poses\": [\"正面\", \"侧面\", \"背面\"]\n    }\n  }\n}",
+  "image": "images/13934.jpg",
+  "thumb": "images/thumbs/13934.webp",
+  "likes": 54,
+  "person": false,
+  "seq": 2720
+}

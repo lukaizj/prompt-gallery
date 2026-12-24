@@ -1,0 +1,17 @@
+{
+  "id": "32109",
+  "title": "加载中的人像，早晨室内生活场景",
+  "category": "人像写真",
+  "subcategory": "纯人物摄影",
+  "width": 1086,
+  "height": 1448,
+  "prompt": "Prompt\nCreate a realistic humorous portrait of the person as a \"still loading\" human before work or school. The expression should be blank, half-awake, mentally buffering, with heavy eyelids, unfocused eyes, slightly parted lips, and subtle morning puffiness.\nAdd one clean circular loading spinner above the head with the exact text **\"Loading... 24%\"** and no other text.\nPlace the subject in a cozy morning indoor setting such as a small kitchen, bedroom, or breakfast table with simple clutter like a mug, toast, cereal, smartphone, keys, notebook, bag, and clothes on a chair. Show them frozen mid-action holding a spoon, mug, toast, toothbrush, or phone, with slouched shoulders and sleepy posture.\nDress them in casual morning clothes such as an oversized sweatshirt with pajama pants, lounge wear, or a half-ready office/school outfit with slight wrinkles.\nUse soft natural window light, realistic lifestyle photography, Korean everyday aesthetic, vertical 4:5 composition, waist-up or seated framing, natural smartphone camera perspective, ultra-realistic, cute, funny, relatable, clean, social-media friendly, realistic skin texture and messy hair.\nNegative cartoon, anime, CGI, plastic skin, horror, extra limbs, bad anatomy, bad hands, unreadable loading icon, duplicate text, watermark, glamorous styling, dramatic lighting, perfectly styled hair, excessive makeup, overly cluttered room.",
+  "image": "images/32109.jpg",
+  "thumb": "images/thumbs/32109.webp",
+  "likes": 52,
+  "person": false,
+  "seq": 1649,
+  "extraImages": [
+    "images/extra/32109-1.jpg"
+  ]
+}

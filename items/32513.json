@@ -1,0 +1,14 @@
+{
+  "id": "32513",
+  "title": "我的英雄学院风格，蓝色粒子悬浮",
+  "category": "人像写真",
+  "subcategory": "男性",
+  "width": 1024,
+  "height": 1536,
+  "prompt": "(My Hero Academia art style), (embedding:lazypos), (white background, bright backlight), blurry background, bokeh, floating blue particles,\n\n1boy, (young man, bald, glowing bright blue eyes, sharp eyes, neutral cool expression:0.95),\n\n(UA Hero School Uniform, hands in pockets:0.95), (tall, muscular physique, broad shoulders, wide chest),\n\n(cool blue lighting, dramatic rim lighting, strong backlighting, ethereal atmosphere:1.1), light particles, blue crystal shards",
+  "image": "images/32513.png",
+  "thumb": "images/thumbs/32513.webp",
+  "likes": 4,
+  "person": false,
+  "seq": 1681
+}

@@ -1,0 +1,14 @@
+{
+  "id": "21663",
+  "title": "渐变壁纸设计：顶部留白，简洁明快构图",
+  "category": "插画艺术",
+  "subcategory": "书画作品",
+  "width": 670,
+  "height": 1200,
+  "prompt": "设计一张精美的 {argument name=\"orientation\" default=\"9:16 垂直\"} 壁纸。在画面顶部和底部保留自然的留白空间。应用一种从上到下过渡的 {argument name=\"style\" default=\"柔和、平滑的渐变\"} 效果。避免任何模糊效果或裁剪。保持构图简洁明快。",
+  "image": "images/21663.jpg",
+  "thumb": "images/thumbs/21663.webp",
+  "likes": 38,
+  "person": false,
+  "seq": 6670
+}

@@ -1,0 +1,17 @@
+{
+  "id": "36109",
+  "title": "抖音cosplay角色，梦幻滤镜半写实",
+  "category": "性感写真",
+  "subcategory": "媚眼诱惑",
+  "width": 670,
+  "height": 1200,
+  "prompt": "之前在抖音看到一个应该是 cosplay 某个角色，不太确定这个角色叫什么但还挺惊艳的，用下面的指令反推了一下提示词。\n\n反推指令👉将此图片的视觉样式提取为 JSON 结构化数据，包括但不止于：颜色、字体、构图、效果……\n\n没想到出来的效果还挺好看，你是选左边还是选右边呢？😏\n\n提示词跟原图放评论👇 https://t.co/0f9WXiBwXx\n\n{\n\n\"visual_style_analysis\": {\n\n\"art_direction\": {\n\n\"genre\": \"Hyper-realistic Portrait / Fantasy Cosplay\",\n\n\"style_category\": \"2.5D Semirealism (2.5D 半写实/破壁风格)\",\n\n\"aesthetic_core\": \"Douyin/TikTok Glamour (抖音/网红滤镜美学)\",\n\n\"mood\": \"Ethereal, Haughty, Romantic, Dreamy\",\n\n\"texture_quality\": \"Smooth porcelain skin vs. Sharp metallic details\"\n\n},\n\n\"color_palette\": {\n\n\"primary_triad\": [\n\n{\n\n\"name\": \"Imperial Red\",\n\n\"hex\": \"#B51A25\",\n\n\"usage\": \"Lipstick, Eyeshadow, Fabric\"\n\n},\n\n{\n\n\"name\": \"Burnished Gold\",\n\n\"hex\": \"#D4AF37\",\n\n\"usage\": \"Crown, Necklace, Armor accents\"\n\n},\n\n{\n\n\"name\": \"Deep Charcoal\",\n\n\"hex\": \"#1A1A1A\",\n\n\"usage\": \"Hair, Shadows\"\n\n}\n\n],\n\n\"lighting_colors\": {\n\n\"highlight\": \"Warm Sunset Orange (#FFDAB9)\",\n\n\"shadow\": \"Soft Cool Grey (#708090)\"\n\n}\n\n},\n\n\"lighting_and_atmosphere\": {\n\n\"source\": \"Natural Golden Hour Sunlight (Side lighting)\",\n\n\"quality\": \"Soft but directional, creating distinct highlights on hair and cheekbones\",\n\n\"effects\": [\n\n\"Rim Light (Hair Halo)\",\n\n\"Subsurface Scattering (Simulated on skin)\",\n\n\"Bloom/Glow (Dreamy soft focus)\"\n\n],\n\n\"contrast\": \"Medium-High (emphasizing facial contours)\"\n\n},\n\n\"character_styling_details\": {\n\n\"makeup\": {\n\n\"style\": \"Asian/Chinese Influence (C-Beauty)\",\n\n\"eyes\": \"Heavy reddish-brown eyeshadow, sharp eyeliner, grey contact lenses\",\n\n\"lips\": \"Blurry outline, saturated red center (Bitten lip look)\",\n\n\"skin\": \"Flawless, airbrushed finish\"\n\n},\n\n\"hair\": \"Long black, wet/messy texture, stray strands across face (for realism)\",\n\n\"accessories\": \"Intricate gold filigree crown (dragon/phoenix motifs), elf ears (in stylized version)\"\n\n},\n\n\"composition_and_framing\": {\n\n\"shot_type\": \"Close-up / Headshot\",\n\n\"camera_angle\": \"Dutch Angle (Slight tilt), Low angle looking up (Chin lift)\",\n\n\"focal_point\": \"Eyes and Lips\",\n\n\"background\": \"Blurred curtains/indoor setting (Bokeh effect)\"\n\n},\n\n\"rendering_features\": {\n\n\"line_work\": \"None (Painterly/Photographic)\",\n\n\"sharpness\": \"High on eyes and jewelry, soft on skin\",\n\n\"digital_enhancements\": \"Face smoothing, eye enlargement, saturated colors\"\n\n}\n\n}\n\n}",
+  "image": "images/36109.jpg",
+  "thumb": "images/thumbs/36109.webp",
+  "likes": 0,
+  "person": false,
+  "seq": 5624,
+  "extraImages": [
+    "images/extra/36109-1.jpg"
+  ]
+}

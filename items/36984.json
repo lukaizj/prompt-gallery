@@ -1,0 +1,18 @@
+{
+  "id": "36984",
+  "title": "超写实单人摄影，情侣欢乐场景",
+  "category": "海报设计",
+  "subcategory": "9宫格",
+  "width": 941,
+  "height": 1672,
+  "prompt": "Square or vertical 9:16 ratio, ultra-realistic studio photography, photorealistic, single standalone image only, NOT a collage.\nCRITICAL FACE LOCK: Use the attached reference photos as the absolute and strict identity source for both the man and the woman. Face shape, eyes, nose, lips, jawline, and skin tone must remain exactly identical to the reference photos with zero deviation. Faces clearly visible, well-lit, unobstructed.\nSCENE:\nSoft peach studio backdrop with bright cheerful studio lighting, fun playful lifestyle atmosphere.\nWOMAN:\nCoral and white thin striped crop top with white denim shorts, hair styled in two loose braids, fresh natural makeup, small stud earrings.\nMAN:\nCoral and white thin striped t-shirt with white shorts, hair styled naturally tousled.\nPOSE AND PROP:\nMan giving the woman a piggyback ride, both caught mid-laugh, she holds a small handheld fan in one hand pretending to fan them both, genuine joyful spontaneous energy.\nSTYLE:\nUltra-realistic human anatomy, sharp studio-quality detail, bright soft color grading, sweet lifestyle editorial quality, natural skin texture, 8K detail.\nNEGATIVE PROMPT:\ncartoon, anime, 3D render, CGI, illustration, painting, face distortion, identity change, generic face, different face, altered skin tone, extra limbs, deformed hands, blurry image, watermark, text overlay, scary, creepy, low quality",
+  "image": "images/36984.jpg",
+  "thumb": "images/thumbs/36984.webp",
+  "likes": 2,
+  "person": false,
+  "seq": 5051,
+  "extraImages": [
+    "images/extra/36984-1.jpg",
+    "images/extra/36984-2.jpg"
+  ]
+}

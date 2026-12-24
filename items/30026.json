@@ -1,0 +1,19 @@
+{
+  "id": "30026",
+  "title": "信息海浪艺术卡片",
+  "category": "海报设计",
+  "subcategory": "东方文字海报",
+  "width": 1190,
+  "height": 1322,
+  "prompt": "高级概念艺术卡片，9:10，现代视觉研究海报风格。\n巨大信息海浪由碎片化图像、提示词、UI残片、趋势标签、视觉元素构成，像正在翻涌的数据海。\n整体并不科幻炫技，而是偏安静的艺术化处理。\n前景一个极小的人坐在海浪前安静观察，没有恐惧感。\n大量留白，灰白蓝低饱和色调，纸张肌理、印刷噪点、轻拼贴感。\n标题使用超大极简排版：\n\n“感知力\n也是一种消耗”",
+  "image": "images/30026.jpg",
+  "thumb": "images/thumbs/30026.webp",
+  "likes": 49,
+  "person": false,
+  "seq": 4657,
+  "extraImages": [
+    "images/extra/30026-1.jpg",
+    "images/extra/30026-2.jpg",
+    "images/extra/30026-3.jpg"
+  ]
+}

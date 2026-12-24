@@ -1,0 +1,14 @@
+{
+  "id": "36002",
+  "title": "时尚拼贴板，单品剪影装饰",
+  "category": "插画艺术",
+  "subcategory": "手绘标注",
+  "width": 1024,
+  "height": 1024,
+  "prompt": "📝プロンプト\n\nーーーーー\n\nA fashion mood board collage. Surround a portrait with cutouts of the individual items the model is wearing. Add handwritten notes and sketches in a playful, marker-style font, and include the brand name and source of each item in English. The overall aesthetic should be creative and cute.\n\nーーーーー",
+  "image": "images/36002.jpg",
+  "thumb": "images/thumbs/36002.webp",
+  "likes": 0,
+  "person": false,
+  "seq": 6914
+}

@@ -1,0 +1,19 @@
+{
+  "id": "30984",
+  "title": "海贼王人像赛璐璐写实",
+  "category": "动漫二次元",
+  "subcategory": "日漫艺术创作",
+  "width": 941,
+  "height": 1672,
+  "prompt": "比例：9:16\n主题：人像海报\n人物：ONE PIECE：{Nico Robin}\n风格：半写实日漫 + 精确赛璐璐上色 + 犀利线条 + 背景强烈撞色大色块\n构图：画面中心区域是{人物}的面容（包含肩部以上）",
+  "image": "images/30984.jpg",
+  "thumb": "images/thumbs/30984.webp",
+  "likes": 56,
+  "person": false,
+  "seq": 3506,
+  "extraImages": [
+    "images/extra/30984-1.jpg",
+    "images/extra/30984-2.jpg",
+    "images/extra/30984-3.jpg"
+  ]
+}

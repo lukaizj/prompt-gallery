@@ -1,0 +1,14 @@
+{
+  "id": "18572",
+  "title": "超大雕塑：模特坐上“字背景，哑黑地板棱镜光",
+  "category": "人像写真",
+  "subcategory": "高端女性杂志",
+  "width": 1200,
+  "height": 1200,
+  "prompt": "超大尺寸的 {argument name=\"product\" default=\"PRODUCT\"} 作为雕塑，模特坐在上面，背后是巨大的“{argument name=\"brand name\" default=\"WORD\"}”字样，哑光黑色虚空背景，反光黑色地板，地板上有棱镜散射光。1:1，暗黑奢华编辑风格。",
+  "image": "images/18572.jpg",
+  "thumb": "images/thumbs/18572.webp",
+  "likes": 23,
+  "person": false,
+  "seq": 942
+}

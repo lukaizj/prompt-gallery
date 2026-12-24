@@ -1,0 +1,1 @@
+为 {argument name="solar term" default="谷雨"} 节气设计一张海报，风格采用 {argument name="style" default="丰子恺绘画风格"}。

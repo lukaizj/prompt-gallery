@@ -1,0 +1,1 @@
+绘制一幅 {argument name="subject" default="花鸟画中的鸟儿"}，风格采用 {argument name="artist style" default="宋徽宗《芙蓉锦鸡图》的画风"}。

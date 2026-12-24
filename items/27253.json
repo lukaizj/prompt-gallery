@@ -1,0 +1,14 @@
+{
+  "id": "27253",
+  "title": "霓虹植物生长图解",
+  "category": "海报设计",
+  "subcategory": "东方文字海报",
+  "width": 1199,
+  "height": 675,
+  "prompt": "图像风格繁茂但布局清晰，文字、注释与植物线条绘图共同构成了一个可读的 {argument name=\"growth system\" default=\"霓虹生长系统\"}",
+  "image": "images/27253.jpg",
+  "thumb": "images/thumbs/27253.webp",
+  "likes": 17,
+  "person": false,
+  "seq": 4559
+}

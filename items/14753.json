@@ -1,0 +1,14 @@
+{
+  "id": "14753",
+  "title": "时尚杂志封面：红唇冷艳模特",
+  "category": "人像写真",
+  "subcategory": "高端女性杂志",
+  "width": 960,
+  "height": 1200,
+  "prompt": "Vogue China 封面，{argument name=\"character\" default=\"潘金莲\"} 身着 {argument name=\"clothing style\" default=\"现代高级定制时装\"}，搭配冷艳的红唇与犀利的眼神。",
+  "image": "images/14753.jpg",
+  "thumb": "images/thumbs/14753.webp",
+  "likes": 25,
+  "person": false,
+  "seq": 877
+}

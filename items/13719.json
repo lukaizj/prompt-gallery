@@ -1,0 +1,14 @@
+{
+  "id": "13719",
+  "title": "女主播直播截图，手持超级火箭奖品",
+  "category": "其他",
+  "subcategory": "直播画面",
+  "width": 675,
+  "height": 1199,
+  "prompt": "一张 9:16 比例的图片，用于生成 {argument name=\"platform\" default=\"抖音\"} 直播截图。画面中有一位 {argument name=\"subject\" default=\"美女主播\"} 正在直播，手中拿着一块写有“{argument name=\"text\" default=\"感谢 Gorden Sun 送出的超级火箭！\"}”的项目。",
+  "image": "images/13719.jpg",
+  "thumb": "images/thumbs/13719.webp",
+  "likes": 62,
+  "person": false,
+  "seq": 6943
+}

@@ -1,0 +1,19 @@
+{
+  "id": "30040",
+  "title": "我之想象插画，日系风格，情绪生动",
+  "category": "插画艺术",
+  "subcategory": "手绘人物涂鸦插画",
+  "width": 1089,
+  "height": 1445,
+  "prompt": "Generate an illustration of \"me\" as you imagine it. Features include a Japanese illustration style, distinct character features, natural emotional expressions, a half body composition, dynamic poses, exquisite clothing details, a hand drawn grafﬁti style, ink splatter strokes, free ﬂowing lines, a blend of pastels and ink, a comic sketch texture, a minimalist white background, surrounding symbolic elements, a strong atmosphere, high detail, and high quality.",
+  "image": "images/30040.jpg",
+  "thumb": "images/thumbs/30040.webp",
+  "likes": 54,
+  "person": false,
+  "seq": 6831,
+  "extraImages": [
+    "images/extra/30040-1.jpg",
+    "images/extra/30040-2.jpg",
+    "images/extra/30040-3.jpg"
+  ]
+}

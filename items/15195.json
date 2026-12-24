@@ -1,0 +1,14 @@
+{
+  "id": "15195",
+  "title": "宋代工笔画《持道自守》",
+  "category": "插画艺术",
+  "subcategory": "中国古代",
+  "width": 849,
+  "height": 1200,
+  "prompt": "绘制一幅宋代工笔画，以呈现“{argument name=\"philosophical concept\" default=\"不为毁誉所动，不为谗言所惧，循道而行，正身自持。\"}”的艺术意境。并添加文字和说明。",
+  "image": "images/15195.jpg",
+  "thumb": "images/thumbs/15195.webp",
+  "likes": 21,
+  "person": false,
+  "seq": 6521
+}

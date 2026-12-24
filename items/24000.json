@@ -1,0 +1,14 @@
+{
+  "id": "24000",
+  "title": "地铁活力果汁广告海报",
+  "category": "海报设计",
+  "subcategory": "饮料甜品海报",
+  "width": 1200,
+  "height": 675,
+  "prompt": "{argument name=\"beverage type\" default=\"果汁饮料\"} 广告，{argument name=\"ad style\" default=\"地铁广告风格\"}，充满活力与能量",
+  "image": "images/24000.jpg",
+  "thumb": "images/thumbs/24000.webp",
+  "likes": 20,
+  "person": false,
+  "seq": 4410
+}

@@ -1,0 +1,1 @@
+{argument name="aircraft" default="JAL A350-1000"} {argument name="class" default="头等舱"}

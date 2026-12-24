@@ -1,0 +1,14 @@
+{
+  "id": "14170",
+  "title": "数码摄影流程因果链图",
+  "category": "插画艺术",
+  "subcategory": "人or物拆解",
+  "width": 569,
+  "height": 1199,
+  "prompt": "{\n  \"type\": \"技术信息图\",\n  \"subject\": \"{argument name=\\\"subject matter\\\" default=\\\"数码摄影流程\\\"}\",\n  \"header\": {\n    \"title\": \"{argument name=\\\"main title\\\" default=\\\"一张照片诞生的因果链 THE CAUSAL CHAIN OF A PHOTOGRAPH\\\"}\",\n    \"subtitle\": \"从世界，到图像 FROM WORLD TO IMAGE\"\n  },\n  \"centerpiece\": {\n    \"description\": \"现代无反相机的等轴测爆炸视图\",\n    \"model\": \"{argument name=\\\"camera model\\\" default=\\\"Canon EOS R5\\\"}\",\n    \"labeled_parts_count\": 12,\n    \"labeled_parts\": [\n      \"EVF 电子取景器\",\n      \"机身结构\",\n      \"控制拨盘\",\n      \"散热设计\",\n      \"光轴\",\n      \"IBIS 机身防抖\",\n      \"快门组件\",\n      \"全画幅传感器\",\n      \"{argument name=\\\"processor name\\\" default=\\\"DIGIC X 处理器\\\"}\",\n      \"主 PCB 电路板\",\n      \"高速总线\",\n      \"存储卡槽\"\n    ]\n  },\n  \"layout\": {\n    \"left_column\": {\n      \"description\": \"时间因果链\",\n      \"count\": 13,\n      \"steps\": [\n        \"01 现实存在\",\n        \"02 光子离开世界\",\n        \"03 镜头接收并折射光线\",\n        \"04 光圈进行选择\",\n        \"05 快门切割时间\",\n        \"06 对焦设定优先级\",\n        \"07 传感器接收事件\",\n        \"08 光转化为电荷\",\n        \"09 模拟信号读取\",\n        \"10 A/D 模数转换\",\n        \"11 计算重构\",\n        \"12 图像呈现\",\n        \"13 记忆留存\"\n      ]\n    },\n    \"right_column\": {\n      \"title\": \"八大模块 / 8 MODULES\",\n      \"count\": 8,\n      \"modules\": [\n        \"1 光的起源\",\n        \"2 镜头塑造现实\",\n        \"3 光圈与快门编辑世界\",\n        \"4 对焦决定清晰度\",\n        \"5 传感器测量光线\",\n        \"6 信号产生与放大\",\n        \"7 计算构建图像\",\n        \"8 文件成为记忆\"\n      ]\n    },\n    \"side_diagrams\": {\n      \"count\": 7,\n      \"descriptions\": [\n        \"光锥与成像\",\n        \"光圈与景深\",\n        \"快门与运动\",\n        \"焦平面与清晰度\",\n        \"像素结构\",\n        \"光电转换\",\n        \"模拟信号波形\"\n      ]\n    },\n    \"footer\": {\n      \"count\": 5,\n      \"description\": \"哲学总结要点\"\n    }\n  },\n  \"style\": \"技术性、精确、线框元素、发光数据线、照片级真实相机组件、简洁排版、双语\"\n}",
+  "image": "images/14170.jpg",
+  "thumb": "images/thumbs/14170.webp",
+  "likes": 35,
+  "person": false,
+  "seq": 6491
+}

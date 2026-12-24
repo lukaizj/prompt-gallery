@@ -1,0 +1,14 @@
+{
+  "id": "25988",
+  "title": "现代电梯里冷艳微笑女性人像",
+  "category": "人像写真",
+  "subcategory": "纯人物摄影",
+  "width": 864,
+  "height": 1184,
+  "prompt": "渲染目标：{argument name=\"goal\" default=\"现代电影感时尚人像\"}。主体：{argument name=\"subject\" default=\"站在高端电梯里的女性\"}，面带 {argument name=\"expression\" default=\"安静自信的微笑\"}。服装：冷石墨色修身缎面裙。环境：拉丝钢电梯轿厢，配有环境吸顶灯和镜面墙壁。",
+  "image": "images/25988.jpg",
+  "thumb": "images/thumbs/25988.webp",
+  "likes": 36,
+  "person": false,
+  "seq": 1162
+}

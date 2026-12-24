@@ -1,0 +1,14 @@
+{
+  "id": "14770",
+  "title": "银狼游戏机竞技态",
+  "category": "动漫二次元",
+  "subcategory": "动漫",
+  "width": 1200,
+  "height": 800,
+  "prompt": "请为我绘制 {argument name=\"character\" default=\"Silver Wolf\"} {argument name=\"action\" default=\"正在玩游戏机\"}。",
+  "image": "images/14770.jpg",
+  "thumb": "images/thumbs/14770.webp",
+  "likes": 27,
+  "person": false,
+  "seq": 2756
+}

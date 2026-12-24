@@ -1,0 +1,14 @@
+{
+  "id": "36084",
+  "title": "照片编辑：中性自信女，红衣蝙蝠翼牛仔裤",
+  "category": "随手拍",
+  "subcategory": "随手拍",
+  "width": 576,
+  "height": 983,
+  "prompt": "If you upload a photo with a clean prompt…\n\nthe transformation is unreal 🔥🖼️\n\n• Did it match your vision? ⭕️✨\n\n• Gemini Nano Banana 🍌\n\nHow it works?\n\n{\n\n\"task\": \"Edit the photo without altering the face at all\",\n\n\"subject\": {\n\n\"gender_presentation\": \"woman\",\n\n\"pose\": \"standing\",\n\n\"expression\": \"neutral and confident\"\n\n},\n\n\"style_and_clothing\": {\n\n\"top\": {\n\n\"type\": \"sleeveless crop top (tank top)\",\n\n\"color\": \"bright red\",\n\n\"graphics\": {\n\n\"print_colors\": [\"white\", \"gray\", \"silver\"],\n\n\"readable_text\": [\n\n\"GARAMTE\",\n\n\"Jánosewéley\",\n\n\"RAVGFY CVCDOOVE\"\n\n],\n\n\"graphic_shape\": \"wings or bat-like shape in the center\"\n\n}\n\n},\n\n\"bottom\": {\n\n\"type\": \"denim jeans\",\n\n\"color\": \"dark blue\",\n\n\"fit\": \"high-waist\",\n\n\"cut\": \"loose / baggy\",\n\n\"visible_details\": [\"waistband\", \"pockets\"]\n\n},\n\n\"footwear\": {\n\n\"visibility\": \"not visible\"\n\n}\n\n},\n\n\"makeup_and_hair\": {\n\n\"makeup\": {\n\n\"skin\": \"smooth and natural\",\n\n\"lipstick\": {\n\n\"color\": \"bright red\",\n\n\"match_with_top\": true\n\n},\n\n\"eyes\": {\n\n\"style\": \"minimal\",\n\n\"eyeliner\": \"thin\"\n\n},\n\n\"eyebrows\": \"neatly shaped\"\n\n},\n\n\"hair\": {\n\n\"length\": \"shoulder-length\",\n\n\"style\": \"straight bob\",\n\n\"color\": \"jet black\",\n\n\"bangs\": \"blunt front bangs covering the forehead\"\n\n}\n\n},\n\n\"constraints\": {\n\n\"face_modification\": \"do not alter the face in any way\",\n\n\"identity_preservation\": true\n\n}\n\n}",
+  "image": "images/36084.jpg",
+  "thumb": "images/thumbs/36084.webp",
+  "likes": 0,
+  "person": false,
+  "seq": 6395
+}

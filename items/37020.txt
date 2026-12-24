@@ -1,0 +1,16 @@
+{
+  "visual_details": {
+    "subject": "Woman with long blonde hair and bangs, light eyes, subtle smile.",
+    "pose": "Bending forward, looking back over shoulder towards camera.",
+    "clothing": "White ribbed sleeveless crop top, fitted light blue denim shorts with a classic five-pocket design and rolled hems.",
+    "setting": "Laundry room, white front-loading washing machine and dryer, dark brown upper cabinets.",
+    "props": "White framed sign reading 'Laundry WASH DRY', cleaning supplies (Tide, Method), basket of clothespins, towels."
+  },
+  "quality_parameters": {
+    "resolution": "4k HD",
+    "style": "Raw, unfiltered photograph",
+    "lighting": "Clear, direct indoor lighting",
+    "details": "Sharp focus, deep depth of field, natural skin and fabric textures"
+  },
+  "prompt": "4k HD photorealistic shot of a blonde woman wearing a white ribbed sleeveless crop top and fitted light blue denim shorts with rolled hems, bending over and looking back over her shoulder. Setting is a sharp, clear laundry room with visible washing machines, dark cabinets, a 'Laundry' sign, and detailed cleaning products. No background blurs."
+}

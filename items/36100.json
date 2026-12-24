@@ -1,0 +1,14 @@
+{
+  "id": "36100",
+  "title": "银发少女镜前自拍，前卫运动装，紫色紧身裙",
+  "category": "性感写真",
+  "subcategory": "不漏诱惑",
+  "width": 472,
+  "height": 856,
+  "prompt": "Gemini 3.0 | Nano Banana Pro - Grok Imagine Video\n\nPrompt:\n\n{\n\n\"Subject\": {\n\n\"Person\": \"Young woman with long, wavy platinum silver hair\",\n\n\"Expression\": \"Slightly parted lips, looking in the mirror, confident posture\",\n\n\"Physics\": \"Curvy, athletic build\"\n\n},\n\n\"Clothing\": {\n\n\"Style\": \"Avant-garde sportswear, streetwear\",\n\n\"Dress\": \"Purple, turtleneck, sleeveless jumpsuit or romper\",\n\n\"Details\": \"Extreme lateral ladder cuts creating a cage effect with thin horizontal straps extending from the upper knee to the waist\"\n\n},\n\n\"Setting\": {\n\n\"Location\": \"Minimalist modern interior, dressing room\",\n\n\"Background\": \"Plain white door, neutral white walls, light-toned wood floor\",\n\n\"Accessories\": \"Purple smartphone held to take a selfie in the mirror\"\n\n},\n\n\"Composition_and_Lighting\": {\n\n\"shot_type\": \"Full body mirror selfie, kneeling pose\",\n\n\"lighting\": \"Soft, diffused indoor lighting, bright and even\",\n\n\"color_palette\": \"High-contrast purple white with a purple touch from the phone case\"\n\n},\n\n\"technical_meta_data\": {\n\n\"camera_simulation\": \"iPhone 15 Pro Max style, mobile photography\",\n\n\"aspect_ratio\": \"9:16\",\n\n\"focal_length\": \"24mm\",\n\n\"depth_of_field\": \"Deep focus, sharp details in subject and clothing texture\"\n\n}\n\n}",
+  "image": "images/36100.jpg",
+  "thumb": "images/thumbs/36100.webp",
+  "likes": 0,
+  "person": false,
+  "seq": 5622
+}

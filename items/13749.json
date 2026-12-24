@@ -1,0 +1,14 @@
+{
+  "id": "13749",
+  "title": "古代文言文页面排版，简洁米色背景",
+  "category": "其他",
+  "subcategory": "手写体",
+  "width": 900,
+  "height": 1200,
+  "prompt": "{\n  \"type\": \"教育教材页面排版\",\n  \"style\": \"简洁排版，中国传统美学，柔和米色背景\",\n  \"header\": {\n    \"tag\": \"第六单元 · 古代文言文\",\n    \"title\": \"{argument name=\\\"main title\\\" default=\\\"出师表\\\"}\",\n    \"author\": \"{argument name=\\\"author info\\\" default=\\\"诸葛亮 〔三国 · 蜀汉〕\\\"}\"\n  },\n  \"layout\": {\n    \"sections\": [\n      {\n        \"title\": \"学习目标\",\n        \"position\": \"右上角方框\",\n        \"count\": 3,\n        \"description\": \"带有柔和红色背景的编号学习目标\"\n      },\n      {\n        \"title\": \"课文\",\n        \"position\": \"左侧主栏\",\n        \"count\": 6,\n        \"description\": \"包含 14 个上标注释编号的古文段落\"\n      },\n      {\n        \"title\": \"注释\",\n        \"position\": \"插图下方右侧方框\",\n        \"count\": 14,\n        \"description\": \"与文中上标对应的编号词汇解释\"\n      },\n      {\n        \"title\": \"思考探究\",\n        \"position\": \"左下角\",\n        \"count\": 2,\n        \"description\": \"编号讨论题\"\n      }\n    ],\n    \"illustration\": {\n      \"position\": \"中右侧\",\n      \"description\": \"{argument name=\\\"illustration subject\\\" default=\\\"诸葛亮手持羽扇，立于汉军旗前，水墨画风格\\\"}\"\n    },\n    \"footer\": {\n      \"page_number\": \"102\",\n      \"book_info\": \"{argument name=\\\"textbook info\\\" default=\\\"语文 九年级 上册\\\"}\"\n    }\n  }\n}",
+  "image": "images/13749.jpg",
+  "thumb": "images/thumbs/13749.webp",
+  "likes": 15,
+  "person": false,
+  "seq": 6945
+}

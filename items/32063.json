@@ -1,0 +1,17 @@
+{
+  "id": "32063",
+  "title": "日本高中毕业年鉴人像",
+  "category": "人像写真",
+  "subcategory": "证件照",
+  "width": 1024,
+  "height": 1536,
+  "prompt": "{\n\"scene\": {\n\"type\": \"Japanese high school graduation yearbook portrait\",\n\"layout\": \"formal yearbook grid\",\n\"composition\": \"centered chest-up portrait\",\n\"style\": \"ultra-realistic Japanese school graduation album photography\"\n},\n\"subject\": {\n\"gender\": \"female\",\n\"age\": \"high school senior (young adult appearance)\",\n\"ethnicity\": \"Japanese\",\n\"appearance\": {\n\"hair\": {\n\"color\": \"jet black\",\n\"style\": \"long silky hair in a loose side braid over one shoulder\",\n\"bangs\": \"soft wispy curtain bangs partially covering the forehead\"\n},\n\"skin\": \"luminous porcelain fair\",\n\"eyes\": {\n\"color\": \"dark brown\",\n\"size\": \"large and expressive\",\n\"gaze\": \"looking directly into the camera\"\n},\n\"cheeks\": \"subtle rosy blush\",\n\"lips\": \"naturally full soft pink\",\n\"expression\": {\n\"emotion\": \"calm, quiet, elegant\",\n\"mood\": \"slightly melancholic, introspective\",\n\"mouth\": \"neutral\"\n}\n}\n},\n\"wardrobe\": {\n\"uniform\": {\n\"blazer\": \"tailored black blazer\",\n\"shirt\": \"crisp white dress shirt\",\n\"bow\": \"deep burgundy satin ribbon bow neatly tied at the collar\"\n}\n},\n\"camera\": {\n\"framing\": \"chest-up portrait\",\n\"angle\": \"eye level\",\n\"lens\": \"85mm DSLR portrait lens\",\n\"aperture\": \"f/2.0\",\n\"focus\": \"sharp facial focus\",\n\"depth_of_field\": \"shallow\"\n},\n\"lighting\": {\n\"type\": \"soft studio lighting\",\n\"quality\": \"even school photography lighting\",\n\"shadows\": \"minimal\",\n\"color\": \"true-to-life\"\n},\n\"background\": {\n\"color\": \"light blue-gray\",\n\"style\": \"smooth seamless studio backdrop\"\n},\n\"yearbook_layout\": {\n\"page\": \"clean white page\",\n\"borders\": \"thin white borders between portraits\",\n\"name_text\": {\n\"language\": \"Japanese Kanji\",\n\"position\": \"beneath portrait\",\n\"purpose\": \"student name\"\n},\n\"adjacent_portraits\": {\n\"left\": \"partially visible\",\n\"right\": \"partially visible\"\n},\n\"aesthetic\": \"authentic Japanese graduation album\"\n},\n\"render\": {\n\"quality\": \"ultra-photorealistic\",\n\"resolution\": \"8K\",\n\"skin_texture\": \"natural high-detail\",\n\"color_grading\": \"subtle cinematic realism\",\n\"composition\": \"minimalist\",\n\"noise\": \"minimal\",\n\"sharpness\": \"high\"\n}\n}",
+  "image": "images/32063.jpg",
+  "thumb": "images/thumbs/32063.webp",
+  "likes": 37,
+  "person": false,
+  "seq": 1626,
+  "extraImages": [
+    "images/extra/32063-1.jpg"
+  ]
+}

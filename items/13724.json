@@ -1,0 +1,14 @@
+{
+  "id": "13724",
+  "title": "英雄联盟 KartRider 联动海报",
+  "category": "游戏",
+  "subcategory": "英雄联盟",
+  "width": 562,
+  "height": 750,
+  "prompt": "为 {argument name=\"game one\" default=\"KartRider\"} 和 {argument name=\"game two\" default=\"QQ Speed\"} 之间的联动活动生成一张宣传海报。",
+  "image": "images/13724.png",
+  "thumb": "images/thumbs/13724.webp",
+  "likes": 18,
+  "person": false,
+  "seq": 7380
+}

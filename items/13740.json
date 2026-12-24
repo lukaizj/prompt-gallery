@@ -1,0 +1,14 @@
+{
+  "id": "13740",
+  "title": "涩谷紫音动漫设定集",
+  "category": "动漫二次元",
+  "subcategory": "角色板or三视图",
+  "width": 862,
+  "height": 1199,
+  "prompt": "{\n  \"type\": \"动漫角色设定集\",\n  \"header\": {\n    \"title\": \"{argument name=\\\"character name\\\" default=\\\"SHIBUYA SHION\\\"}\",\n    \"subtitle\": \"渋谷 紫音\",\n    \"description\": \"以城市为舞台的 20 岁城市探险家 / 图形艺术家。\",\n    \"top_right_text\": \"{argument name=\\\"main title\\\" default=\\\"设定画 SETTEI GA\\\"}\"\n  },\n  \"character\": {\n    \"hair\": \"{argument name=\\\"hair color\\\" default=\\\"深紫色，发梢为浅紫色\\\"}\",\n    \"eyes\": \"{argument name=\\\"eye color\\\" default=\\\"紫色\\\"}\",\n    \"outfit\": \"{argument name=\\\"outfit\\\" default=\\\"浅紫色连帽衫、牛仔短裤、黑色高帮运动鞋、黑色双肩包\\\"}\"\n  },\n  \"layout\": {\n    \"centerpiece\": {\n      \"count\": 3,\n      \"labels\": [\"正面\", \"侧面\", \"背面\"],\n      \"description\": \"全身站立姿势\"\n    },\n    \"left_column\": [\n      {\n        \"title\": \"面部特写\",\n        \"count\": 1\n      },\n      {\n        \"title\": \"表情\",\n        \"count\": 3,\n        \"labels\": [\"正常\", \"微笑\", \"严肃\"]\n      },\n      {\n        \"title\": \"个人资料\",\n        \"type\": \"text_box\",\n        \"content_fields\": [\"年龄：20 岁\", \"职业：城市探险家／图形艺术家\", \"基地：涩谷\", \"性格：好奇心旺盛、冷静、意外地好相处\", \"爱好：摄影、素描、城市漫步、咖啡馆巡礼\"]\n      }\n    ],\n    \"right_column\": [\n      {\n        \"title\": \"细节\",\n        \"items\": [\n          {\n            \"subtitle\": \"连帽衫\",\n            \"count\": 2,\n            \"labels\": [\"连帽衫 (前)\", \"连帽衫 (后)\"]\n          },\n          {\n            \"subtitle\": \"双肩包\",\n            \"count\": 3,\n            \"labels\": [\"正面\", \"侧面\", \"背面\"]\n          },\n          {\n            \"subtitle\": \"鞋子\",\n            \"count\": 4,\n            \"labels\": [\"顶面\", \"侧面\", \"侧面\", \"底面\"]\n          },\n          {\n            \"subtitle\": \"配饰\",\n            \"count\": 2,\n            \"labels\": [\"耳环 (双耳)\", \"双肩包拉链头\"]\n          }\n        ]\n      }\n    ],\n    \"bottom_section\": [\n      {\n        \"title\": \"设定备注\",\n        \"type\": \"text_box\",\n        \"description\": \"带有签名 'Shion' 的手写背景故事段落\"\n      },\n      {\n        \"title\": \"配色方案\",\n        \"count\": 8,\n        \"labels\": [\"头发\", \"发色挑染\", \"眼睛\", \"连帽衫\", \"牛仔\", \"鞋子/包\", \"皮肤\", \"金属\"]\n      },\n      {\n        \"title\": \"信息栏\",\n        \"type\": \"text_box\",\n        \"content_fields\": [\"姓名: SHIBUYA SHION\", \"年龄: 20\", \"身高: 160cm\", \"生日: 7/12\", \"项目: SHIBUYA ARTIST\", \"日期: 2025 年 12 月\"]\n      }\n    ]\n  }\n}",
+  "image": "images/13740.jpg",
+  "thumb": "images/thumbs/13740.webp",
+  "likes": 48,
+  "person": false,
+  "seq": 2704
+}

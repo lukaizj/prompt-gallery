@@ -1,0 +1,14 @@
+{
+  "id": "20480",
+  "title": "Q版贴纸包：可爱表情文字插画",
+  "category": "其他",
+  "subcategory": "表情包",
+  "width": 683,
+  "height": 1024,
+  "prompt": "使用上传的照片，创建一个可爱的插画风格 {argument name=\"character style\" default=\"Q 版贴纸包\"}。干净的白色背景，垂直排版，带有粗白边。创建 {argument name=\"count\" default=\"多样化的可爱表情\"}：大笑、哭泣、困倦、惊讶、困惑、进食、暴躁、可爱表情等……每个表情都应包含可爱的文字，例如：早安！什么？/ 哈？/ 我在提醒你！/ 好困 / 哇！批准！/ 不错！/ 嘿，你！阿嚏！/ 生气！/ 哈？？？/ 晚安 :3 / 太可爱了 / 我够酷了吗？！",
+  "image": "images/20480.jpg",
+  "thumb": "images/thumbs/20480.webp",
+  "likes": 30,
+  "person": false,
+  "seq": 7005
+}

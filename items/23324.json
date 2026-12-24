@@ -1,0 +1,14 @@
+{
+  "id": "23324",
+  "title": "日本模特泳装秀，沙漏身材可爱迷人",
+  "category": "性感写真",
+  "subcategory": "大凶美女",
+  "width": 675,
+  "height": 1200,
+  "prompt": "拥有沙漏型身材，体态匀称丰满，眼神和面部表情 {argument name=\"expression\" default=\"可爱迷人\"}，约 {argument name=\"age\" default=\"20 岁\"} 的成熟日本女模特，身着时尚泳装。",
+  "image": "images/23324.jpg",
+  "thumb": "images/thumbs/23324.webp",
+  "likes": 66,
+  "person": false,
+  "seq": 5129
+}

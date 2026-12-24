@@ -1,0 +1,10 @@
+.DS_Store
+node_modules/
+images/**/*.part
+
+# 全分辨率原图（约 9 GB）不入 git：仓库带缩略图 + 数据 + 站点
+images/*.png
+images/*.jpg
+images/*.jpeg
+images/*.webp
+images/extra/

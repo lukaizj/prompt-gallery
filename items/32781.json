@@ -1,0 +1,17 @@
+{
+  "id": "32781",
+  "title": "角色换装“Fluffy”亮相",
+  "category": "海报设计",
+  "subcategory": "文字+人物海报",
+  "width": 941,
+  "height": 1672,
+  "prompt": "Tu peux créer une image de mon perso là \"sur la 1ère image\" en une image comme la 2e?\r\nGarde le style vestimentaire de mon perso (elle ne porte pas de gants) met juste \"Fluffy\" à la place de Esdeath",
+  "image": "images/32781.png",
+  "thumb": "images/thumbs/32781.webp",
+  "likes": 6,
+  "person": false,
+  "seq": 4742,
+  "extraImages": [
+    "images/extra/32781-1.png"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "id": "26532",
+  "title": "Raya冲锋山地军队分镜图",
+  "category": "动漫二次元",
+  "subcategory": "角色板or三视图",
+  "width": 1199,
+  "height": 675,
+  "prompt": "创建一个 16:9 的夜间山地军队冲锋电影感分镜图。\n\n[主体]\n一份为 {argument name=\"character name\" default=\"Raya\"} 设计的现代极简风格项目，展示其正穿过 {argument name=\"opponent\" default=\"庞大的军队\"} 向山上冲刺，并使用一把 {argument name=\"weapon\" default=\"剑\"} 在密集的人群中击倒敌人。展示",
+  "image": "images/26532.jpg",
+  "thumb": "images/thumbs/26532.webp",
+  "likes": 51,
+  "person": false,
+  "seq": 3379
+}

@@ -1,0 +1,14 @@
+{
+  "id": "25981",
+  "title": "水墨嫦娥奔月，极简留白构图",
+  "category": "插画艺术",
+  "subcategory": "书画作品",
+  "width": 1059,
+  "height": 1200,
+  "prompt": "中国传统水墨画风格演绎 {argument name=\"subject\" default=\"嫦娥奔月\"}，富有表现力的黑色墨迹笔触，柔和的渐变，诗意般的简洁，极简主义构图，大面积留白",
+  "image": "images/25981.jpg",
+  "thumb": "images/thumbs/25981.webp",
+  "likes": 36,
+  "person": false,
+  "seq": 6758
+}

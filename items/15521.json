@@ -1,0 +1,14 @@
+{
+  "id": "15521",
+  "title": "乔丹公牛队服壁纸，运动经典风格",
+  "category": "海报设计",
+  "subcategory": "体育海报",
+  "width": 675,
+  "height": 1200,
+  "prompt": "设计一款优质的 {argument name=\"aspect ratio\" default=\"9:16\"} 竖屏手机壁纸，主角为 {argument name=\"player\" default=\"Michael Jordan\"}，身穿 {argument name=\"team kit\" default=\"芝加哥公牛队队服\"}。高级体育图形设计风格：采用分层构图，包含球员肖像 + 全身动作特写，融合球队标志，动态红/白色能量特效，联合中心球馆 (United Center) 剪影背景，醒目的垂直排版，标注 \"JORDAN\" 和 \"AIR LEGEND\" 字样，深色电影质感调色，点缀电光红，照片级真实细节，4K 分辨率。",
+  "image": "images/15521.jpg",
+  "thumb": "images/thumbs/15521.webp",
+  "likes": 49,
+  "person": false,
+  "seq": 4084
+}

@@ -1,0 +1,1 @@
+{argument name="beverage type" default="果汁饮料"} 广告，{argument name="ad style" default="地铁广告风格"}，充满活力与能量

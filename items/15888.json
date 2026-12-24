@@ -1,0 +1,14 @@
+{
+  "id": "15888",
+  "title": "日偶镜面反射，自然光下柔和姿态",
+  "category": "随手拍",
+  "subcategory": "随手拍",
+  "width": 800,
+  "height": 1200,
+  "prompt": "日系负片美学，反射表面场景，柔和自然光，轻微过曝高光，低对比度，柔和色调，细腻颗粒感，一位美丽的 {argument name=\"subject\" default=\"日本偶像\"} 通过 {argument name=\"surface\" default=\"镜面或玻璃反射\"} 呈现，身体部分入画，面部完全可见，通过反射直视镜头，姿态放松，层叠的反射，轻微畸变，不完美的构图，安静的观察视角，“所见即所得” --ar 2:3",
+  "image": "images/15888.jpg",
+  "thumb": "images/thumbs/15888.webp",
+  "likes": 21,
+  "person": false,
+  "seq": 5944
+}

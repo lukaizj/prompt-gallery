@@ -1,0 +1,19 @@
+{
+  "id": "33919",
+  "title": "动画角色设定图：人物设计分析",
+  "category": "动漫二次元",
+  "subcategory": "角色板or三视图",
+  "width": 2048,
+  "height": 1158,
+  "prompt": "CHARACTER: [CHARACTER NAME]\n\nCreate ONE professional animation character sheet.\n\nFirst, analyze the character's personality, proportions, costume, silhouette and unique design language.\n\nInclude:\n• Front view\n• Side view\n• Back view\n• Three facial expressions\n• Three dynamic poses\n• Material callouts\n\nSTYLE:\nProfessional concept art, clean production design, animation-ready, polished line work, neutral studio background, consistent proportions, clear color palette.\n\nAvoid:\nbackground scenery, visual clutter, dramatic effects.\n\nFinal output:\nOne organized character sheet.",
+  "image": "images/33919.jpg",
+  "thumb": "images/thumbs/33919.webp",
+  "likes": 0,
+  "person": false,
+  "seq": 3778,
+  "extraImages": [
+    "images/extra/33919-1.jpg",
+    "images/extra/33919-2.jpg",
+    "images/extra/33919-3.jpg"
+  ]
+}

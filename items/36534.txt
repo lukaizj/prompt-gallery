@@ -1,0 +1,25 @@
+────知ってしまったら、戻れない。
+Once you know, there’s no going back.
+https://t.co/sVGYqOXT2P
+※良ければ4Kで御覧ください！
+👇 プロンプトは「さらに表示」👇
+Prompt / Spell Nijijourney 7
+※質感と絵柄がいい感じの異なるsrefをつけました。
+
+Quality: 8K. Digital illustration.
+Highly detailed.
+Angle: Dynamic angle. Full body. Top view.
+Subject: Beautiful man wearing an oversized raglan t-shirt.
+Man: Sickly and thin. Appears unhappy. Head down. Shut up.
+Pose: Calm pose with index finger over mouth.
+Expression: Chuckling.
+Clothes: Wearing a large white t-shirt with a punk rock design; safety pins, paint, and holes; denim pants with many zippers and holes; black platform boots; black leather choker; studded belt; many piercings.
+Person: Pale skin.
+Eyes: Large eyes, gold and blue gradient, white highlights.
+Makeup: Moist lips; red nails.
+Hair: White, shiny short hair.
+Location: In front of a wall under a bridge with hip-hop street art.
+--no text, blackface, tan, dark skin, facial piercings, sunglasses, blood
+--stylize 700
+--chaos 2.5
+--sref 3263428022::4 3273034304::5 2813709715::3 1388152179::3 3077803440::3

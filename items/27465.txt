@@ -1,0 +1,1 @@
+夏季城市街头摄影，一位留着长卷发、妆容清透自然的年轻亚洲女孩，身着 {argument name="clothing color system" default="黑色系"} 夏季服装，{argument name="clothing style" default="黑色吊带裙 / 黑色长裙"}

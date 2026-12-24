@@ -1,0 +1,14 @@
+{
+  "id": "28133",
+  "title": "女仆斟茶宅邸大厅，赛璐珞动画风格",
+  "category": "动漫二次元",
+  "subcategory": "动漫or二次元",
+  "width": 1199,
+  "height": 675,
+  "prompt": "请仅使用上传的参考角色作为主要角色。\n保留角色的身份、轮廓、服装、配饰、发型和性格印象。\n\n{argument name=\"character role\" default=\"一位女仆角色\"} 正在执行一个高难度的动态斟茶动作。\n她手持银托盘，穿梭在 {argument name=\"location\" default=\"宏伟的宅邸大厅\"} 中。\n瓷杯、茶壶、勺子、方糖、花瓣和肥皂泡在空中盘旋。\n茶水从茶壶中倾泻而出，精准落入悬浮的杯中，且滴水不漏。\n她的表情专注、愉悦且带有一丝英雄气概。\n\n保持构图、姿势、物体位置和动作不变。\n仅根据 STYLE 指令更改视觉风格。\n不要包含任何文字。\n\nSTYLE:\n{argument name=\"art style\" default=\"1990 年代日本赛璐珞动画风格\"}。\n手绘背景、明显的赛璐珞阴影、柔和的胶片颗粒感、模拟色彩、略显不完美的线条，营造怀旧的电视动画氛围。\n动态作画（sakuga）姿势、戏剧性的速度线、富有表现力的衣物动态。",
+  "image": "images/28133.jpg",
+  "thumb": "images/thumbs/28133.webp",
+  "likes": 59,
+  "person": false,
+  "seq": 3443
+}

@@ -1,0 +1,14 @@
+{
+  "id": "22129",
+  "title": "白日黄河剪影海报",
+  "category": "插画艺术",
+  "subcategory": "书画作品",
+  "width": 510,
+  "height": 679,
+  "prompt": "“{argument name=\"poem line\" default=\"白日依山尽，黄河入海流\"}” 的微小剪影，极简侘寂风海报，单色米色与深炭灰色调，略带忧郁而宁静，搭配诗意排版。",
+  "image": "images/22129.png",
+  "thumb": "images/thumbs/22129.webp",
+  "likes": 12,
+  "person": false,
+  "seq": 6680
+}

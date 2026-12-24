@@ -1,0 +1,1 @@
+{argument name="subject" default="People"} 在明亮的咖啡馆、公园或街角等地点以不同姿态共度时光，{argument name="count" default="6"} 张图像。

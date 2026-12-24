@@ -1,0 +1,14 @@
+{
+  "id": "13781",
+  "title": "直播界面原型：亚裔女主播感谢火箭礼物",
+  "category": "其他",
+  "subcategory": "直播画面",
+  "width": 675,
+  "height": 1199,
+  "prompt": "{\n  \"type\": \"移动端直播 App 界面原型\",\n  \"subject\": {\n    \"description\": \"年轻亚裔女性，留着黑色长发，面带微笑，身穿浅蓝色闪亮连衣裙\",\n    \"action\": \"手持一块带有文字的装饰牌\",\n    \"sign_text\": \"{argument name=\\\"sign text\\\" default=\\\"x1 谢谢行者大哥的大火箭！\\\"}\"\n  },\n  \"visual_effects\": {\n    \"description\": \"{argument name=\\\"gift animation\\\" default=\\\"发光的粉色全息火箭\\\"} 在右侧发射，散发出星芒和魔法粒子\"\n  },\n  \"layout\": {\n    \"top_bar\": {\n      \"time\": \"20:30\",\n      \"broadcaster\": {\n        \"name\": \"{argument name=\\\"broadcaster name\\\" default=\\\"糖心 ❤️\\\"}\",\n        \"stats\": \"12.8万本场点赞\",\n        \"button\": \"关注\"\n      },\n      \"top_viewers_count\": 4,\n      \"total_viewers\": \"10万+\",\n      \"close_button\": \"X\"\n    },\n    \"widgets\": {\n      \"count\": 5,\n      \"labels\": [\n        \"小时榜第1名\",\n        \"人气榜\",\n        \"更多直播 >\",\n        \"礼物展馆 0/24\",\n        \"{argument name=\\\"event banner text\\\" default=\\\"抖音夏日歌会 7月26日-7月28日\\\"}\"\n      ]\n    },\n    \"chat_overlay\": {\n      \"gift_alert\": \"行者 送 大火箭\",\n      \"message_count\": 6,\n      \"messages\": [\n        \"梦想起航 加入了直播间\",\n        \"小甜甜: {argument name=\\\"chat message\\\" default=\\\"主播唱歌真好听~\\\"}\",\n        \"是你的小可爱: 好美啊主播\",\n        \"*^O^*: 来了来了\",\n        \"大宝贝: 主播棒棒棒棒棒棒哒\",\n        \"清风徐来: 送出小心心 x10\"\n      ]\n    },\n    \"bottom_bar\": {\n      \"input_placeholder\": \"说点什么...\",\n      \"icon_count\": 4,\n      \"icons\": [\"笑脸\", \"心形星球\", \"礼物盒\", \"三个点\"]\n    }\n  }\n}",
+  "image": "images/13781.jpg",
+  "thumb": "images/thumbs/13781.webp",
+  "likes": 59,
+  "person": false,
+  "seq": 6949
+}

@@ -1,0 +1,1 @@
+将其制作成 {argument name="style" default="Line 贴图风格"} 的动画色调。为照片中的人物添加 {argument name="doodle type" default="翅膀"} 涂鸦，并采用潮流的 Instagram 风格手写字体。{argument name="doodle type" default="翅膀"} 应呈现柔软蓬松的质感，并采用 {argument name="color" default="浅蓝色"} 色调。

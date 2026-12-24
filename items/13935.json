@@ -1,0 +1,14 @@
+{
+  "id": "13935",
+  "title": "金色蓝眼军装连衣裙动漫角色三视图",
+  "category": "动漫二次元",
+  "subcategory": "角色板or三视图",
+  "width": 800,
+  "height": 1200,
+  "prompt": "{\n  \"type\": \"动漫角色参考图\",\n  \"character\": {\n    \"hair\": \"{argument name=\\\"发色\\\" default=\\\"金色\\\"}\",\n    \"eyes\": \"{argument name=\\\"眼睛颜色\\\" default=\\\"蓝色\\\"}\",\n    \"outfit\": \"{argument name=\\\"制服风格\\\" default=\\\"带白色饰边的军装风格连衣裙\\\"}\",\n    \"main_color\": \"{argument name=\\\"制服主色调\\\" default=\\\"蓝色\\\"}\"\n  },\n  \"layout\": {\n    \"top_section\": {\n      \"description\": \"全身三视图\",\n      \"count\": 3,\n      \"views\": [\"正面\", \"侧面\", \"背面\"]\n    },\n    \"bottom_left_top\": {\n      \"description\": \"面部表情\",\n      \"count\": 6,\n      \"expressions\": [\"中性\", \"眨眼微笑\", \"张嘴笑\", \"浅笑\", \"害羞\", \"温柔微笑\"]\n    },\n    \"bottom_left_bottom\": {\n      \"description\": \"配饰与细节\",\n      \"count\": 5,\n      \"items\": [\"贝雷帽\", \"带有黑色连裤袜和蓝色鱼鳍装饰高跟鞋的腿部\", \"蓝白相间的蝴蝶结\", \"制服上衣躯干\", \"手套一对\"]\n    },\n    \"bottom_right_top\": {\n      \"description\": \"服装拆解\",\n      \"count\": 3,\n      \"items\": [\"外套正面与荷叶边裙摆\", \"夹克背面\", \"裙子背面\"]\n    },\n    \"bottom_right_middle\": {\n      \"description\": \"额外细节与配色方案\",\n      \"items\": [\"蓝色高跟鞋一对\", \"单只手套\"],\n      \"color_palette_count\": 8\n    },\n    \"bottom_right_bottom\": {\n      \"description\": \"文本框\",\n      \"label\": \"设定与备注\"\n    }\n  },\n  \"style\": \"简洁的动漫艺术风格，白色背景配以细微的水平线，装饰性复古边框\"\n}",
+  "image": "images/13935.jpg",
+  "thumb": "images/thumbs/13935.webp",
+  "likes": 32,
+  "person": false,
+  "seq": 2721
+}

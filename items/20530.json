@@ -1,0 +1,14 @@
+{
+  "id": "20530",
+  "title": "港口3D横截面，立体场景",
+  "category": "建筑空间",
+  "subcategory": "建筑or空间",
+  "width": 1024,
+  "height": 1024,
+  "prompt": "等轴测 3D 横截面，区域为 {argument name=\"district\" default=\"HARBOR\"}。上方：起重机、码头市场、渔船。水下：鱼类、锚、附着藤壶的桩基、基岩。海军蓝 + 赭色 + 铁锈色调色板，清晰的轮廓，微小的人群。比例 1:1。",
+  "image": "images/20530.jpg",
+  "thumb": "images/thumbs/20530.webp",
+  "likes": 35,
+  "person": false,
+  "seq": 7489
+}

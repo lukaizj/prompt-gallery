@@ -1,0 +1,10 @@
+She doesn’t pose. She commands the frame. Ana de Armas 😍🔥
+
+1. Open Gemini / Chat GPT 
+
+2. Prompt :
+"Ana de Armas standing center frame, legs slightly apart, subtle hip shift, arms elegantly bent with hands lightly grazing waist, head slightly tilted forward, piercing calm gaze at camera, soft natural confident smile, sculpted strapless red mini dress with asymmetric hem, matching red sheer stockings and heels, ultra-realistic skin texture, hair with natural volume, cinematic studio lighting creating gentle shadow contours, minimalist luxury interior, Vogue magazine cover editorial perfection, ultra-photorealistic, shallow depth of field",
+  "image_quality": {"resolution":"8K ultra-detailed","focus":"ultra-sharp","depth_of_field":"shallow"},
+  "lighting":{"type":"soft studio lighting","shadows":"gentle","contrast":"cinematic"},
+  "parameters":{"aspect_ratio":"9:16","steps":50,"cfg_scale":9.5,"style":"Photorealistic"}
+}

@@ -1,0 +1,14 @@
+{
+  "id": "24446",
+  "title": "产品广告，视觉趋势，专业视角",
+  "category": "产品电商",
+  "subcategory": "美食产品海报",
+  "width": 848,
+  "height": 1200,
+  "prompt": "以专业设计师的视角重新构思 {argument name=\"subject\" default=\"此产品广告\"}。运用精致且现代的布局，使其符合当前的视觉趋势，并能直接触达目标受众。",
+  "image": "images/24446.jpg",
+  "thumb": "images/thumbs/24446.webp",
+  "likes": 24,
+  "person": false,
+  "seq": 7207
+}

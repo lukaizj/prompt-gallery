@@ -1,0 +1,14 @@
+{
+  "id": "14200",
+  "title": "真田大助动漫角色设定集",
+  "category": "动漫二次元",
+  "subcategory": "角色板or三视图",
+  "width": 1200,
+  "height": 900,
+  "prompt": "{\n  \"type\": \"动漫角色设定集\",\n  \"character\": {\n    \"name\": \"{argument name=\\\"character name\\\" default=\\\"真田大助\\\"}\",\n    \"appearance\": \"长发棕色的年轻武士，身着武士风格盔甲，{argument name=\\\"main color\\\" default=\\\"红色\\\"} 胸甲与护具，{argument name=\\\"secondary color\\\" default=\\\"海军蓝\\\"} 百褶袴，白色短披风\"\n  },\n  \"layout\": {\n    \"header\": {\n      \"title\": \"{argument name=\\\"character name\\\" default=\\\"真田大助\\\"}\",\n      \"subtitle\": \"{argument name=\\\"character concept\\\" default=\\\"以战国时代为背景的故事主角。日英混血的年轻武将。\\\"}\",\n      \"badge\": \"设定资料\"\n    },\n    \"right_side\": {\n      \"main_portrait\": \"大型全身站立姿势，自信的微笑\",\n      \"background_elements\": {\n        \"emblem\": \"六文钱家纹\",\n        \"quote\": \"{argument name=\\\"catchphrase\\\" default=\\\"守护这个国家。带着这份骄傲。\\\"}\",\n        \"scenery\": \"右下角为单色调的日本城堡与军队旗帜\"\n      }\n    },\n    \"sections\": [\n      {\n        \"title\": \"个人资料\",\n        \"position\": \"top-left\",\n        \"content\": \"包含 6 行描述性文字的表格\"\n      },\n      {\n        \"title\": \"三面图\",\n        \"position\": \"mid-left\",\n        \"count\": 3,\n        \"labels\": [\"正面\", \"侧面\", \"背面\"]\n      },\n      {\n        \"title\": \"表情差分\",\n        \"position\": \"top-center\",\n        \"count\": 6,\n        \"labels\": [\"通常\", \"微笑\", \"认真\", \"愤怒\", \"惊讶\", \"思考\"]\n      },\n      {\n        \"title\": \"服装与装备细节\",\n        \"position\": \"bottom-left\",\n        \"count\": 9,\n        \"labels\": [\"胸甲\", \"肩甲\", \"腕甲(笼手)\", \"腿甲(胫当・膝当)\", \"皮靴\", \"白披风(短)\", \"腰带\", \"袴/和服部分\", \"打刀\"]\n      },\n      {\n        \"title\": \"配色方案\",\n        \"position\": \"bottom-center\",\n        \"count\": 8,\n        \"labels\": [\"真田红\", \"浓蓝\", \"金\", \"白\", \"棕\", \"茶褐色\", \"肤色\", \"银\"]\n      },\n      {\n        \"title\": \"世界观\",\n        \"position\": \"bottom-center-right\",\n        \"content\": \"描述背景设定的段落文字\"\n      }\n    ]\n  }\n}",
+  "image": "images/14200.jpg",
+  "thumb": "images/thumbs/14200.webp",
+  "likes": 36,
+  "person": false,
+  "seq": 2736
+}

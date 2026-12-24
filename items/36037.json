@@ -1,0 +1,17 @@
+{
+  "id": "36037",
+  "title": "购物时刻漫画化：真实女士购物记",
+  "category": "动漫二次元",
+  "subcategory": "角色板or三视图",
+  "width": 1024,
+  "height": 1024,
+  "prompt": "If you had a chance to get one wish granted, what would you wish for?\n\n{PROMPT 👇🏻\n\n\"title\": \"Shopping Version\",\n\n\"description\": {\n\n\"real_woman\": {\n\n\"appearance\": \"A real human woman wearing a stylish polka dot dress\",\n\n\"pose\": \"Holding shopping bags with a happy expression\",\n\n\"style\": \"Full photorealistic photography\",\n\n\"details\": \"Vibrant colors, sharp detail, realistic skin texture, natural lighting\",\n\n\"restriction\": \"Must remain photorealistic and not cartoon\"\n\n},\n\n\"background_comic\": {\n\n\"style\": \"Intricately detailed multi-panel black-and-white comic strip\",\n\n\"character\": \"Same woman depicted as a cartoon\",\n\n\"story_panels\": [\n\n\"Entering the store excitedly\",\n\n\"Fighting over sale items\",\n\n\"Trying ridiculous outfits\",\n\n\"Struggling with an overflowing cart\",\n\n\"Checking an empty wallet with a shocked expression\"\n\n],\n\n\"connection\": \"Comic narrative continues directly from her realistic shopping pose\"\n\n},\n\n\"overall_goal\": \"Create a seamless story where the photorealistic woman is the 'real moment' inside her own comic adventure\"\n\n}\n\n}",
+  "image": "images/36037.jpg",
+  "thumb": "images/thumbs/36037.webp",
+  "likes": 0,
+  "person": false,
+  "seq": 3818,
+  "extraImages": [
+    "images/extra/36037-1.jpg"
+  ]
+}

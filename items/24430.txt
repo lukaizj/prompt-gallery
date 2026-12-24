@@ -1,0 +1,1 @@
+以传奇舞者 {argument name="inspiration" default="赵飞燕"} 为灵感的中国古代宫廷香水广告。一个饰有错金缠枝莲纹的 {argument name="object" default="青铜瓶"}。神秘、清冷且令人着迷的后宫氛围。竖版人像构图，9:16 比例。

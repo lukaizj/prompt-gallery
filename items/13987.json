@@ -1,0 +1,14 @@
+{
+  "id": "13987",
+  "title": "动物狂欢贴纸，趣味手绘Z世代潮流风",
+  "category": "其他",
+  "subcategory": "表情包",
+  "width": 1200,
+  "height": 1200,
+  "prompt": "创作 {argument name=\"quantity\" default=\"24\"} 款 {argument name=\"animals\" default=\"动物\"} 主题的 LINE 贴纸，采用趣味手绘风格。针对 {argument name=\"target audience\" default=\"日本 Z 世代\"} 群体，打造能冲击下载榜首的潮流风格。",
+  "image": "images/13987.jpg",
+  "thumb": "images/thumbs/13987.webp",
+  "likes": 22,
+  "person": false,
+  "seq": 6964
+}

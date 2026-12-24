@@ -1,0 +1,17 @@
+{
+  "id": "32897",
+  "title": "奇幻战斗场景故事板",
+  "category": "海报设计",
+  "subcategory": "9宫格",
+  "width": 1672,
+  "height": 941,
+  "prompt": "基于剧情生成 故事板和机位图\r\n\r\n15-second cinematic fantasy battle storyboard, 16:9. \r\nShot 1, 0-2s: ground-level tracking shot over cracked pale stone floor, the edge of a white-and-gold shield enters the foreground, dust trembling around the knight’s boots.\r\nShot 2, 2-4s: low-angle wide shot, a massive purple venom beast emerges from smoke in the distance, black shell plates and violet glowing poison marks, the knight appears small but steady in front of it.\r\nShot 3, 4-7s: side tracking shot, the beast charges forward, claws scraping sparks from the ground, violet poison splashes outward, the white-haired holy knight slides sideways and angles her shield.\r\nShot 4, 7-10s: extreme close shield POV, the beast slams into the shield, golden sparks and purple venom burst between them, heavy camera shake, intense impact.\r\nShot 5, 10-12.5s: slow-motion half-orbit camera, the knight pivots under the beast’s head, her sword begins to glow with a clean golden arc.\r\nShot 6, 12.5-15s: final close-up on the knight’s sharp focused eyes, the beast recoils behind her in soft focus, toxic purple mist split by golden light.\r\n\r\nKeep the same visual style throughout: bold large color-block sculpting, reduced fine details, hard-edged shadows, geometric facial light and shadow, clean silhouettes, low texture noise, gold holy light versus toxic violet light, stylized tactical fantasy concept art, no text, no UI, no watermark.",
+  "image": "images/32897.png",
+  "thumb": "images/thumbs/32897.webp",
+  "likes": 3,
+  "person": false,
+  "seq": 4749,
+  "extraImages": [
+    "images/extra/32897-1.png"
+  ]
+}

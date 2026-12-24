@@ -1,0 +1,3 @@
+长宽比：9:16
+风格：动漫角色插画 + 精细笔触 + 90 年代动漫 + 赛璐珞上色 + {argument name="decoration style" default="极繁主义"}
+角色：{argument name="character" default="SPY x FAMILY 家族"}

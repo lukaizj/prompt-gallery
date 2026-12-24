@@ -1,0 +1,14 @@
+{
+  "id": "15932",
+  "title": "唐代宫廷妆容还原步骤：杨玉环花钿至贴花",
+  "category": "插画艺术",
+  "subcategory": "中国古代",
+  "width": 1200,
+  "height": 800,
+  "prompt": "六步还原 {argument name=\"character\" default=\"杨玉环\"} 的唐代宫廷妆容：花钿 → 斜红 → 面靥 → 点唇 → 画眉 → 贴花。",
+  "image": "images/15932.jpg",
+  "thumb": "images/thumbs/15932.webp",
+  "likes": 17,
+  "person": false,
+  "seq": 6542
+}

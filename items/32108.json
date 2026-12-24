@@ -1,0 +1,17 @@
+{
+  "id": "32108",
+  "title": "动漫少女街头静立，长发飘飘，梦幻微笑",
+  "category": "随手拍",
+  "subcategory": "随手拍",
+  "width": 1086,
+  "height": 1448,
+  "prompt": "Cute anime-inspired teenage girl standing outdoors on a quiet street, long straight black hair in twin tails with pink ribbon bows, soft bangs, eyes closed, gentle smile, making a playful pose by touching both ears with her index fingers. Wearing a white Japanese sailor-style school uniform with light blue trim and a matching plaid skirt, pastel pink backpack straps visible. Golden hour lighting, soft natural sunlight, dreamy atmosphere, shallow depth of field, blurred trees and road in the background, delicate facial features, fair skin, kawaii aesthetic, high detail, soft pastel colors, professional portrait photography, ultra-realistic, 4K quality, bokeh background.\nNegative\nblurry, low quality, extra fingers, deformed hands, bad anatomy, distorted face, cropped, watermark, text, logo, overexposed, oversaturated, duplicate limbs, messy background, motion blur, noise, low resolution.",
+  "image": "images/32108.jpg",
+  "thumb": "images/thumbs/32108.webp",
+  "likes": 38,
+  "person": false,
+  "seq": 6230,
+  "extraImages": [
+    "images/extra/32108-1.jpg"
+  ]
+}

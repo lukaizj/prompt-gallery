@@ -1,0 +1,14 @@
+{
+  "id": "18353",
+  "title": "角色图像故障艺术，疯狂无线电波风格创作",
+  "category": "动漫二次元",
+  "subcategory": "可爱动漫",
+  "width": 900,
+  "height": 1200,
+  "prompt": "基于这张角色图像，请创作一张 {argument name=\"style\" default=\"故障艺术与疯狂无线电波\"} 风格的图像，并确保在创作过程中尊重该角色外观所呈现出的原始特征。",
+  "image": "images/18353.jpg",
+  "thumb": "images/thumbs/18353.webp",
+  "likes": 51,
+  "person": false,
+  "seq": 2928
+}

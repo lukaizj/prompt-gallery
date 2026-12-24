@@ -1,0 +1,14 @@
+{
+  "id": "23126",
+  "title": "苗条韩女电梯镜面自拍",
+  "category": "随手拍",
+  "subcategory": "随手拍",
+  "width": 900,
+  "height": 1200,
+  "prompt": "{\n  \"objective\": \"生成一张由 {argument name=\"subject\" default=\"极具美感的苗条韩国女性\"} 在电梯内拍摄的写实风格智能手机镜面自拍，呈现自然、随意的审美效果。\",\n\n  \"scene\": {\n    \"location\": \"{argument name=\"location\" default=\"现代金属质感电梯内部\"}\",\n    \"environment_details\": [\n      \"不锈钢反光墙面\",\n      \"可见带有发光楼层指示器的电梯控制面板\",\n      \"金属表面上细微的反射和指纹\",\n      \"紧凑的封闭式垂直构图\"\n    ]\n  },\n\n  \"subject\": {\n    \"description\": \"极具美感的苗条韩国女性\",\n    \"body_type\": \"苗条，比例优雅\",\n    \"hair\": \"长直深色秀发，略显凌乱\",\n    \"skin\": \"自然的皮肤纹理，非过度磨皮\",\n    \"expression\": \"柔和自信的表情，放松且略带严肃\",\n    \"pose\": \"手持智能手机进行镜面自拍，一只手撩起或轻触头发\"\n  },\n\n  \"outfit\": {\n    \"top\": \"{argument name=\"outfit\" default=\"低胸修身白色上衣\"}\",\n    \"outerwear\": \"浅灰色拉链连帽衫，随意敞开穿着\",\n    \"bottom\": \"浅蓝色高腰牛仔裤\",\n    \"accessories\": [\n      \"挂在脖子上的黑色头戴式耳机\",\n      \"极简风格首饰\",\n      \"休闲单肩包\"\n    ]\n  },\n\n  \"camera_style\": {\n    \"type\": \"智能手机前置摄像头\",\n    \"aesthetic\": \"随意、略带颗粒感、真实\",\n    \"quality\": \"较低分辨率，细微噪点，无过度后期处理\",\n    \"framing\": \"垂直 3:4 比例，全身或大腿中部以上构图\",\n    \"angle\": \"略微倾斜的自然自拍角度\"\n  },\n\n  \"lighting\": {\n    \"type\": \"柔和的室内电梯荧光灯\",\n    \"effect\": \"均匀的光照，带有轻微的金属反射，无戏剧性阴影\"\n  },\n\n  \"mood\": \"日常休闲时刻，毫不费力的美感，都市生活方式\",\n\n  \"negative_prompt\": [\n    \"影棚灯光\",\n    \"过度平滑的皮肤\",\n    \"高级时尚摄影\",\n    \"奇幻元素\",\n    \"不切实际的比例\",\n    \"多余的肢体\",\n    \"厚重的滤镜\"\n  ]\n}",
+  "image": "images/23126.jpg",
+  "thumb": "images/thumbs/23126.webp",
+  "likes": 63,
+  "person": false,
+  "seq": 6036
+}

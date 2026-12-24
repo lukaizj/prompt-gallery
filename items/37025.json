@@ -1,0 +1,19 @@
+{
+  "id": "37025",
+  "title": "悉尼·斯温尼沙滩度假写真",
+  "category": "性感写真",
+  "subcategory": "大凶美女",
+  "width": 825,
+  "height": 1024,
+  "prompt": "{\n  \"type\": \"image_prompt\",\n  \"aspect_ratio\": \"4:5\",\n  \"style\": [\n    \"ultra realistic luxury beach lifestyle photography\",\n    \"authentic vacation content\",\n    \"natural smartphone photography\",\n    \"premium influencer aesthetic\",\n    \"photorealistic 8K\",\n    \"everything in sharp focus\"\n  ],\n  \"subject\": {\n    \"identity\": \"Sydney Sweeney\",\n    \"appearance\": {\n      \"body\": \"petite feminine proportions, soft natural curves, toned physique\",\n      \"skin\": \"fair warm skin, visible pores, subtle freckles, sun-kissed complexion, very shiny and sweaty skin with realistic highlights\",\n      \"hair\": \"long golden blonde beach waves, face-framing layers, natural movement, sunlit highlights\",\n      \"face\": \"bright blue eyes, soft glam makeup, defined lashes, warm blush, glossy nude-pink lips, direct eye contact, relaxed confident expression\"\n    },\n    \"nails\": {\n      \"hands\": \"glossy white manicure\",\n      \"feet\": \"glossy white pedicure\"\n    }\n  },\n  \"wardrobe\": {\n    \"swimsuit\": \"luxury black one-piece swimsuit, deep V neckline, twisted knot bust detail, large midriff cutout with visible navel, high-cut silhouette\"\n  },\n  \"pose\": {\n    \"position\": \"lying on soft white sand near shoreline\",\n    \"body\": \"resting on side, one arm supporting head, other hand on thigh, legs extended elegantly\",\n    \"expression\": \"soft gaze, relaxed confidence\"\n  },\n  \"environment\": {\n    \"location\": \"secluded tropical beach at midday\",\n    \"background\": \"crystal-clear turquoise ocean, transparent shallow water, empty beach, blue sky, distant coastline, no people\"\n  },\n  \"lighting\": {\n    \"source\": \"bright natural midday sunlight\",\n    \"effects\": \"clean daylight, sparkling water reflections, realistic shadows, warm tropical atmosphere\"\n  },\n  \"camera\": {\n    \"device\": \"iPhone 17 Pro\",\n    \"lens\": \"26mm\",\n    \"angle\": \"natural eye-level lifestyle perspective\",\n    \"framing\": \"full body visible, ocean behind subject\",\n    \"focus\": \"everything sharp\",\n    \"depth_of_field\": \"deep focus, no blur, no bokeh\"\n  },\n  \"color_grading\": {\n    \"style\": \"natural tropical colors, bright turquoise water, warm skin tones, luxury travel aesthetic\"\n  },\n  \"quality\": {\n    \"resolution\": \"8K\",\n    \"details\": \"photorealistic skin, individual hair strands, detailed sand texture, crystal-clear water, authentic lifestyle realism\"\n  },\n  \"negative_prompt\": [\n    \"anime\", \"cartoon\", \"CGI\", \"plastic skin\", \"beauty filter\", \"cinematic lighting\", \"background blur\", \"bokeh\", \"motion blur\", \"low resolution\", \"watermark\", \"text\", \"crowded beach\", \"other people\"\n  ]\n}",
+  "image": "images/37025.jpg",
+  "thumb": "images/thumbs/37025.webp",
+  "likes": 368,
+  "person": false,
+  "seq": 5785,
+  "extraImages": [
+    "images/extra/37025-1.jpg",
+    "images/extra/37025-2.jpg",
+    "images/extra/37025-3.jpg"
+  ]
+}

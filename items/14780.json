@@ -1,0 +1,14 @@
+{
+  "id": "14780",
+  "title": "五一川西行：四姑娘丹巴雅拉雪山",
+  "category": "其他",
+  "subcategory": "旅游攻略",
+  "width": 675,
+  "height": 1199,
+  "prompt": "帮我生成 {argument name=\"travel itinerary\" default=\"五一川西旅行指南：第一天四姑娘山和丹巴；第二天雅拉雪山、墨石公园和新都桥；第三天鱼子西、红海子、木格措，经省道 434 返回成都\"}。",
+  "image": "images/14780.jpg",
+  "thumb": "images/thumbs/14780.webp",
+  "likes": 19,
+  "person": false,
+  "seq": 6980
+}

@@ -1,0 +1,14 @@
+{
+  "id": "25040",
+  "title": "海底捞用餐拍照情侣",
+  "category": "随手拍",
+  "subcategory": "随手拍",
+  "width": 960,
+  "height": 1200,
+  "prompt": "两人面对面在 {argument name=\"restaurant\" default=\"海底捞\"} 用餐。男生坐在对面，正使用 {argument name=\"phone model\" default=\"iPhone 17 Pro Max\"} 为女生拍照。",
+  "image": "images/25040.jpg",
+  "thumb": "images/thumbs/25040.webp",
+  "likes": 34,
+  "person": false,
+  "seq": 6083
+}

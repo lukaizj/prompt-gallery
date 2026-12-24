@@ -1,0 +1,17 @@
+{
+  "id": "32948",
+  "title": "运动员肖像海报，现代简约风格",
+  "category": "海报设计",
+  "subcategory": "体育海报",
+  "width": 1086,
+  "height": 1448,
+  "prompt": "A professional sports graphic design poster of [Player Name], designed in a clean, modern, and minimalist editorial style against a slightly textured off-white background.\r\n​Central Composition: In the center, a large vertical bold graphic shape contains a high-contrast black and white close-up portrait of [Player Name] shouting or showing intense emotion. This graphic shape is slashed/segmented horizontally by clean white lines, revealing a solid bold [Primary Team Color] background behind the player's portrait.\r\n​Foreground Subject: In the lower right foreground, a full-body color action shot of [Player Name] in their [Team Kit] performing their signature celebration. The subject breaks out of the central graphic frame, casting a soft, realistic drop shadow onto the background to create a 3D depth effect.\r\n​Typography & Layout:\r\n​Running vertically alongside the central graphic shape, bold black sans-serif typography spells out [Last Name].\r\n​Aesthetic: Graphic design layout, sharp details, editorial sports magazine cover, high contrast, clean vectors mixed with athletic photography, subtle paper texture.",
+  "image": "images/32948.png",
+  "thumb": "images/thumbs/32948.webp",
+  "likes": 8,
+  "person": false,
+  "seq": 4752,
+  "extraImages": [
+    "images/extra/32948-1.png"
+  ]
+}

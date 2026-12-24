@@ -1,0 +1,1 @@
+ChatGPT，如果你是 {argument name="gender" default="woman"}，请通过一张随机的 iPhone 自拍视角图片向我展示你的样子。

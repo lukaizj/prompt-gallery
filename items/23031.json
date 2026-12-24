@@ -1,0 +1,14 @@
+{
+  "id": "23031",
+  "title": "太空飞船仿生人插画设计",
+  "category": "动漫二次元",
+  "subcategory": "其他动漫",
+  "width": 960,
+  "height": 1200,
+  "prompt": "{argument name=\"character\" default=\"女性仿生人\"} 在 {argument name=\"location\" default=\"太空飞船\"} 中",
+  "image": "images/23031.jpg",
+  "thumb": "images/thumbs/23031.webp",
+  "likes": 30,
+  "person": false,
+  "seq": 3220
+}

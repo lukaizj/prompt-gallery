@@ -1,0 +1,14 @@
+{
+  "id": "21685",
+  "title": "咖啡馆时光多姿态动漫美女",
+  "category": "动漫二次元",
+  "subcategory": "二次元动漫美女",
+  "width": 900,
+  "height": 1200,
+  "prompt": "{argument name=\"subject\" default=\"People\"} 在明亮的咖啡馆、公园或街角等地点以不同姿态共度时光，{argument name=\"count\" default=\"6\"} 张图像。",
+  "image": "images/21685.jpg",
+  "thumb": "images/thumbs/21685.webp",
+  "likes": 59,
+  "person": false,
+  "seq": 3148
+}

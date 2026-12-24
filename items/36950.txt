@@ -1,0 +1,59 @@
+{
+  "objective": "Create a 3x3 Instagram feed grid featuring an attractive, sensual woman traveling in Istanbul, captured in natural smartphone-style photos",
+
+  "aspect_ratio": "1:1",
+
+  "composition": {
+    "layout": "3x3 grid",
+    "style": "Instagram travel feed",
+    "spacing": "thin white borders",
+    "consistency": "same woman across all images"
+  },
+
+  "subject": {
+    "type": "young adult woman",
+    "appearance": {
+      "beauty": "naturally attractive, soft sensual look",
+      "build": "slim, feminine",
+      "hair": "natural, slightly messy from wind",
+      "expression": "relaxed, confident, candid"
+    },
+    "outfits": [
+      "light summer dress",
+      "linen shirt slightly unbuttoned",
+      "flowy skirt or casual shorts",
+      "sunglasses in some shots"
+    ],
+    "vibe": "effortless sensuality, not posed, candid travel moments"
+  },
+
+  "locations_and_shots": [
+    { "location": "Sultanahmet / Hagia Sophia", "shot": "walking across square, sunlight hitting face" },
+    { "location": "Blue Mosque courtyard", "shot": "looking up at architecture" },
+    { "location": "Galata Tower", "shot": "leaning on railing, city behind" },
+    { "location": "Kız Kulesi (Maiden's Tower)", "shot": "sitting by the water, wind in hair" },
+    { "location": "Bosphorus waterfront", "shot": "watching boats, soft candid pose" },
+    { "location": "Bosphorus Bridge view", "shot": "golden hour silhouette" },
+    { "location": "fishermen by the sea (Galata Bridge)", "shot": "walking past, candid interaction scene" },
+    { "location": "Istanbul street café", "shot": "sitting with coffee, relaxed" },
+    { "location": "narrow historic street", "shot": "leaning on wall, soft eye contact" }
+  ],
+
+  "style": {
+    "camera": "smartphone photo",
+    "quality": "slightly grainy, natural",
+    "lighting": "natural daylight and golden hour",
+    "skin": "no gloss, realistic texture",
+    "color": "slightly warm travel tones"
+  },
+
+  "mood": "romantic travel, candid, lifestyle influencer aesthetic",
+
+  "negative_constraints": [
+    "no studio lighting",
+    "no over-editing",
+    "no unrealistic beauty filters",
+    "no explicit content",
+    "no artificial poses"
+  ]
+}

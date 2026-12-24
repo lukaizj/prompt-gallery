@@ -1,0 +1,17 @@
+{
+  "id": "36923",
+  "title": "火影忍者宣传海报",
+  "category": "动漫二次元",
+  "subcategory": "动漫个人海报",
+  "width": 1280,
+  "height": 1709,
+  "prompt": "{\n  \"type\": \"image_prompt\",\n  \"title\": \"Naruto Propaganda Poster\",\n  \"subject\": {\n    \"character\": \"Naruto\",\n    \"source\": \"Naruto anime\",\n    \"focus\": \"iconic propaganda-style artistic reinterpretation\"\n  },\n  \"composition\": {\n    \"structure\": {\n      \"top_section\": {\n        \"description\": \"Large iconic visual of Naruto's head, facial features, mask-like framing or half-body silhouette\",\n        \"purpose\": \"dominant symbolic focal point\"\n      },\n      \"middle_to_bottom_section\": {\n        \"description\": \"Full-body Naruto in stable stance or light dynamic motion\",\n        \"purpose\": \"secondary narrative subject and central grounding element\"\n      }\n    },\n    \"layout\": {\n      \"style\": \"hierarchical visual composition\",\n      \"balance\": \"center-weighted with left-right narrative tension\",\n      \"format\": \"A4 vertical poster\"\n    }\n  },\n  \"visual_style\": {\n    \"techniques\": [\n      \"double exposure\",\n      \"narrative collage\",\n      \"layered visual storytelling\"\n    ],\n    \"elements\": {\n      \"background_layers\": [\n        \"cloud textures\",\n        \"ink wash effects\",\n        \"white negative space fields\",\n        \"environmental backgrounds\"\n      ],\n      \"collage_elements\": [\n        \"secondary character fragments\",\n        \"action micro-scenes\",\n        \"symbolic objects\",\n        \"environment overlays\"\n      ]\n    },\n    \"aesthetic\": {\n      \"tone\": \"poetic Eastern aesthetic\",\n      \"finish\": [\n        \"ink diffusion edges\",\n        \"soft blur transitions\",\n        \"visual fragmentation effects\"\n      ],\n      \"color_style\": \"pop, vibrant, striking contrast colors\",\n      \"quality\": \"premium, cinematic, refined\"\n    }\n  },\n  \"composition_flow\": {\n    \"guiding_line\": \"vertical flowing visual path connecting top silhouette, collage layers, and full character\",\n    \"visual_continuity\": true\n  },\n  \"design_principles\": [\n    \"high negative space usage\",\n    \"strong visual hierarchy\",\n    \"narrative depth through layering\",\n    \"poster-series visual language\",\n    \"strong focal impact\"\n  ]\n}",
+  "image": "images/36923.jpg",
+  "thumb": "images/thumbs/36923.webp",
+  "likes": 189,
+  "person": false,
+  "seq": 3909,
+  "extraImages": [
+    "images/extra/36923-1.jpg"
+  ]
+}

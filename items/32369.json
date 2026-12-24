@@ -1,0 +1,14 @@
+{
+  "id": "32369",
+  "title": "米哈游COS写实摄影，古风宫殿融合机械",
+  "category": "游戏",
+  "subcategory": "原神",
+  "width": 941,
+  "height": 1672,
+  "prompt": "通用摄影基底：\n两位成年东亚女性，米哈游角色真人COS，高级写实电影摄影。\n保留角色核心识别元素：发色、瞳色、服装符号、武器元素、人物气质。\n重新设计为中国古典幻想高级定制服装，融合丝绸、刺绣、金线、玉饰、流苏。\n\n场景：古代宫殿、闺阁、庭院、书房、古宅、雨夜街巷。\n摄影：cinematic movie poster, realistic cosplay photography,\nJapanese photobook aesthetic, Ricoh GR III HDF style,\n35mm lens, soft highlight bloom, natural skin texture,\nlow key warm lighting, deep shadows, film grain,\nvintage Chinese cinema color grading, vertical 9:16.\n\n关系电影叙事设计：\n古风房间融合未来机械，一人持花一人维修设备。\nNegative\nanime style, 3D render, CGI, plastic skin, fake face, modern clothes, modern room, studio flash, bad anatomy, extra fingers, low quality.",
+  "image": "images/32369.png",
+  "thumb": "images/thumbs/32369.webp",
+  "likes": 4,
+  "person": false,
+  "seq": 7430
+}

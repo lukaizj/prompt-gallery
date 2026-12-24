@@ -1,0 +1,14 @@
+{
+  "id": "23933",
+  "title": "照片转日式线条插画，超精细钢笔，斯堪简约融合",
+  "category": "插画艺术",
+  "subcategory": "治愈风格",
+  "width": 960,
+  "height": 1200,
+  "prompt": "将照片中的人物转换为 {argument name=\"style\" default=\"当代日式线条插画\"}，超精细钢笔画，{argument name=\"color palette\" default=\"奶油黄与象牙色调\"}，{argument name=\"aesthetic\" default=\"极简主义编辑设计\"}，精致的排线与雕刻纹理，干净的留白，独立杂志美学，柔和的文学气息，细腻的面部特征，斯堪的纳维亚简约风格与日式平面设计的融合，博物馆级插画，微妙的复古印刷质感，优雅的构图，高细节，8k 分辨率。",
+  "image": "images/23933.jpg",
+  "thumb": "images/thumbs/23933.webp",
+  "likes": 54,
+  "person": false,
+  "seq": 6727
+}

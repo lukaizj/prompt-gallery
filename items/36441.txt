@@ -1,0 +1,27 @@
+────世界は回ってる。
+私は止まってる。
+
+The world keeps spinning.
+I stay still.
+
+※良ければ長押しで4Kで見て下さい
+
+👇 プロンプトは「さらに表示」👇
+Prompt / Spell Nijijourney 7
+
+Quality: Digital illustration.
+High-resolution anime-style illustration. 8K.
+Ultra-realistic illustration.
+Angle: Frontal angle. Dynamic angle.
+Theme: A beautiful woman in a suit is soaking in a bathtub, steam rising from the tub.
+Person: A beautiful woman with white hair. Short hair, pink inner color.
+Pose: Feet on the bathtub, arms hanging out of the tub. Both feet are barefoot and pointing towards the camera.
+Lighting: Spotlight shining on the person.
+Location:
+On a theater stage. In the background is a colorful circus tent and an equally colorful Ferris wheel.
+Eyes:
+Blue, gold, and green gradient eyes with small white highlights.
+Outfit:
+A stylish, blue, tight-fitting black suit. Black tie. White dress shirt.
+--no text, helmet, blackface, tan, dark skin, sunglasses, shorts, facial piercing, broken finger, blood
+--stylize 550

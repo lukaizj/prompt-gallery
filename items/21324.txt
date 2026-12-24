@@ -1,0 +1,1 @@
+{argument name="style" default="街头杂志风格"}, SFW 动漫风格插画。无裸露内容，无暗示意图。

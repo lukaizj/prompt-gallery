@@ -1,0 +1,14 @@
+{
+  "id": "27438",
+  "title": "留长发女孩课桌拼贴",
+  "category": "插画艺术",
+  "subcategory": "手绘标注",
+  "width": 800,
+  "height": 1200,
+  "prompt": "{\"layout\":\"垂直 3 格拼贴拍立得照片\",\"subject\":\"{argument name=\"subject\" default=\"留长发、穿米色针织背心的女孩\"}\",\"panel_top\":\"{argument name=\"top panel scene\" default=\"特写，下巴靠在课桌上，表情无聊\"}\",\"panel_middle\":\"站在白色教室墙前拿着书，带有轻微的动态模糊\",\"panel_bottom\":\"坐在木地板上系鞋带\",\"aesthetic\":\"{argument name=\"style aesthetic\" default=\"2000 年代韩国手机摄像头画质，暖色调，低分辨率，手写涂鸦叠加，强闪光灯，凌乱的韩国女孩风格\"}\"}",
+  "image": "images/27438.jpg",
+  "thumb": "images/thumbs/27438.webp",
+  "likes": 29,
+  "person": false,
+  "seq": 6804
+}

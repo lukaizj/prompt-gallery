@@ -1,0 +1,1 @@
+"生成一张 {argument name="person" default="美丽的网红"} 在 {argument name="situation" default="Instagram 直播"} 期间的图像"

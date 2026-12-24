@@ -1,0 +1,25 @@
+────落ちてるんじゃない。
+浮かんでる。
+
+I’m not falling—
+I’m floating.
+
+※良ければ長押しで4Kで見て下さい
+
+👇 プロンプトは「さらに表示」👇
+Prompt / Spell Nijijourney 7
+
+Quality: Digital illustration.
+High-resolution anime-style illustration. 8K.
+Ultra-realistic illustration.
+Angle: Diagonal overhead angle. Dynamic angle. Face is clearly visible.
+Theme: A beautiful woman with a beautiful face flying through the sky holding many psychedelic, colorful balloons.
+Location: A psychedelic, steampunk, colorful townscape seen from the sky, and a sky painted in ukiyo-e.
+Eyes: A gradation of pastel blue and lavender, with large highlights of stars and light particles.
+Hairstyle: Voluminous waves filled with air, pastel blue and lavender hair color, with a luminous mint green inner color.
+Makeup: Glass-like glossy pink lipstick, soft, flowing pastel blush, round, curled eyelashes.
+Expression: A dreamy, innocent smile, with a slightly upward gaze.
+Outfit: A pastel dress layered with tulle and ruffles, with a dreamy color scheme.
+Accessories: Large star-motif hairpin, multi-strand necklace made of transparent beads.
+--no text, helmet, blackface, tan, dark skin, sunglasses, shorts, facial piercing, broken finger, blood
+--stylize 550

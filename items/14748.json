@@ -1,0 +1,14 @@
+{
+  "id": "14748",
+  "title": "武则天龙纹香水海报",
+  "category": "产品电商",
+  "subcategory": "女性产品海报",
+  "width": 960,
+  "height": 1200,
+  "prompt": "{argument name=\"character\" default=\"武则天\"} 灵感来源的武则天主题香水广告，龙纹金瓶，暗黑宫廷氛围大片风格。",
+  "image": "images/14748.jpg",
+  "thumb": "images/thumbs/14748.webp",
+  "likes": 36,
+  "person": false,
+  "seq": 7143
+}

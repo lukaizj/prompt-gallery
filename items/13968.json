@@ -1,0 +1,14 @@
+{
+  "id": "13968",
+  "title": "直播电商界面原型：亚裔女主播展示睡衣",
+  "category": "其他",
+  "subcategory": "直播画面",
+  "width": 675,
+  "height": 1199,
+  "prompt": "{\n  \"type\": \"移动端直播电商界面原型\",\n  \"subject\": {\n    \"description\": \"年轻亚裔女性，留着深色长发，身穿浅色碎花睡衣套装并配有粉色蝴蝶结，正向镜头展示睡衣面料\",\n    \"background\": \"温馨的房间，挂着睡衣的衣架，鲜花，暖色调灯光\"\n  },\n  \"ui_layout\": {\n    \"top_bar\": {\n      \"time\": \"20:34\",\n      \"host_info\": {\n        \"name\": \"{argument name=\\\"host name\\\" default=\\\"小雨睡衣\\\"}\",\n        \"stats\": \"12.8万本场点赞\",\n        \"button\": \"关注\"\n      },\n      \"viewer_info\": {\n        \"avatars_count\": 3,\n        \"total_viewers\": \"1.2万\"\n      }\n    },\n    \"floating_tags\": {\n      \"count\": 2,\n      \"labels\": [\"带货总榜第3名\", \"人气榜\"]\n    },\n    \"widgets\": {\n      \"top_left\": \"带有 03:45 倒计时的红包图标\",\n      \"top_right\": \"悬浮爱心图标，附带文字“直播好物大赏 发现新热爱”\"\n    },\n    \"marketing_text_overlay\": {\n      \"position\": \"中右侧\",\n      \"lines_count\": 5,\n      \"lines\": [\n        \"{argument name=\\\"main headline\\\" default=\\\"新款睡衣\\\"}\",\n        \"{argument name=\\\"sub headline\\\" default=\\\"正在秒杀中...\\\"}\",\n        \"亲肤透气\",\n        \"柔软舒适\",\n        \"不起球 不褪色\"\n      ]\n    },\n    \"chat_log\": {\n      \"position\": \"左下侧\",\n      \"message_count\": 7,\n      \"messages\": [\n        \"32 雨*** 加入了直播间\",\n        \"小***: 好看，多少钱\",\n        \"小***: 拍了，期待发货\",\n        \"C***: 质量看着不错\",\n        \"用***: 身高165，体重120斤，穿多大码？\",\n        \"@***: 主播身上这款有货吗？\",\n        \"晴***: 已拍，坐等收货！\"\n      ]\n    },\n    \"product_card\": {\n      \"position\": \"右下侧\",\n      \"thumbnail\": \"主播缩略图\",\n      \"title\": \"{argument name=\\\"product title\\\" default=\\\"【小雨睡衣】春季新款家居服套装\\\"}\",\n      \"tags_count\": 2,\n      \"tags\": [\"7天无理由退货\", \"运费险\"],\n      \"price_section\": \"秒杀价 ¥ {argument name=\\\"product price\\\" default=\\\"89.9\\\"}\",\n      \"action_button\": \"抢\"\n    },\n    \"bottom_bar\": {\n      \"input_placeholder\": \"说点什么...\",\n      \"icon_count\": 5,\n      \"icons\": [\"笑脸\", \"购物车\", \"爱心/礼物\", \"礼盒\", \"三个点\"]\n    }\n  }\n}",
+  "image": "images/13968.jpg",
+  "thumb": "images/thumbs/13968.webp",
+  "likes": 54,
+  "person": false,
+  "seq": 6961
+}

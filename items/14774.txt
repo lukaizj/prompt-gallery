@@ -1,0 +1,1 @@
+生成一张商业海报的品牌发布图片，内容为 {argument name="brand A" default="瑞幸咖啡"} 与 {argument name="brand B" default="《原神》纳西妲"} 的新产品联名。

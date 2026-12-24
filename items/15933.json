@@ -1,0 +1,14 @@
+{
+  "id": "15933",
+  "title": "慈禧太后翡翠朝珠拆解图",
+  "category": "插画艺术",
+  "subcategory": "人or物拆解",
+  "width": 960,
+  "height": 1200,
+  "prompt": "{argument name=\"person\" default=\"慈禧太后\"} 翡翠朝珠设计，108 颗翡翠珠配有佛头塔和背云，皇家宫廷级别。",
+  "image": "images/15933.jpg",
+  "thumb": "images/thumbs/15933.webp",
+  "likes": 33,
+  "person": false,
+  "seq": 6543
+}

@@ -1,0 +1,1 @@
+{argument name="character" default="虞姬"} 正在试穿高级时装礼服，身着 {argument name="dress description" default="红色拖尾长裙并佩戴一把剑"}，置身于 {argument name="location" default="巴黎时装秀"} 的聚光灯下

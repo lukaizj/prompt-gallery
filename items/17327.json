@@ -1,0 +1,14 @@
+{
+  "id": "17327",
+  "title": "苗条女孩极简插画",
+  "category": "插画艺术",
+  "subcategory": "极简女生插画",
+  "width": 800,
+  "height": 1200,
+  "prompt": "生成一张 {argument name=\"subject\" default=\"苗条女孩\"} 的极简主义插画，线条干净利落，局部点缀鲜艳色彩，留白充足，构图精致，现代编辑风格，优雅且简约。",
+  "image": "images/17327.jpg",
+  "thumb": "images/thumbs/17327.webp",
+  "likes": 49,
+  "person": false,
+  "seq": 6560
+}

@@ -1,0 +1,14 @@
+{
+  "id": "14056",
+  "title": "机甲机器人角色设定图",
+  "category": "动漫二次元",
+  "subcategory": "角色板or三视图",
+  "width": 977,
+  "height": 1200,
+  "prompt": "为 {argument name=\"anime genre\" default=\"机器人动画\"} 的主角设计一款尖端的机甲",
+  "image": "images/14056.jpg",
+  "thumb": "images/thumbs/14056.webp",
+  "likes": 36,
+  "person": false,
+  "seq": 2732
+}

@@ -1,0 +1,14 @@
+{
+  "id": "15576",
+  "title": "Jasmina机器人女孩设定图",
+  "category": "动漫二次元",
+  "subcategory": "角色板or三视图",
+  "width": 800,
+  "height": 1200,
+  "prompt": "{argument name=\"character name\" default=\"Jasmina\"} 参考图",
+  "image": "images/15576.jpg",
+  "thumb": "images/thumbs/15576.webp",
+  "likes": 41,
+  "person": false,
+  "seq": 2801
+}

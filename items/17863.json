@@ -1,0 +1,14 @@
+{
+  "id": "17863",
+  "title": "儿童流行元素印章设计",
+  "category": "其他",
+  "subcategory": "表情包",
+  "width": 1200,
+  "height": 1200,
+  "prompt": "设计一款奢华印章，采用目前在儿童中流行的 {argument name=\"style\" default=\"bonbon drop 贴纸风格\"}，并兼具 {argument name=\"type\" default=\"印章式\"} 的质感。",
+  "image": "images/17863.jpg",
+  "thumb": "images/thumbs/17863.webp",
+  "likes": 10,
+  "person": false,
+  "seq": 6998
+}

@@ -1,0 +1,17 @@
+{
+  "id": "33650",
+  "title": "宝宝与妈妈春日花田手绘标注",
+  "category": "插画艺术",
+  "subcategory": "手绘标注",
+  "width": 1448,
+  "height": 1086,
+  "prompt": "This prompt combines all requirements from the two input images to guide the AI to generate a photo with stylized, handwritten annotations.\r\n\r\n1. Core Task\r\nObserve the elements in the provided photograph and add meaningful, handwritten-style annotations and illustrations to enhance the composition.\r\n\r\n2. Photo Content & Subject (Target elements for annotation)\r\nMom and baby (named \"Ten-chan\").\r\n\r\nA baby standing up.\r\n\r\nA Nemophila (Baby Blue Eyes) flower field.\r\n\r\nA beautiful sky.\r\n\r\nThe general warm and cheerful atmosphere of spring.\r\n\r\n3. Drawing & Aesthetic Rules (How it should look)\r\nMedium: Use thin, messy, handwritten-style lines that resemble writing with a white gel pen.\r\n\r\nTechnique: The lines should be rough, appear to be drawn in a single stroke (one-line art style), and be intentionally uneven and natural (not machine-perfect).\r\n\r\nVisual Guidance:\r\n\r\nAdd outlines that loosely trace the perimeter of key subjects.\r\n\r\nUse handwritten arrows and dotted lines to create visual leading and guide the viewer's eye between elements.\r\n\r\nFinish: The overall aesthetic must look like an Instagram Story (IG Story style) or a rough editorial memo in a casual fashion magazine. The vibe should be stylish yet effortlessly relaxed and casual (\"nuke-kan\" feeling).\r\n\r\nComposition: Do not clutter the image. Add decorations discreetly and ensure enough \"negative space\" (margin) remains to keep the photo clear.\r\n\r\n4. Annotation Content & Tone (What the text should say)\r\nFormat: The text must be Japanese handwritten script (use approximately 70% Hiragana and 30% simple Kanji for readability).\r\n\r\nContent: Write very short, personal comments that sound like emotional monologues or casual diary entries (e.g., \"So cute!\", \"Lovely day.\").\r\n\r\nSpecific Context Rules (If applicable in the image):\r\n\r\nIf commenting on Drinks: Focus on taste, temperature, and mood (e.g., \"Refreshing,\" \"Gentle sweetness\").\r\n\r\nIf commenting on Food: Focus on texture and deliciousness (e.g., \"Moist,\" \"The absolute best!\").\r\n\r\nIf commenting on Space/Location: Focus on the vibe and atmosphere (e.g., \"So relaxing,\" \"A wonderful time\").\r\n\r\nIf a general summary: Keep it very brief and emotional (e.g., \"Too much happiness~\").\r\n\r\n5. Small Decorations\r\nDiscreetly add small, simple handwritten icons such as:\r\n\r\nHearts (♥)\r\n\r\nSparkles (✨)\r\n\r\nSteam/Vapor lines (if applicable)\r\n\r\nSmall, simple kaomoji (e.g., simple cute faces)",
+  "image": "images/33650.png",
+  "thumb": "images/thumbs/33650.webp",
+  "likes": 6,
+  "person": false,
+  "seq": 6865,
+  "extraImages": [
+    "images/extra/33650-1.png"
+  ]
+}

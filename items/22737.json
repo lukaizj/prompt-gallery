@@ -1,0 +1,14 @@
+{
+  "id": "22737",
+  "title": "FIFA 2026 超写实海报",
+  "category": "海报设计",
+  "subcategory": "体育海报",
+  "width": 960,
+  "height": 1200,
+  "prompt": "设计一张超写实的 {argument name=\"event\" default=\"FIFA 2026\"} 足球海报，灵感源自高级体育编辑摄影和极简主义世界杯品牌风格。\n\n创建一个居中构图，让一名足球运动员自信地坐在干净的几何方块上",
+  "image": "images/22737.jpg",
+  "thumb": "images/thumbs/22737.webp",
+  "likes": 26,
+  "person": false,
+  "seq": 4347
+}

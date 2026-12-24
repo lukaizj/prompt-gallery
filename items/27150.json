@@ -1,0 +1,14 @@
+{
+  "id": "27150",
+  "title": "你好七月治愈语录，知识点拼贴",
+  "category": "海报设计",
+  "subcategory": "东方文字海报",
+  "width": 1080,
+  "height": 1200,
+  "prompt": "主题：{argument name=\"theme\" default=\"夏日治愈\"} 每日语录 {argument name=\"date\" default=\"2026 年 7 月 1 日\"} {argument name=\"quote\" default=\"你好七月，请对我好一点\"} 用途：社交媒体分享\n包含至少五个有趣的知识点\n宽高比 9:10",
+  "image": "images/27150.jpg",
+  "thumb": "images/thumbs/27150.webp",
+  "likes": 29,
+  "person": false,
+  "seq": 4555
+}

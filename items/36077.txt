@@ -1,0 +1,85 @@
+Meta AI
+
+prompt
+
+{
+
+"subject": {
+
+"person": "young girl",
+
+"features": [
+
+"long wavy ginger hair",
+
+"pale complexion",
+
+"blue eyes",
+
+"natural makeup"
+
+],
+
+"clothing": "white oversized button-down shirt with black floral lace or embroidery detail on the torso",
+
+"poses": [
+
+"holding a silver smartphone looking down",
+
+"smiling warmly towards the camera",
+
+"neutral expression looking forward"
+
+]
+
+},
+
+"composition": {
+
+"type": "photocollage",
+
+"arrangement": "three overlapping iterations of the same person at different heights",
+
+"background": "plain solid white",
+
+"layering": "central figure in the back, one figure to the bottom left, one figure to the bottom right"
+
+},
+
+"style_and_art_direction": {
+
+"aesthetic": "soft girl, fan-edit, scrapbook style",
+
+"outlines": "thick hand-drawn white and grey 'sticker' borders around each figure",
+
+"decorations": [
+
+"scattered dark grey hearts",
+
+"small five-pointed stars",
+
+"doodle-style graphic elements"
+
+],
+
+"color_palette": {
+
+"primary": "white and cream",
+
+"accents": ["charcoal grey", "muted ginger", "monochrome black lace"]
+
+},
+
+"lighting": "soft, even studio lighting with low contrast and a slightly desaturated matte finish"
+
+},
+
+"technical_details": {
+
+"aspect_ratio": "2:3",
+
+"image_quality": "clean digital edit, high resolution, sharp focus on subjects, 2D graphic overlay"
+
+}
+
+}

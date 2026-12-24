@@ -1,0 +1,137 @@
+创建图片 {
+"title": "真人 × 动画对照创意作品",
+"author": "ZH4O",
+"description": "一张利用垂直拼贴与留白，将同一人物的照片与插画并置的创意作品，突出媒介在语言、质感与情绪上的对比。",
+"layout": {
+"orientation": "vertical",
+"photo": {
+"position": "top-left",
+"aspect_ratio": "3:4",
+"style": "street photo",
+"camera_angle": "eye-level, slightly tilted left",
+"lens": "mild wide-angle",
+"background_elements": ["road", "store signs", "urban perspective lines"]
+},
+"illustration": {
+"position": "bottom-right",
+"scale": "slightly larger",
+"composition": "2/3 body, medium shot",
+"pose": "similar to photo",
+"motion_direction": "curve extending top-right",
+"balance": "forms visual counterpoint to photo"
+},
+"background": {
+"color": "pure white",
+"purpose": "breathing space, minimalism, focus"
+}
+},
+"color_and_lighting": {
+"photo": {
+"dominant_tones": "neutral warm gray",
+"light_source": "natural light",
+"highlight_effects": "soft overexposure, summer glare",
+"key_elements": ["white dress with gauzy texture", "cement, scooter, wall as low-saturation backdrop"]
+},
+"illustration": {
+"style": "cartoon, simplified color blocks",
+"skin": "warm orange with soft pink blush",
+"hair": "deep brown, almost flat color",
+"dress": "white with minimal shading to indicate folds",
+"contrast": "high, compressed tonal range",
+"focus": "sharp character silhouette"
+},
+"background": {
+"function": "isolates media contrast, emphasizes character and action"
+}
+},
+"style_comparison_and_details": {
+"photo": {
+"gesture": "hand shading forehead",
+"expression": "wide eyes, slightly pouting lips, playful with a hint of exasperation",
+"context": "spontaneous, tight alley space, loose hair movement"
+},
+"illustration": {
+"design_inspiration": "Disney/CalArts style",
+"features": ["large eyes", "wide cheekbones", "pointy chin", "freckles", "blush"],
+"motion_effects": "exaggerated hair and skirt movement",
+"line_quality": "fluid and bouncy",
+"reproduction": "pose, expression, dress bow, forehead hair accurately translated"
+}
+},
+"visual_and_communication_value": {
+"themes": ["reality to animation transformation", "character design", "personified self-portrait"],
+"usability": ["IP development", "illustration demo", "fashion branding"],
+"design_elements": ["space for text/logo", "poster/social media-ready"],
+"narrative_strength": "uses white space as frame, pose as link, and medium contrast as core interest",
+"tone": "light, stylish, socially shareable"
+}
+}
+
+创建图片 {
+“title”： “真人 × 动画对照创意作品”，
+“author”： “ZH4O”， ZH4O“， ZH4O
+“description”： “一张利用垂直拼贴与留白，将同一人物的照片与插画并置的创意作品，突出媒介在语言、质感与情绪上的对比。",
+“布局”： {
+“orientation”： “垂直”，
+“照片”： {
+“position”： “左上角”，
+“aspect_ratio”： “3：4”，
+“style”： “街拍”，
+“camera_angle”： “与眼睛齐平，略微向左倾斜”，
+“lens”： “轻度广角”，
+“background_elements”： [“road”， “shop signs”， “urban perspective lines”]
+},
+“插图”： {
+“position”： “右下角”，
+“scale”： “稍大”，
+“composition”： “2/3 体，中镜头”，
+“pose”： “与照片相似”，
+“motion_direction”： “曲线向右延伸”，
+“balance”： “形成与照片的视觉对位”
+},
+“背景”： {
+“color”： “纯白色”，
+“purpose”： “呼吸空间、极简主义、专注”
+}
+},
+“color_and_lighting”： {
+“照片”： {
+“dominant_tones”： “中性暖灰色”，
+“light_source”： “自然光”，
+“highlight_effects”： “柔和的过度曝光，夏季眩光”，
+“key_elements”： [“带有薄纱纹理的白色连衣裙”， “水泥、滑板车、墙壁作为低饱和度背景”]
+},
+“插图”： {
+“style”： “卡通，简化的色块”，
+“skin”： “暖橙色带柔和的粉红色腮红”，
+“hair”： “深棕色，几乎是单色”，
+“dress”： “白色，带有最小阴影以表示褶皱”，
+“contrast”： “高、压缩的色调范围”，
+“focus”： “清晰的角色剪影”
+},
+“背景”： {
+“function”： “隔离媒体对比度，强调角色和动作”
+}
+},
+“style_comparison_and_details”： {
+“照片”： {
+“gesture”： “手部阴影额头”，
+“expression”： “睁大眼睛，微微撅起嘴唇，俏皮中带着一丝恼怒”，
+“context”： “自发、狭窄的小巷空间、松散的头发移动”
+},
+“插图”： {
+“design_inspiration”： “Disney/CalArts 风格”，
+“features”： [“大眼睛”， “宽颧骨”， “尖下巴”， “雀斑”， “腮红”]，
+“motion_effects”： “夸张的头发和裙子运动”，
+“line_quality”： “流体和弹性”，
+“reproduction”： “姿势、表情、裙子蝴蝶结、额头头发准确翻译”
+}
+},
+“visual_and_communication_value”： {
+“themes”： [“从现实到动画的转变”， “角色设计”， “拟人化自画像”]，
+“可用性”： [“IP 开发”， “插图演示”， “时尚品牌”]，
+“design_elements”： [“文本/徽标空间”， “海报/社交媒体就绪”]，
+“narrative_strength”： “使用空白作为框架，使用姿势作为链接，使用中等对比度作为核心兴趣”，
+“tone”： “轻盈、时尚、社交分享”
+}
+}

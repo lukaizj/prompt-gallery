@@ -1,0 +1,14 @@
+{
+  "id": "14768",
+  "title": "猫咪萌态头像，潮流滤镜特效",
+  "category": "其他",
+  "subcategory": "动物",
+  "width": 1200,
+  "height": 1200,
+  "prompt": "将这张 {argument name=\"pet\" default=\"猫咪\"} 的照片转换为适合 {argument name=\"platform\" default=\"社交媒体平台\"} 的头像。请尽情发挥你的 {argument name=\"style\" default=\"网络潮流感\"}。",
+  "image": "images/14768.jpg",
+  "thumb": "images/thumbs/14768.webp",
+  "likes": 26,
+  "person": false,
+  "seq": 6979
+}

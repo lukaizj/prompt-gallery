@@ -1,0 +1,14 @@
+{
+  "id": "33059",
+  "title": "手绘海报风格：简约主体，波纹轮廓",
+  "category": "插画艺术",
+  "subcategory": "涂鸦画",
+  "width": 941,
+  "height": 1672,
+  "prompt": "{\r\n\"style_name\": \"Loose Scribble Riso Print Style\",\r\n\"style_slug\": \"loose-scribble-riso-print-style\",\r\n\"style_version\": \"1.0.0\",\r\n\"style_summary\": \"A sparse handmade riso or screenprint poster style with one large simplified subject, wavering black contour drawing, rough off-white paper, flat blue and coral-red overprint accents, handwritten margin text, and visible print grain.\",\r\n\"environment_variables\": {\r\n\"SUBJECT\": \"The new main subject or simplified object for the print.\",\r\n\"SUBJECT_ACTION\": \"The simple pose, placement, or action of the subject.\",\r\n\"PRODUCT_OR_PROP\": \"A small supporting prop or object detail that is not the original source prop.\",\r\n\"LOCATION\": \"A minimal setting or surface that grounds the subject.\",\r\n\"BACKGROUND_ELEMENTS\": \"Sparse background details such as a border, ground line, paper speckles, or one small accent mark.\",\r\n\"MAIN_TEXT\": \"A short handmade phrase to place near the margin.\",\r\n\"SECONDARY_TEXT\": \"Tiny supporting handwritten text or edition-like microcopy that does not mimic the source identity marks.\",\r\n\"ACCENT_SYMBOL\": \"One small decorative mark, scribble, star, arrow, dot, or stamp-like accent.\",\r\n\"WARDROBE_STYLE\": \"Styling direction for any character or object treatment, kept flat and handmade.\",\r\n\"STYLE_FIDELITY_ANCHORS\": \"Observable style traits that must remain visible in the generated sample.\",\r\n\"SOURCE_CONTENT_TO_AVOID\": \"Literal source content that generated samples must not recreate.\",\r\n\"ASPECT_RATIO\": \"9:16 or 16:9\"\r\n},",
+  "image": "images/33059.png",
+  "thumb": "images/thumbs/33059.webp",
+  "likes": 2,
+  "person": false,
+  "seq": 6850
+}

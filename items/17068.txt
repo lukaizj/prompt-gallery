@@ -1,0 +1,1 @@
+以这款 {argument name="object" default="花卉"} 为灵感，设计一套 {argument name="style" default="优雅风格"} 的女性服装。

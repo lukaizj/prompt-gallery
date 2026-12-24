@@ -1,0 +1,19 @@
+{
+  "id": "36448",
+  "title": "产品组装拆解3D立体图",
+  "category": "车辆机械",
+  "subcategory": "3D",
+  "width": 2816,
+  "height": 1536,
+  "prompt": "产品组装与极客拆解\n\nBanana Prompt👇\n---\nCreate a playful and educational 3D isometric miniature diorama explaining the assembly of [PRODUCT NAME].\n\nStyle & Material:Use a \"3D illustration\" style typical of Blender 3D or C4D. Materials should look like matte clay, soft resin, and smooth plastic. Avoid harsh photorealism; aim for a tactile, toy-like aesthetic with soft, warm global illumination and rounded edges.\n\nThe Scene (The \"Exploded\" View):Instead of a technical blueprint, create a multi-tiered floating island. The [PRODUCT NAME] is oversized and \"exploded\" into key layers (shell, battery, circuit board, lens, etc.) that are floating slightly apart, connected by glowing dashed energy lines or miniature scaffolding.\n\nCharacters (The \"Soul\"):Populate the scene with tiny stylized 3D figures (cute proportions, minimal features). They are actively building the product:\n\nSome are carrying oversized screws or components.\n\nSome are holding giant wrenches or clipboards.\n\nMaybe one is sliding down a cable or directing a crane.\n\n(Make them look busy and purposeful, like a construction crew).\n\nBackground & Color:Use a clean solid background color that is [AUTO-MATCHED LOGIC below]. The base of the island should have a subtle texture (like wood, concrete, or tech-grid) but with a thick, satisfying cross-section.\n\nText:At the top-center, display [PRODUCT NAME] in bold, rounded 3D typography, with a subtitle below explaining the core function.\n\n[Choose ONE Background Logic]:\n\nOption A (Pop): Soft pastel color contrasting with the product.\n\nOption B (Tech): Deep matte navy or charcoal for glowing elements to pop.\n\nOption C (Studio): Clean soft grey or off-white for a museum feel.",
+  "image": "images/36448.jpg",
+  "thumb": "images/thumbs/36448.webp",
+  "likes": 0,
+  "person": false,
+  "seq": 7372,
+  "extraImages": [
+    "images/extra/36448-1.jpg",
+    "images/extra/36448-2.jpg",
+    "images/extra/36448-3.jpg"
+  ]
+}

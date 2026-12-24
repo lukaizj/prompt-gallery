@@ -1,0 +1,1 @@
+为 {argument name="anime genre" default="机器人动画"} 的主角设计一款尖端的机甲

@@ -1,0 +1,14 @@
+{
+  "id": "14726",
+  "title": "卡通狗狗手拿咖啡杯插画",
+  "category": "其他",
+  "subcategory": "logo",
+  "width": 1200,
+  "height": 800,
+  "prompt": "一只可爱的卡通 {argument name=\"animal\" default=\"dog\"} 手持一个冒着热气的 {argument name=\"object\" default=\"coffee mug\"}，纯白背景，底部带有柔和的浅绿色地面，居中构图，扁平化 2D 矢量插画，柔和轮廓，马卡龙配色，可爱氛围，上方文字：\"{argument name=\"text\" default=\"No Coffee No Coddee\"}\" --ar 3:2",
+  "image": "images/14726.jpg",
+  "thumb": "images/thumbs/14726.webp",
+  "likes": 56,
+  "person": false,
+  "seq": 6975
+}

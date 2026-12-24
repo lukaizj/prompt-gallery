@@ -1,0 +1,14 @@
+{
+  "id": "18032",
+  "title": "法式羊角包插画，冰咖啡与手绘线条",
+  "category": "插画艺术",
+  "subcategory": "手绘标注",
+  "width": 675,
+  "height": 1200,
+  "prompt": "{argument name=\"style\" default=\"Soft aesthetic doodle drawing\"} of a {argument name=\"food items\" default=\"croissant sandwich and iced coffee\"} on a wooden board, cute hand-drawn style with slightly messy sketch lines, warm neutral tones (cream, beige, light brown, soft pink), transparent iced coffee glass with ice cubes and a tiny bow illustration, minimal modern kitchen background, decorated with small sparkles, hearts, and doodle accents, cozy morning vibe, soft lighting, minimal shading, pastel aesthetic, high detail but simple shapes",
+  "image": "images/18032.jpg",
+  "thumb": "images/thumbs/18032.webp",
+  "likes": 40,
+  "person": false,
+  "seq": 6574
+}

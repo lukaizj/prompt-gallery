@@ -1,0 +1,14 @@
+{
+  "id": "15181",
+  "title": "地铁抓拍：女子低头看手机",
+  "category": "随手拍",
+  "subcategory": "随手拍",
+  "width": 900,
+  "height": 1200,
+  "prompt": "一位 {argument name=\"subject\" default=\"美丽的女性\"} 正低头看着手机，身处 {argument name=\"location\" default=\"地铁上\"}，以抓拍照片的风格呈现。",
+  "image": "images/15181.jpg",
+  "thumb": "images/thumbs/15181.webp",
+  "likes": 35,
+  "person": false,
+  "seq": 5940
+}

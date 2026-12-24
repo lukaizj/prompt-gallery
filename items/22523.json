@@ -1,0 +1,14 @@
+{
+  "id": "22523",
+  "title": "3D卡通男肖像，未来街头风，亮粉背景",
+  "category": "动漫二次元",
+  "subcategory": "动漫or二次元",
+  "width": 960,
+  "height": 1200,
+  "prompt": "风格化 3D 卡通男性角色，特写肖像，{argument name=\"hair style\" default=\"黑色层次感侧分 3/7 开发型\"}，精致细腻的眉毛，大而富有表现力的蓝色眼睛，脸上有雀斑，未来感街头服饰风格，黑色超大款 T 恤，带有狗牌吊坠的项链，{argument name=\"background color\" default=\"鲜艳的亮粉色\"}背景，赛璐珞渲染，漫画风格排线，戏剧性光影，高对比度，超高细节，线条锐利",
+  "image": "images/22523.jpg",
+  "thumb": "images/thumbs/22523.webp",
+  "likes": 69,
+  "person": false,
+  "seq": 3190
+}

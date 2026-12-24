@@ -1,0 +1,14 @@
+{
+  "id": "24736",
+  "title": "八仙过海插画海报",
+  "category": "海报设计",
+  "subcategory": "多文字海报",
+  "width": 1199,
+  "height": 675,
+  "prompt": "主题：({argument name=\"theme\" default=\"中国古代民间传说\"})\n{argument name=\"story\" default=\"八仙过海\"}\n{argument name=\"scene\" default=\"南柯一梦，终成空\"}",
+  "image": "images/24736.jpg",
+  "thumb": "images/thumbs/24736.webp",
+  "likes": 36,
+  "person": false,
+  "seq": 4451
+}

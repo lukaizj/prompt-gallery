@@ -1,0 +1,14 @@
+{
+  "id": "15444",
+  "title": "全武装少女机甲海报",
+  "category": "动漫二次元",
+  "subcategory": "角色板or三视图",
+  "width": 849,
+  "height": 1200,
+  "prompt": "{\n  \"type\": \"科幻塑料模型套件的高级产品展示海报\",\n  \"theme\": \"奢华日式机甲手办广告\",\n  \"product\": {\n    \"name\": \"{argument name=\\\"product name\\\" default=\\\"FULL ARMOR MECHA GIRL\\\"}\",\n    \"subtitle\": \"フルアーマー・メカガール\",\n    \"series\": \"{argument name=\\\"brand name\\\" default=\\\"TENNEN\\\"}\",\n    \"seriesTagline\": \"高级模型套件系列\",\n    \"scale\": \"1/100\",\n    \"category\": \"全可动模型套件\",\n    \"originMark\": \"日本制造\",\n    \"year\": \"2024 年\"\n  },\n  \"subject\": {\n    \"design\": \"女性化人形装甲机甲，呈现如高级收藏品雕像般的质感\",\n    \"pose\": \"全身 3/4 正面视角，直立站姿，左腿在前，右腿在后，头部微转，长剑斜向下横于身前，另一侧手臂装备大型盾牌\",\n    \"colorScheme\": {\n      \"primary\": \"{argument name=\\\"primary armor color\\\" default=\\\"亮光白\\\"}\",\n      \"secondary\": \"黑色内部机械骨架\",\n      \"accent\": \"{argument name=\\\"accent color\\\" default=\\\"金属金\\\"}\",\n      \"detail\": \"小型翡翠绿护目镜\"\n    },\n    \"materials\": \"高端塑料模型表面，带有金属质感饰边，层叠装甲板，哑光与亮光对比，锐利的渗线，精密工程关节，高级展厅渲染品质\",\n    \"features\": [\n      \"带有长角状冠饰的流线型头盔\",\n      \"狭长的发光护目镜双眼\",\n      \"棱角分明的胸甲与肩甲\",\n      \"黑色分段式内臂与腿部，可见机械关节\",\n      \"腰部裙甲与层叠大腿装甲\",\n      \"高跟刀锋状足部\",\n      \"大型不对称白色盾牌，中心带有金色圆环及几何刻线\",\n      \"长直剑，配有银色剑刃与华丽的金色十字护手\",\n      \"轮廓后方延伸出的尾翼与推进器\"\n    ]\n  },\n  \"layout\": {\n    \"background\": \"干净的浅灰至白色摄影棚背景，带有淡淡的未来感刻线及纤细的金色边框装饰\",\n    \"sections\": [\n      {\n        \"title\": \"主视觉产品渲染\",\n        \"position\": \"右侧\",\n        \"count\": 1,\n        \"labels\": [\"全身机甲少女\"]\n      },\n      {\n        \"title\": \"细节展示面板\",\n        \"position\": \"左侧纵向栏\",\n        \"count\": 5,\n        \"labels\": [\"头部特写\", \"上半身及肩甲\", \"盾牌\", \"剑柄与手部\", \"腿部装甲\"]\n      },\n      {\n        \"title\": \"功能标注\",\n        \"position\": \"各插图左侧中心\",\n        \"count\": 5,\n        \"labels\": [\"头部细节\", \"上半身装甲\", \"盾牌\", \"剑\", \"脚部装甲\"]\n      },\n      {\n        \"title\": \"底部功能图标\",\n        \"position\": \"左下角\",\n        \"count\": 4,\n        \"labels\": [\"全可动\", \"精密雕刻\", \"高级材质\", \"塑料模型\"]\n      },\n      {\n        \"title\": \"品质徽章\",\n        \"position\": \"右下角\",\n        \"count\": 1,\n        \"labels\": [\"高级品质\"]\n      }\n    ]\n  },\n  \"typography\": {\n    \"headline\": \"左上角居中堆叠的大号优雅衬线标题，采用金属金色\",\n    \"bodyText\": \"采用精致编辑排版的日文宣传文案，留白充裕，黑金文字块，奢华目录风格\",\n    \"branding\": \"右上角极简高级 Logo，配有锐利的金色徽标\"\n  },\n  \"style\": {\n    \"rendering\": \"超精细 3D 产品可视化，清爽的摄影棚灯光，柔和的落地阴影，目录商业级构图\",\n    \"mood\": \"庄重、纯净、精英感、未来感、高端模型产品\",\n    \"inspiration\": \"日式模型盒绘与奢华产品画册设计的结合\"\n  }\n}",
+  "image": "images/15444.jpg",
+  "thumb": "images/thumbs/15444.webp",
+  "likes": 40,
+  "person": false,
+  "seq": 2795
+}

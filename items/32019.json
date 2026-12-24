@@ -1,0 +1,19 @@
+{
+  "id": "32019",
+  "title": "泳池嬉戏动漫双娇",
+  "category": "动漫二次元",
+  "subcategory": "日漫艺术创作",
+  "width": 1086,
+  "height": 1448,
+  "prompt": "比例：3:4\n主题：{女孩A}和{女孩B}身穿泳装，在泳池中戏水\n风格：半写实日漫 + UE5超写实 + CG高亮肌肤 + 极繁主义\n构图：莫兰迪色调的纯色色块作为骨架 + 少量撞色点缀\n人物：{女孩A}和{女孩B} random pick from adult female character from {ONE PIECE}",
+  "image": "images/32019.jpg",
+  "thumb": "images/thumbs/32019.webp",
+  "likes": 88,
+  "person": false,
+  "seq": 3641,
+  "extraImages": [
+    "images/extra/32019-1.jpg",
+    "images/extra/32019-2.jpg",
+    "images/extra/32019-3.jpg"
+  ]
+}

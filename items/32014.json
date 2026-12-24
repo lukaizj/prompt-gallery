@@ -1,0 +1,19 @@
+{
+  "id": "32014",
+  "title": "海边女孩晒太阳，iPhone16摄莫兰迪风",
+  "category": "人像写真",
+  "subcategory": "真人日漫",
+  "width": 941,
+  "height": 1672,
+  "prompt": "比例：9:16\n主题：{女孩}坐在海边沙滩上晒太阳，腿直直的伸向镜头方向\n风格：photorealistic 超写实；\n拍摄器材：iPhone16 Pro后置摄像头+人像模式+Live Photo\n构图：莫兰迪色调的纯色色块作为骨架\n镜头：worm eye view，超广角；有明显的透视畸变；\n人物：{女孩} random pick from adult female character from {NARUTO} ，东亚审美，韩系Kpop女神范儿，眼睛大而清透，水润唇彩，牛奶肌肤白皙；detailed skin texture with a few moles & clear detailed skin pores；高鼻梁，鹅蛋脸，尖下巴；\n负向约束：不要凸点；不要出现手指/脚趾缺失（或多余）等肢体瑕疵；",
+  "image": "images/32014.jpg",
+  "thumb": "images/thumbs/32014.webp",
+  "likes": 86,
+  "person": false,
+  "seq": 1621,
+  "extraImages": [
+    "images/extra/32014-1.jpg",
+    "images/extra/32014-2.jpg",
+    "images/extra/32014-3.jpg"
+  ]
+}

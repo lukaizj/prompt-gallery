@@ -1,0 +1,61 @@
+{
+  "type": "image_prompt",
+  "subject": {
+    "identity": "adult woman strongly resembling Dua Lipa",
+    "appearance": {
+      "skin_tone": "fair warm-toned skin",
+      "face": "striking model-like face with soft glamorous features",
+      "hair": "blonde hair softly lit by the backlight"
+    },
+    "pose": {
+      "position": "sitting sideways in a reverse-chair pose on a rustic weathered wooden chair in the desert",
+      "body_orientation": "her torso is twisted back toward the camera while sitting across the chair at an angle, creating a strong waist curve and an arched posture",
+      "chair_interaction": [
+        "she is seated low on the chair with the chair turned so the backrest is facing partly toward the camera",
+        "one thigh is pressed along the seat while the other leg bends outward naturally",
+        "her right arm is extended across and resting along the top edge of the chair back",
+        "her right elbow and forearm are supported by the chair back in a relaxed way",
+        "her right hand casually holds a brown longneck beer bottle outward at arm's length",
+        "her left arm is raised with the left hand touching and adjusting the brim of the cowboy hat",
+        "her shoulders are angled diagonally, hips anchored to the chair, and the whole pose feels like a confident reverse-chair desert pin-up pose"
+      ],
+      "expression": "soft confident gaze toward the camera, playful and sultry"
+    },
+    "clothing": {
+      "top": "very small fitted yellow cropped top with a vintage pin-up graphic, short cut, tight fit, revealing the midriff",
+      "bottom": "brazilian-cut denim shorts, very short, fitted, high-cut back, frayed edges, tight faded blue denim",
+      "footwear": "tan lace-up cowboy boots",
+      "accessories": "wide-brimmed brown cowboy hat"
+    }
+  },
+  "scene": {
+    "location": "desert landscape",
+    "time": "golden hour",
+    "background": {
+      "elements": [
+        "sparse desert vegetation and a white Porsche Gt3 with red alloy wheels parked",
+        "sand with a written 'Keor' engraved on it",
+        "mostly clear sky",
+        "subtle blue sky gradients"
+      ]
+    },
+    "lighting": {
+      "type": "late-afternoon golden sunlight",
+      "effects": [
+        "specular highlights on skin",
+        "glowing halo around hair",
+        "strong backlighting",
+        "warm illumination across the desert"
+      ]
+    },
+    "color_palette": ["sunlit beige", "warm brown", "tan", "soft blue"]
+  },
+  "camera": {
+    "shot_type": "slightly low-angle medium shot",
+    "lens_style": "digital camera",
+    "depth_of_field": "moderate depth of field",
+    "background_blur": "slight bokeh",
+    "subject_focus": "crisp and sharply detailed"
+  },
+  "mood": ["summery", "sultry", "playful", "cinematic", "country-girl desert editorial"]
+}

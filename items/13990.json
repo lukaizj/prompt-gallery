@@ -1,0 +1,14 @@
+{
+  "id": "13990",
+  "title": "网红Instagram直播画面",
+  "category": "其他",
+  "subcategory": "直播画面",
+  "width": 675,
+  "height": 1199,
+  "prompt": "\"生成一张 {argument name=\"person\" default=\"美丽的网红\"} 在 {argument name=\"situation\" default=\"Instagram 直播\"} 期间的图像\"",
+  "image": "images/13990.jpg",
+  "thumb": "images/thumbs/13990.webp",
+  "likes": 26,
+  "person": false,
+  "seq": 6965
+}

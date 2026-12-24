@@ -1,0 +1,1 @@
+{argument name="theme" default="Pokemon"} 风格，{argument name="status" default="堕入黑暗"}

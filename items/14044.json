@@ -1,0 +1,14 @@
+{
+  "id": "14044",
+  "title": "柚子水广告横幅，清新亚洲女模特",
+  "category": "海报设计",
+  "subcategory": "饮料甜品海报",
+  "width": 1200,
+  "height": 1200,
+  "prompt": "{\n  \"type\": \"饮料广告横幅\",\n  \"visuals\": {\n    \"model\": \"年轻亚洲女性，湿发贴在脸上，皮肤上有水珠，{argument name=\\\"model pose\\\" default=\\\"闭眼，脸部向上倾斜，表情宁静\\\"}，身穿白色上衣\",\n    \"product\": \"带有冷凝水的白黄色铝罐，印有 {argument name=\\\"fruit type\\\" default=\\\"柚子\\\"} 图案及叶片\",\n    \"props\": \"2 个新鲜柚子及绿叶放置在罐子旁边\",\n    \"background\": \"{argument name=\\\"background scene\\\" default=\\\"明亮的蓝天，漂浮着失焦的水滴和灿烂的阳光\\\"}\"\n  },\n  \"layout\": {\n    \"sections\": [\n      {\n        \"title\": \"左上角 Logo\",\n        \"position\": \"top-left\",\n        \"count\": 1,\n        \"labels\": [\"KIRARA\"]\n      },\n      {\n        \"title\": \"主文案\",\n        \"position\": \"left\",\n        \"count\": 3,\n        \"labels\": [\n          \"{argument name=\\\"main headline\\\" default=\\\"ゆず香る、新しいわたし。\\\"}\",\n          \"がんばる日々に、やさしいごほうびを。\",\n          \"Refresh!\"\n        ]\n      },\n      {\n        \"title\": \"右侧文案\",\n        \"position\": \"mid-right\",\n        \"count\": 1,\n        \"labels\": [\"私を、ほどくひとしゅわ。\"]\n      },\n      {\n        \"title\": \"徽章\",\n        \"position\": \"various\",\n        \"count\": 2,\n        \"labels\": [\n          \"NEW\",\n          \"国産ゆず果汁 3%\"\n        ]\n      },\n      {\n        \"title\": \"底部横幅\",\n        \"position\": \"bottom\",\n        \"count\": 4,\n        \"labels\": [\n          \"{argument name=\\\"product name\\\" default=\\\"YUZU SPARK\\\"}\",\n          \"ユズスパーク\",\n          \"やさしさ弾ける、ゆずの微炭酸。\",\n          \"数量限定発売中\"\n        ]\n      }\n    ]\n  }\n}",
+  "image": "images/14044.jpg",
+  "thumb": "images/thumbs/14044.webp",
+  "likes": 40,
+  "person": false,
+  "seq": 4017
+}

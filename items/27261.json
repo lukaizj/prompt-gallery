@@ -1,0 +1,14 @@
+{
+  "id": "27261",
+  "title": "FIFA世界杯球员海报，极简主义构图",
+  "category": "海报设计",
+  "subcategory": "体育海报",
+  "width": 960,
+  "height": 1200,
+  "prompt": "创作一张高级的 {argument name=\"event\" default=\"FIFA World Cup\"} 球员海报，呈现大胆的极简主义体育社论美学。\n\n主体：\n一位全身专业 {argument name=\"subject\" default=\"足球运动员\"} 自信地站在画面中央，双臂完全伸展，神情坚定地微微仰望。球员身穿 {argument name=\"apparel\" default=\"国家队官方球衣\"}、短裤、球袜、队长袖标（如适用）及足球鞋。高度逼真的解剖结构，清晰的面部细节，自然的站姿。\n\n背景：\n采用国家队主色调的纯色背景。球员身后是一个占据构图大部分空间的巨大粗体白色球衣号码，形成醒目的平面设计元素。柔和的摄影棚灯光，地面带有微妙的阴影。\n\n布局：\n• 4:5 竖版海报\n• 大号球员号码居中置于主体身后\n• 球员完美对齐在号码前方\n• 极简现代体育品牌风格\n• 高级杂志封面构图\n• 干净的留白\n\n左上角：\n采用未来感几何大写字体的球员姓名。\n\n右上角：\n官方风格的国家队队徽。\n\n左下角：\n大号球衣号码后接一个句号\n示例：\n7.\n10.\n9.\n\n右下角：\n极简社论文字：\nFIFA WORLD CUP 2026™\n[COUNTRY] NATIONAL TEAM\nFORWARD / CAPTAIN\n（或 Midfielder / Defender / Goalkeeper）\n\n下方添加一个小条形码。\n\n风格：\n奢华体育海报，Nike 广告美学，Adidas 社论设计，FIFA 媒体日摄影，超干净构图，鲜艳的国家代表色，清晰的排版，柔和阴影，逼真的布料质感，高级印刷品质，超高细节，8K，超清晰，摄影棚灯光，居中构图。\n\n配色方案：\n在背景、排版装饰和球衣中统一使用该国家的官方配色。",
+  "image": "images/27261.jpg",
+  "thumb": "images/thumbs/27261.webp",
+  "likes": 39,
+  "person": false,
+  "seq": 4560
+}

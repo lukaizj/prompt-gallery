@@ -1,0 +1,14 @@
+{
+  "id": "34731",
+  "title": "VR 头显结构进化海报",
+  "category": "插画艺术",
+  "subcategory": "人or物拆解",
+  "width": 800,
+  "height": 1200,
+  "prompt": "{\n  \"type\": \"产品爆炸视图海报\",\n  \"subject\": \"VR 头显\",\n  \"style\": \"简洁的高科技 3D 渲染，摄影棚灯光，发光装饰\",\n  \"background\": \"{argument name=\\\\\"background color\\\\\" default=\\\\\"柔和的紫蓝色渐变\\\\\"}\",\n  \"header\": {\n    \"logo\": \"∞ {argument name=\\\\\"product name\\\\\" default=\\\\\"Meta Quest 3\\\\\"}\",\n    \"subtitle\": \"{argument name=\\\\\"main catchphrase\\\\\" default=\\\\\"以全新的结构，重塑全新的现实。\\\\\"}\"\n  },\n  \"layout\": {\n    \"centerpiece\": \"VR 头显的垂直堆叠爆炸视图，展示了 9 层不同的内部组件：外壳、摄像头传感器、带芯片的主板、Pancake 透镜、内部框架、电池组、侧带、顶部头带和面部接口衬垫。\",\n    \"callout_labels\": {\n      \"count\": 8,\n      \"left_side\": [\n        \"Snapdragon® XR2 Gen 2\\\n卓越的处理性能，带来实时沉浸体验。\",\n        \"可调节 IPD 机构\\\n为广大用户提供舒适的佩戴感。\",\n        \"精密设计的头带\\\n追求舒适与稳定的工程学设计。\"\n      ],\n      \"right_side\": [\n        \"前面板\\\n精致的设计与优化的重量平衡。\",\n        \"追踪摄像头\\\n实现高精度的位置追踪与环境感知。\",\n        \"Pancake 透镜\\\n轻薄设计，提供广阔视野与清晰画质。\",\n        \"高性能电池\\\n优化电源设计，支持长时间续航。\",\n        \"柔软的面部接口\\\n确保长时间佩戴依然舒适。\"\n      ]\n    },\n    \"footer\": {\n      \"left_text_block\": {\n        \"headline\": \"{argument name=\\\\\"bottom headline\\\\\" default=\\\\\"体验，源于结构的进化。\\\\\"}\",\n        \"body\": \"每一个零件都蕴含着支撑沉浸式体验的前沿科技与匠心设计。Meta Quest 3 从内部构建未来，为您带来超乎想象的体验。\"\n      },\n      \"right_logo\": \"∞ Meta\"\n    }\n  }\n}",
+  "image": "images/34731.jpg",
+  "thumb": "images/thumbs/34731.webp",
+  "likes": 0,
+  "person": false,
+  "seq": 6903
+}

@@ -1,0 +1,14 @@
+{
+  "id": "14007",
+  "title": "奇幻星辰骑士设计图",
+  "category": "动漫二次元",
+  "subcategory": "角色板or三视图",
+  "width": 800,
+  "height": 1200,
+  "prompt": "{\n  \"type\": \"动漫角色参考图\",\n  \"theme\": \"奇幻星辰骑士，深蓝色背景，金色边框\",\n  \"character\": {\n    \"name\": \"{argument name=\\\"character name\\\" default=\\\"シリウス / SIRIUS\\\"}\",\n    \"title\": \"{argument name=\\\"character title\\\" default=\\\"星剣の継承者\\\"}\",\n    \"appearance\": \"女性骑士，银色长发，蓝色星瞳\",\n    \"attire\": \"白色礼裙，深蓝色星空斗篷，银色铠甲\",\n    \"pose\": \"站姿，手持发光的蓝色星辰之剑\"\n  },\n  \"layout\": {\n    \"centerpiece\": \"全身肖像\",\n    \"sections\": [\n      {\n        \"title\": \"个人资料\",\n        \"position\": \"top-left\",\n        \"elements\": [\n          \"姓名: {argument name=\\\"character name\\\" default=\\\"シリウス / SIRIUS\\\"}\",\n          \"称号: {argument name=\\\"character title\\\" default=\\\"星剣の継承者\\\"}\",\n          \"简介: 星辰选中的最后一位继承者。\",\n          \"武器: {argument name=\\\"weapon name\\\" default=\\\"星剣レガリア\\\"}\",\n          \"王国: {argument name=\\\"kingdom name\\\" default=\\\"白亜の天文王国\\\"}\",\n          \"关键词: 继承、星命、王都、加护、宿命、静谧、高贵\"\n        ]\n      },\n      {\n        \"title\": \"角色设计\",\n        \"position\": \"top-right\",\n        \"count\": 6,\n        \"labels\": [\"面部\", \"眼睛\", \"发型\", \"胸前装饰\", \"手甲细节\", \"腿部装甲\"]\n      },\n      {\n        \"title\": \"三视图\",\n        \"position\": \"mid-left\",\n        \"count\": 3,\n        \"labels\": [\"正面\", \"侧面\", \"背面\"]\n      },\n      {\n        \"title\": \"武器: {argument name=\\\"weapon name\\\" default=\\\"星剣レガリア\\\"}\",\n        \"position\": \"bottom-left\",\n        \"count\": 4,\n        \"description\": \"1 把主剑，3 个特写镜头\"\n      },\n      {\n        \"title\": \"服装细节\",\n        \"position\": \"bottom-mid-left\",\n        \"count\": 4,\n        \"labels\": [\"斗篷刺绣\", \"内衬面料\", \"金属装饰\", \"腰带设计\"]\n      },\n      {\n        \"title\": \"装饰纹样\",\n        \"position\": \"bottom-center\",\n        \"count\": 4,\n        \"labels\": [\"王室纹章・星图设计\"]\n      },\n      {\n        \"title\": \"配色方案\",\n        \"position\": \"mid-right\",\n        \"count\": 12,\n        \"labels\": [\"主色调\", \"点缀色\", \"材质纹理\"]\n      },\n      {\n        \"title\": \"王国: {argument name=\\\"kingdom name\\\" default=\\\"白亜の天文王国\\\"}\",\n        \"position\": \"bottom-left\",\n        \"count\": 1,\n        \"description\": \"城堡景观\"\n      },\n      {\n        \"title\": \"世界观\",\n        \"position\": \"bottom-mid-right\",\n        \"count\": 3,\n        \"labels\": [\"天文塔\", \"观星台\", \"继承仪式大厅\"]\n      },\n      {\n        \"title\": \"王国纹章\",\n        \"position\": \"bottom-right\",\n        \"count\": 1,\n        \"labels\": [\"王国纹章\"]\n      }\n    ],\n    \"header\": \"愿望，被星辰所选中。\",\n    \"footer\": \"文案: 星辰陨落之夜，王都的继承仪式正式开启。\"\n  }\n}",
+  "image": "images/14007.jpg",
+  "thumb": "images/thumbs/14007.webp",
+  "likes": 31,
+  "person": false,
+  "seq": 2729
+}

@@ -1,0 +1,1 @@
+数字线条与着色，使用 {argument name="painting style" default="厚涂"}。{argument name="aesthetic" default="简约流畅的线条与着色"}。整个画面应保持简洁，避免杂乱。使用唇部不明显的变形处理。无文字。

@@ -1,0 +1,1 @@
+{argument name="style" default="传统中国水墨画"} 海报，9:16 竖构图，{argument name="aesthetic" default="东亚极简主义"} 美学，留白充裕；中心主题：{argument name="theme" default="春日雾气与一片深红色叶子"}。

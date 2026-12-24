@@ -1,0 +1,221 @@
+Grok Imagine Ai ✨
+
+Prompt:
+
+{
+
+"prompt": {
+
+"subject": {
+
+"type": "young adult woman",
+
+"ethnicity": "European",
+
+"skin_tone": "fair",
+
+"facial_structure": "soft, delicate",
+
+"body_type": "slim, feminine",
+
+"pose": {
+
+"position": "lying sideways on a white wrinkled fabric sheet",
+
+"body_orientation": "on side, torso slightly rotated toward camera",
+
+"upper_body": {
+
+"shoulders": "upright and open",
+
+"chest": "naturally forward, not exaggerated"
+
+},
+
+"arms": {
+
+"hands": "placed forward on the sheet",
+
+"elbows": "slightly bent",
+
+"upper_arm_visibility": "one upper arm visible"
+
+},
+
+"legs": {
+
+"front_leg": "bent at knee, sneaker visible",
+
+"back_leg": "extended backward, partially out of frame"
+
+},
+
+"head_position": "slightly tilted downward",
+
+"gaze": "calm toward camera"
+
+},
+
+"appearance": {
+
+"eyes": "hazel green mix, natural",
+
+"hair": {
+
+"color": "platinum blonde",
+
+"length": "long",
+
+"style": "straight, loose, naturally brushed",
+
+"finish": "real natural texture, no smoothing"
+
+},
+
+"skin": {
+
+"texture": "true raw human skin",
+
+"details": [
+
+"visible pores (face, nose, cheeks)",
+
+"uneven texture, micro imperfections",
+
+"natural redness variation",
+
+"no blur, smoothing, unification",
+
+"no waxy, plastic or doll-like surface",
+
+"breathable, alive skin"
+
+]
+
+},
+
+"tattoos": "one upper arm, small single-line heart, soft black, natural",
+
+"makeup": {
+
+"base": "almost bare skin",
+
+"blush": "very subtle natural red on nose and cheeks",
+
+"lips": "pure red gloss, light and translucent"
+
+}
+
+}
+
+},
+
+"outfit": {
+
+"top": {
+
+"type": "halter-neck mini dress",
+
+"color": "deep burgundy / wine red",
+
+"material": "soft matte fabric, NOT leather",
+
+"fit": "tight, body-hugging",
+
+"neckline": "deep scoop halter"
+
+},
+
+"bottom": "attached pleated mini skirt, matching burgundy, very short",
+
+"socks": "knee-high white",
+
+"shoes": "burgundy sneakers with white accents"
+
+},
+
+"accessories": {
+
+"headwear": "white matte half tennis visor with small 'grok' text",
+
+"necklace": "pearl necklace with small cross pendant",
+
+"bag": "white textured leather handbag beside her"
+
+},
+
+"environment": {
+
+"location": "wooden deck outside a modern house",
+
+"background": [
+
+"large glass window with wooden frame",
+
+"tree reflections in glass",
+
+"dark exterior wall panels"
+
+],
+
+"surface": "white wrinkled fabric sheet, no platform or couch"
+
+},
+
+"lighting": {
+
+"type": "natural daylight",
+
+"direction": "front-facing",
+
+"quality": "soft, diffused",
+
+"effect": "even light, no shine, highlights, or skin reflection"
+
+},
+
+"camera": {
+
+"device": "iPhone 15 Pro Max",
+
+"angle": "chest-level",
+
+"distance": "medium shot",
+
+"framing": "upper body and partial legs",
+
+"orientation": "vertical",
+
+"style": "casual spontaneous smartphone photo",
+
+"image_quality": "non-HD, realistic"
+
+},
+
+"color_adjustments": {
+
+"contrast": -20,
+
+"shadows": -5,
+
+"black_point": -5
+
+},
+
+"restrictions": [
+
+"no filters, effects, beautify, or skin smoothing",
+
+"no plastic or wax skin",
+
+"no cinematic or professional retouch",
+
+"no HD polish"
+
+]
+
+}
+
+}
+
+@grok

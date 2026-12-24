@@ -1,0 +1,153 @@
+pool day...
+
+Nano Banana Pro🍌
+
+{
+
+"meta": {
+
+"type": "Photo",
+
+"orientation_lock": "LOCKED: Orientation preserved 4:5",
+
+"sensor_emulation": "Smartphone Flash (iPhone 14 Pro / Samsung S23) or Compact Digital with Direct Flash"
+
+}
+
+},
+
+"spatial_orientation_engine": {
+
+"subject_facing_direction": "CAMERA (Front) with slight body bias to RIGHT (East)",
+
+"body_rotation": "Torso angled approx 30 degrees to viewer's Right; Head turned slightly Left to face Camera directly; Hips grounded on ledge.",
+
+"camera_position_relative": "Camera is positioned Frontal-High (11 o'clock), looking slightly down at seated subject."
+
+},
+
+"camera_optics_and_geometry": {
+
+"lens_profile": {
+
+"focal_length": "26mm (Wide Angle Smartphone Lens)",
+
+"aperture": "f/1.8 (Deep depth of field due to wide angle, background visible)",
+
+"lens_character": "Digital Sharpness with High Contrast Flash"
+
+},
+
+"optical_flaws": [
+
+"Harsh Flash Shadows",
+
+"Specular Highlights on Skin (T-Zone/Shoulders)",
+
+"Slight Vignetting at corners",
+
+"Red-eye reduction artifacting (potential)"
+
+]
+
+},
+
+"environment_and_physics": {
+
+"lighting_engine": {
+
+"primary_source": "Hard Direct Flash (Front-facing)",
+
+"radiosity_color_bleed": "Subtle teal/cyan bounce from pool water onto the underside of the arm and chin area; Warm skin tone bounce onto white lace.",
+
+"shadow_structure": "Sharp, defined contour shadow cast directly behind the subject onto the concrete wall.",
+
+"volumetrics": "Clear Air, humid atmosphere of an indoor pool/spa."
+
+},
+
+"surface_physics": {
+
+"weather_impact": "Indoor Spa Environment; Humidity causing slight sheen on skin.",
+
+"material_response": "Concrete walls (matte/rough), Skin (highly specular due to flash/oils), Lace (diffuse/textured)."
+
+}
+
+},
+
+"scene_text_ocr": {
+
+"detected": false,
+
+"content": []
+
+},
+
+"objects_and_actors": [
+
+{
+
+"id": "MAIN_SUBJECT",
+
+"role": "Identity Swap Target",
+
+"pose_engineering": {
+
+"skeletal_rig": "Seated on ledge. Right arm straight, locking elbow, hand supporting weight on concrete ledge. Left arm bent, elbow back, hand resting on ledge behind waist. Spine slightly arched. Head tilted toward right shoulder.",
+
+"gaze_vector": "Direct eye contact with camera lens.",
+
+"interaction_physics": "Compression of thigh against the concrete ledge; Right wrist bearing weight; Bikini straps indenting slightly on shoulders."
+
+},
+
+"physiological_state": {
+
+"body_temp_visuals": "slightly flushed cheeks, glossy skin texture suggesting warmth or humidity.",
+
+"skin_light_interaction": "Strong specular reflection from flash on forehead, nose tip, shoulders, and chest."
+
+},
+
+"clothing_simulation": {
+
+"garment_stack": "White/Cream Lace Bikini Top (Triangle cut), Matching Lace Bikini Bottom (High hip fit).",
+
+"fabric_mechanics": "Fabric sits tight against skin; Lace texture creates micro-shadows; Straps are taut.",
+
+"texture_and_wear": "Intricate lace floral pattern, semi-sheer in flash light."
+
+},
+
+"identity_placeholders": {
+
+"skin_tone": "[[USE_REFERENCE_SKIN]]",
+
+"face_structure": "[[USE_REFERENCE_FACE]]",
+
+"hair_style": "[[USE_REFERENCE_HAIR]]"
+
+}
+
+}
+
+],
+
+"off_screen_context": {
+
+"reflections": "Reflection of flash in eyes; Water reflection on walls.",
+
+"implied_elements": "Pool water extends behind subject; Wall continues upwards."
+
+},
+
+"generation_keywords": {
+
+"positive": "Photorealistic, Flash photography, 2000s aesthetic, indoor pool, spa, concrete texture, white lace bikini, hard lighting, 8k, detailed texture",
+
+"negative": "Natural lighting, soft focus, outdoor, sunlight, blurry, illustration, distorted hands"
+
+}
+
+}

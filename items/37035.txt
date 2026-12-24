@@ -1,0 +1,185 @@
+Use the exact person from the reference image.
+
+Preserve the exact facial identity, facial structure, eye color, skin texture, facial proportions, natural asymmetry and all unique facial characteristics.
+
+Maintain complete identity consistency.
+
+UNIVERSAL VARIABLE
+
+The following elements adapt automatically to the loaded reference image:
+
+• Person / Identity
+• Hair color
+LOCKED HAIRSTYLE
+
+Maintain the exact hairstyle shown in the original composition.
+
+Long hair worn completely loose.
+
+Natural center part with a softly irregular separation.
+
+Natural volume concentrated through the lengths.
+
+One front section falls freely across one eye.
+
+Soft editorial movement.
+
+Fine flyaways remain visible where illuminated by the backlight.
+
+Do not alter the hairstyle.
+
+Only the hair color adapts according to the reference image.
+
+━━━━━━━━━━━━━━━━━━━
+SCENE
+━━━━━━━━━━━━━━━━━━━
+
+Abandoned industrial warehouse.
+
+Large weathered steel columns.
+
+Warm concrete floor.
+
+Tall industrial windows.
+
+Sunlight enters through the windows from behind the subject.
+
+Large architectural depth.
+
+Minimal surroundings.
+
+No furniture.
+
+No decorative props.
+
+Quiet luxury meets industrial editorial photography.
+
+━━━━━━━━━━━━━━━━━━━
+POSE
+━━━━━━━━━━━━━━━━━━━
+
+Recreate the pose as precisely as possible.
+
+The subject stands naturally with relaxed posture.
+
+Body turned approximately 30 degrees away from the camera.
+
+Head turned back toward the camera.
+
+Direct eye contact.
+
+One hand rests casually inside the jacket pocket.
+
+The opposite arm hangs naturally beside the body beneath the jacket.
+
+Shoulders relaxed.
+
+Weight rests primarily on one leg.
+
+Expression remains calm, quietly confident and emotionally restrained.
+
+Lips remain naturally relaxed.
+
+No smile.
+
+━━━━━━━━━━━━━━━━━━━
+OUTFIT
+━━━━━━━━━━━━━━━━━━━
+
+Maintain exactly the same outfit.
+
+Oversized black leather biker jacket.
+
+Minimal fitted black top underneath.
+
+Slim black leather trousers.
+
+Matte black leather finish with natural creases.
+
+No visible jewelry.
+
+Minimal styling.
+
+━━━━━━━━━━━━━━━━━━━
+CAMERA
+━━━━━━━━━━━━━━━━━━━
+
+Vertical 4:5 composition.
+
+85mm lens.
+
+Medium portrait.
+
+Camera positioned at chest height.
+
+Subject positioned slightly right of center.
+
+A blurred industrial column occupies the left foreground, naturally framing the composition.
+
+Shallow depth of field.
+
+Industrial architecture softly fades into the background.
+
+━━━━━━━━━━━━━━━━━━━
+LIGHTING
+━━━━━━━━━━━━━━━━━━━
+
+Warm late-afternoon sunlight enters from behind the subject.
+
+Strong golden backlight outlines the hair, shoulders and leather jacket.
+
+Soft reflected light gently illuminates the face.
+
+Natural rim light remains prominent around the silhouette.
+
+Long soft shadows.
+
+Subtle atmospheric haze enhances the depth of the light.
+
+No flash.
+
+No secondary light sources.
+
+━━━━━━━━━━━━━━━━━━━
+COLOR GRADING
+━━━━━━━━━━━━━━━━━━━
+
+Warm cinematic editorial grading.
+
+Golden amber highlights.
+
+Rich neutral browns.
+
+Deep charcoal blacks.
+
+Soft matte finish.
+
+Fine analogue-inspired tonal separation.
+
+Natural skin rendering.
+
+Subtle filmic contrast.
+
+Ultra-realistic DSLR RAW.
+
+No HDR.
+
+No artificial sharpening.
+
+Natural skin texture preserved.
+
+━━━━━━━━━━━━━━━━━━━
+OPTICAL CHARACTERISTICS
+━━━━━━━━━━━━━━━━━━━
+
+Authentic natural backlighting.
+
+Soft atmospheric haze.
+
+Subtle optical bloom around the brightest highlights.
+
+Natural depth compression from the telephoto lens.
+
+No digital glow effects.
+
+No artificial overlays.

@@ -1,0 +1,14 @@
+{
+  "id": "36137",
+  "title": "都市街头少女回望，黑背包配羊毛大衣",
+  "category": "随手拍",
+  "subcategory": "随手拍",
+  "width": 904,
+  "height": 1199,
+  "prompt": "Nano Banana Pro on Gemini App.\n\nPrompt: {\n\n\"subject\": {\n\n\"description\": \"Young East Asian woman\",\n\n\"pose\": \"Looking back over left shoulder, body turned slightly away\",\n\n\"gaze\": \"Direct eye contact with viewer, intense and slightly melancholic expression\",\n\n\"age\": \"Late teens to early 20s\"\n\n},\n\n\"clothing\": {\n\n\"outerwear\": \"Grey, textured oversized wool coat or heavy knit sweater\",\n\n\"neckwear\": \"Black scarf or high-neck collar wrapped loosely\",\n\n\"fit\": \"Loose, comfortable, winter layering\"\n\n},\n\n\"hair\": {\n\n\"color\": \"Dark brown/black\",\n\n\"style\": \"Messy, loose updp/low bun\",\n\n\"texture\": \"Windswept, wispy strands framing the face\",\n\n\"condition\": \"Slightly disheveled, natural look\"\n\n},\n\n\"face\": {\n\n\"complexion\": \"Pale, clear skin with soft natural texture\",\n\n\"makeup\": \"Minimal/natural, subtle lip color\",\n\n\"features\": \"Soft facial structure, straight eyebrows\",\n\n\"expression\": \"Neutral, pensive, serious, mysterious\"\n\n},\n\n\"accessories\": {\n\n\"items\": [\n\n\"Black backpack (straps visible on shoulders)\"\n\n]\n\n},\n\n\"environment\": {\n\n\"setting\": \"Urban city street, likely Korea (vertical Hangul signage visible)\",\n\n\"time\": \"Dusk/Twilight or overcast late afternoon\",\n\n\"weather\": \"Gloomy, damp, overcast sky\",\n\n\"background_elements\": [\n\n\"Blurred city buildings\",\n\n\"Street signs (yellow and white)\",\n\n\"Power lines\",\n\n\"Traffic lights (bokeh)\",\n\n\"Pedestrians in distance (heavily blurred)\"\n\n]\n\n},\n\n\"lighting\": {\n\n\"quality\": \"Soft, diffuse, cinematic\",\n\n\"ambient\": \"Cool blue/teal tones from the sky\",\n\n\"practical\": \"Warm yellow and red bokeh from street lamps and car tail lights in background\",\n\n\"contrast\": \"Low contrast on face, higher contrast in background lights\"\n\n},\n\n\"camera\": {\n\n\"shot_type\": \"Medium close-up portrait\",\n\n\"angle\": \"Eye level\",\n\n\"focus\": \"Sharp focus on eyes/face\",\n\n\"depth_of_field\": \"Shallow (f/1.8 or f/2.8), creamy bokeh background\"\n\n},\n\n\"style\": {\n\n\"aesthetic\": \"Cinematic, moody, slice-of-life\",\n\n\"genre\": \"Street photography, emotive portraiture\",\n\n\"color_grading\": \"Teal and orange/amber complementary colors, desaturated cool tones\",\n\n\"vibe\": \"Nostalgic, atmospheric, solitary\"\n\n}\n\n}",
+  "image": "images/36137.jpg",
+  "thumb": "images/thumbs/36137.webp",
+  "likes": 0,
+  "person": false,
+  "seq": 6399
+}

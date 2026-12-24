@@ -1,0 +1,30 @@
+Please do not try this prompt in grok.
+
+{
+  "subject": {
+    "description": "A young woman captured from a low angle under a beach umbrella. She has a voluptuous hourglass figure with extremely large breasts filling her beige string bikini top. She possesses clear, smooth skin. She wears Miu Miu rimless sunglasses with gold logos, a shell choker.",
+    "body": {
+      "type": "Voluptuous hourglass figure.",
+      "details": "Extremely large breasts, prominent cleavage, narrow waist, wide hips, muscular thighs. Smooth skin without markings.",
+      "pose": "Leaning forward over the camera from a low vantage point."
+    }
+  },
+  "wardrobe": {
+    "bikini": "Beige string bikini; top is stretched over very large breasts, high-waisted bottoms.",
+    "accessories": "Miu Miu rimless sunglasses with gold logos on temples, white shell choker, gold necklace."
+  },
+  "scene": {
+    "location": "Sunny beach under a large white and beige striped umbrella.",
+    "background": "Bright blue sky, other beachgoers and umbrellas in the distance.",
+    "details": "Sand grains on her skin and legs, clear blue sky."
+  },
+  "camera": {
+    "angle": "Low-angle shot, looking up at the subject.",
+    "lens": "Wide-angle lens.",
+    "aspect_ratio": "9:16"
+  },
+  "lighting": {
+    "type": "Harsh, direct midday sunlight from above.",
+    "quality": "Strong highlights on skin and sunglasses, clear shadows from the umbrella."
+  }
+}

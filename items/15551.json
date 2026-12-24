@@ -1,0 +1,14 @@
+{
+  "id": "15551",
+  "title": "中国古代四大美女明信片提示词",
+  "category": "插画艺术",
+  "subcategory": "中国古代",
+  "width": 900,
+  "height": 1200,
+  "prompt": "{argument name=\"theme\" default=\"中国古代四大美女\"} 明信片，具体包括：西施浣纱、昭君出塞、貂蝉拜月以及贵妃醉酒。请按顺序生成四张图像。",
+  "image": "images/15551.jpg",
+  "thumb": "images/thumbs/15551.webp",
+  "likes": 36,
+  "person": false,
+  "seq": 6533
+}

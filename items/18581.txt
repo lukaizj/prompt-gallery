@@ -1,0 +1,1 @@
+一幅昭和时代早期日式绘画风格的女性和服插画。在画面中加入一些 {argument name="flower" default="凌霄花"} 作为装饰。添加一只 {argument name="cat pattern" default="玳瑁色"} 的猫。整理女性凌乱的头发，使其呈现出一种 {argument name="atmosphere" default="清冷知性"} 的氛围。

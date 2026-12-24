@@ -1,0 +1,14 @@
+{
+  "id": "36965",
+  "title": "经典车型拼贴海报，创意设计风格融合",
+  "category": "车辆机械",
+  "subcategory": "车",
+  "width": 1672,
+  "height": 941,
+  "prompt": "2x2 grid, do this for 4 famous classic cars: class EditorialConstructivist_Poster: def __init__(self): self.movement_1 = \"Contemporary Fashion Campaign (Ultra-clean, sleek, high-budget, muted chic colors)\" self.movement_2 = \"Soviet Constructivism (Harsh angles, industrial dominance, commanding presence)\" self.system_1 = \"Editorial Magazine Layout (Multiple columns of micro-text, elegant page numbers, perfect kerning)\" self.system_2 = \"Risograph Halftone (Subtle, grainy print dots adding physical texture to the clean digital layout)\" def generate_prompt(self): subject = \"[SUBJECT ]\" return f\"{subject}, photorealistic automotive photography, accurate proportions, real world materials, studio lighting::4 \" \\ f\"Graphic Design Poster blending {self.movement_1} and {self.movement_2}::3 \" \\ f\"Visual systems applied: {self.system_1} overlaying {self.system_2}::2 \" \\ f\"distorted car, cartoon car, vehicle turning into the background::-0.7 --ar 16:9\"",
+  "image": "images/36965.jpg",
+  "thumb": "images/thumbs/36965.webp",
+  "likes": 10,
+  "person": false,
+  "seq": 7379
+}

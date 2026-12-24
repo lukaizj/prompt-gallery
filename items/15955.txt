@@ -1,0 +1,1 @@
+一张 {argument name="style" default="写真集风格的肖像"}，主角是 {argument name="character" default="一位戴眼镜的温柔女性"}

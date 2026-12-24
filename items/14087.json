@@ -1,0 +1,14 @@
+{
+  "id": "14087",
+  "title": "绿松石湖畔短视频界面截图",
+  "category": "其他",
+  "subcategory": "直播画面",
+  "width": 555,
+  "height": 1200,
+  "prompt": "{\n  \"type\": \"移动端短视频 App 界面截图\",\n  \"main_content\": {\n    \"scene\": \"{argument name=\\\"scenic background\\\" default=\\\"绿松石色的高山湖泊、翠绿的松树林、崎岖的雪山、蓝天白云\\\"}\",\n    \"subject\": \"{argument name=\\\"main subject\\\" default=\\\"留着长黑发、反戴黑色棒球帽并穿着白衬衫的女性，倚靠在木栅栏上欣赏风景\\\"}\"\n  },\n  \"ui_elements\": {\n    \"status_bar\": {\n      \"time\": \"14:53\",\n      \"icons\": [\"信号栏\", \"Wi-Fi\", \"电池 78%\"]\n    },\n    \"top_navigation\": {\n      \"left_icon\": \"汉堡菜单\",\n      \"tabs\": [\"直播\", \"同城\", \"关注\", \"推荐\"],\n      \"active_tab\": \"推荐\",\n      \"right_icon\": \"搜索放大镜\"\n    },\n    \"floating_widget\": {\n      \"position\": \"左上角\",\n      \"icon\": \"带有黄色圆形进度条的红包\",\n      \"text\": \"点击激活\"\n    },\n    \"right_action_bar\": {\n      \"count\": 6,\n      \"items\": [\n        {\"icon\": \"带有红色加号按钮的头像\"},\n        {\"icon\": \"心形\", \"text\": \"{argument name=\\\"like count\\\" default=\\\"128.6万\\\"}\"},\n        {\"icon\": \"气泡对话框\", \"text\": \"2.6万\"},\n        {\"icon\": \"星形\", \"text\": \"8.9万\"},\n        {\"icon\": \"分享箭头\", \"text\": \"3.7万\"},\n        {\"icon\": \"旋转的唱片专辑\"}\n      ]\n    },\n    \"bottom_left_info\": {\n      \"username\": \"{argument name=\\\"username\\\" default=\\\"@旅行日记\\\"}\",\n      \"caption\": \"{argument name=\\\"video caption\\\" default=\\\"总要去一次川西吧！蓝天白云、雪山湖泊、森林草甸，治愈所有不开心～ #川西美景 #旅行推荐官\\\"}\",\n      \"search_prompt\": \"相关搜索 · 川西旅游攻略\"\n    },\n    \"bottom_navigation\": {\n      \"count\": 5,\n      \"tabs\": [\n        {\"label\": \"首页\"},\n        {\"label\": \"朋友\", \"badge\": \"2\"},\n        {\"label\": \"圆角矩形内的加号按钮\"},\n        {\"label\": \"消息\", \"badge\": \"5\"},\n        {\"label\": \"我\"}\n      ]\n    },\n    \"system_ui\": \"底部的 iOS 主屏幕指示条\"\n  }\n}",
+  "image": "images/14087.jpg",
+  "thumb": "images/thumbs/14087.webp",
+  "likes": 37,
+  "person": false,
+  "seq": 6967
+}

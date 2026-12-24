@@ -1,0 +1,14 @@
+{
+  "id": "15200",
+  "title": "吕布赤兔马方天画戟，黑暗进化形态对比",
+  "category": "插画艺术",
+  "subcategory": "人or物拆解",
+  "width": 1200,
+  "height": 800,
+  "prompt": "{argument name=\"character\" default=\"吕布\"} 游戏 Boss 设定，包含 {argument name=\"mount\" default=\"赤兔马\"} 和 {argument name=\"weapon\" default=\"方天画戟\"}，展示黑暗进化双形态的对比",
+  "image": "images/15200.jpg",
+  "thumb": "images/thumbs/15200.webp",
+  "likes": 13,
+  "person": false,
+  "seq": 6524
+}

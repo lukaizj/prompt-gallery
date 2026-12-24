@@ -1,0 +1,249 @@
+黄佬，散人这个「3×3九宫格 + 3D弹出」的Prompt结构太妙了--
+
+✅ 同一人物 × 同一服装 × 9种风格
+
+✅ 前景3D弹出完全遮挡中心格
+
+✅ 解决AI生图「角色一致性」难题
+
+我先复刻了原版效果，然后往两个完全不同的方向改了改👇 https://t.co/LCIcSX22Yw
+
+【V1：小红书生活方式风】
+
+人设：邻家女孩 → 温暖笑容
+
+服装：复古碎花裙+草帽+野餐篮
+
+8格：Kodak胶片/咖啡馆抓拍/0.5x自拍/逆光日落/镜子OOTD...
+
+分隔线：奶油白
+
+前景动作：捧着野餐篮递向观众
+
+出来是小红书氛围感，适合生活方式博主/个人IP。 https://t.co/JSRndbjzpK
+
+【V2：新东方前卫风】
+
+人设：凤眼+陶瓷肤+未来短发 → 赛博叛逆
+
+服装：解构立领衬衫+银色镭射工装裤+分趾靴
+
+8格：王家卫/鱼眼/故障艺术/零重力/黑白Noir...
+
+分隔线：霓虹绿
+
+前景动作：手伸向镜头打破第四面墙
+
+出来是Dazed/i-D先锋感，适合艺术展示/前卫品牌。 https://t.co/2S1J3M8EtI
+
+拆出来的迁移公式：
+
+[人设气质] × [服装风格] × [8格内容] × [分隔线颜色] × [前景动作]
+
+核心结构不变，换这5个变量，调性直接换血。
+
+你觉得哪个方向更有意思？
+
+🌸 V1 小红书甜美（生活方式/博主IP）
+
+💚 V2 新东方前卫（先锋艺术/视觉冲击）
+
+完整Prompt放评论区了，自取👇 https://t.co/q3r71oBipt
+
+秒评 1：V1 小红书甜美版
+
+📌 Xiaohongshu Lifestyle Prompt：
+
+​Create a 2:3 portrait fashion poster featuring THE SAME WOMAN in THE SAME OUTFIT shown in 9 different social media aesthetic styles with 3D pop-out effect:
+
+​1. CHARACTER CONSISTENCY (CRITICAL - HIGHEST PRIORITY):
+
+THE SAME female model appears in ALL 9 positions:
+
+​Identity: Natural "Girl Next Door" beauty, warm infectious smile, sun-kissed skin, slightly messy "French chic" wavy hair with a ribbon.
+
+​Vibe: Cheerful, relaxed, approachable, radiating happiness (Dopamine aesthetic).
+
+​Her identity NEVER changes across all 9 appearances.
+
+​2. OUTFIT CONSISTENCY (NEW RULE):
+
+THE SAME OUTFIT in all 9 positions (The "Romantic Holiday" Look):
+
+​Dress: Vintage floral milkmaid dress (creamy white base with small yellow/pink flowers), puff sleeves, square neckline.
+
+​Accessories: Straw hat (held or worn), delicate pearl necklace, brown leather retro camera bag.
+
+​Shoes: Brown vintage mary-jane shoes with white socks.
+
+​Make-up: "No-makeup" makeup look, peach blush, glossy lips.
+
+​3. BACKGROUND LAYER (Z=0) - 3×3 Grid with 8 Visible Lifestyle Styles:
+
+Grid of 9 cells separated by CREAMY WHITE THICK LINES (3-4px).
+
+NO WEIRD FILTERS. ALL STYLES MUST BE AESTHETICALLY PLEASING.
+
+​[1,1] Kodak Portra 400: Warm film grain, nostalgic golden tone, looking at the sky.
+
+​[1,2] Café Candid: Shot through a glass window, holding a coffee cup, laughing naturally.
+
+​[1,3] Soft Focus Dream: Dreamy "Glow" filter (diffusion), halo effect around hair, romantic and hazy.
+
+​[2,1] High-Angle "0.5x": Cute wide-angle selfie perspective from above, playful peace sign ✌️, big head small body effect (very trendy).
+
+​[2,3] Backlight Sunset: Golden hour silhouette, hair rim-lit by the sun, warm orange flare.
+
+​[3,1] Mirror Selfie: Holding a phone (reflection), showing the full outfit detail (OOTD style).
+
+​[3,2] Macro Detail: Close-up of her hand holding a fresh daisy flower, focusing on the texture of nature and jewelry.
+
+​[3,3] Motion Blur: Running in a field of grass, slight blur to show movement and freedom.
+
+​[2,2] CENTER CELL: COMPLETELY OCCLUDED / HIDDEN by the foreground figure.
+
+​4. FOREGROUND LAYER (Z=5-10cm forward) - Hyper-Realistic 3D Pop-out:
+
+THE SAME WOMAN, SAME OUTFIT (The "Main Attraction"):
+
+​Action: A massive, hyper-realistic figure swinging out of the frame.
+
+​Pose: Leaning forward dynamically, holding a large woven picnic basket overflowing with fresh flowers and baguettes. She looks like she is handing the basket to the viewer.
+
+​Position: Anchored at the bottom center, head reaching the absolute top edge. Completely blocking the center grid [2,2].
+
+​Lighting: Soft natural sunlight, evenly lit face, sparkling eyes. NO harsh shadows.
+
+​5. NEGATIVE PROMPT INSTRUCTIONS (STRICT SAFETY):
+
+​ABSOLUTELY NO: Thermal, glitch, distorted faces, creepy eyes, dark horror, dirt, messy grunge, neon clashing colors, grotesque expressions, zombie skin, overly sharp HDR.
+
+​KEEP IT: Clean, soft, pretty, elegant, joyful, high-key lighting.
+
+​6. OCCLUSION & DEPTH MECHANICS:
+
+​The "Sticker" Effect: The foreground figure has a subtle white outline (sticker style) to enhance the "collage" feel popular on Instagram.
+
+​Shadows: Soft, warm-toned drop shadow falling onto the grid.
+
+​Overlaps: The flowers in her basket naturally spill over into cells [2,1] and [2,3]. Her straw hat slightly overlaps [1,2].
+
+​7. TECHNICAL SPECIFICATIONS:
+
+​Aspect Ratio: 2:3 (Portrait).
+
+​Resolution: 8K.
+
+​Color Palette: Cream, Sage Green, Pastel Pink, Warm Gold (Morandi/Macaron palette).
+
+​Renderer: Social Media High-Res Photography style.
+
+​MIDJOURNEY/AI COMMAND FORMAT:
+
+​/imagine prompt: A dreamy Xiaohongshu lifestyle 3x3 grid poster with CREAM WHITE GRID LINES. Background features THE SAME sweet French-style girl in THE SAME vintage floral dress in 8 distinct aesthetic styles (Film grain, Café candid, Soft glow, 0.5x selfie, Sunset backlight, Mirror selfie, Flower detail, Motion run). CENTER CELL [2,2] IS HIDDEN. Overlaid by a MASSIVE 3D POP-OUT figure of the SAME GIRL in SAME OUTFIT leaning forward offering a picnic basket of flowers to the viewer. Soft sunlight, happy expression, Morandi color palette, all faces beautiful and sharp, f/16 deep focus, no distortion, no creepy elements, clean and aesthetic, 8k resolution --ar 2:3 --v 6.1 --stylize 250 --quality 2 --no thermal, glitch, horror, grotesque, dark, dirt, messy
+
+适合生活方式博主/个人IP/治愈系内容👇
+
+秒评 2：V2 新东方前卫版
+
+📌 Neo-Oriental Avant-Garde Prompt：
+
+Create a 2:3 portrait fashion poster featuring THE SAME WOMAN in THE SAME OUTFIT shown in 9 different avant-garde editorial styles with 3D pop-out effect:
+
+​1. CHARACTER CONSISTENCY (CRITICAL - HIGHEST PRIORITY):
+
+THE SAME female fashion model appears in ALL 9 positions:
+
+​Identity: Striking Neo-Oriental beauty, sharp phoenix eyes, pale porcelain skin, futuristic sharp bob haircut with straight bangs.
+
+​Vibe: A mix of traditional elegance and cyberpunk rebellion.
+
+​Her identity NEVER changes across all 9 appearances.
+
+​2. OUTFIT CONSISTENCY (NEW RULE):
+
+THE SAME OUTFIT in all 9 positions (The "Modern Warrior" Look):
+
+​Top: Deconstructed white structured shirt with Mandarin collar and exaggerated sleeves.
+
+​Bottom: High-waisted, wide-leg iridescent silver/chrome cargo trousers.
+
+​Shoes: Black platform Tabi boots.
+
+​Accessories: Chunky jade green geometric necklace, silver finger armor.
+
+​Make-up: Graphic eyeliner, bold red lip.
+
+​3. BACKGROUND LAYER (Z=0) - 3×3 Grid with 8 Visible Magazine Styles:
+
+Grid of 9 cells separated by BOLD NEON GREEN LINES (3-4px).
+
+​[1,1] High-Fidelity Studio: Bright white background, harsh flash photography, capturing the texture of the silver trousers.
+
+​[1,2] Wong Kar-wai Aesthetic: Moody motion blur, green/red cinematic lighting, smoking atmosphere, emotional gaze.
+
+​[1,3] Botanical Surrealism: Surrounded by giant artificial orchids and palm leaves, vibrant colors.
+
+​[2,1] Fish-Eye Lens: Distorted distinct angle from above (Y2K style), playful expression.
+
+​[2,3] Prismatic Refraction: (REPLACED) Dreamy rainbow light leaks, soft crystal reflections overlay, ethereal and high-fashion, preserving facial beauty.
+
+​[3,1] Monochrome Noir: High contrast Black & White, dramatic film grain, silhouette focus.
+
+​[3,2] Glitch Art: Slight digital interference overlaid on the image, cyberpunk mood.
+
+​[3,3] Zero-Gravity: Hair floating upwards, suspended in mid-air, dreamy pastel lighting.
+
+​[2,2] CENTER CELL: COMPLETELY OCCLUDED / HIDDEN by the foreground figure.
+
+​4. FOREGROUND LAYER (Z=5-10cm forward) - Hyper-Realistic 3D Pop-out:
+
+THE SAME WOMAN, SAME OUTFIT (The "Main Character" Look):
+
+​Action: A massive, hyper-realistic figure breaking through the fourth wall.
+
+​Pose: Mid-stride dynamic walking motion towards the viewer, body angled slightly, hand reaching out as if touching the camera lens.
+
+​Position: Anchored at the bottom center, head reaching the absolute top edge, feet at the bottom edge. Completely blocking the center grid [2,2].
+
+​Lighting: "Hero Lighting" – three-point lighting setup making her pop against the eclectic background. +20% Saturation and Sharpness compared to background.
+
+​5. OCCLUSION & DEPTH MECHANICS:
+
+​The "Paper Cutout" Effect: The foreground figure casts a soft drop shadow (Offset Y+15px, Blur 20px, Opacity 40%) onto the background grid, creating a tangible sense of depth.
+
+​Overlaps: Her shoulders and arms naturally overlap into cells [2,1] and [2,3], breaking the grid lines to enhance the 3D illusion.
+
+​Focus: Hyper-deep depth of field (f/22). Everything from the background grid faces to the foreground figure's eyelashes must be RAZOR SHARP. No bokeh.
+
+​6. TECHNICAL SPECIFICATIONS:
+
+​Aspect Ratio: 2:3 (Portrait).
+
+​Resolution: 8K.
+
+​Renderer: Photorealistic, Octane Render style finish.
+
+​Detail: Visible fabric stitching, skin pores, and light refraction on the silver trousers.
+
+​MIDJOURNEY/AI COMMAND FORMAT:
+
+​/imagine prompt: A hyper-fashion 3x3 collage poster with NEON GREEN GRID LINES. Background features THE SAME Neo-Oriental model in THE SAME outfit (white mandarin collar shirt, silver chrome cargo pants) in 8 distinct photography styles (Cinematic, Prismatic Refraction, B&W, Fish-eye, Surreal, Glitch, Studio, Zero-G). CENTER CELL [2,2] IS HIDDEN. Overlaid by a MASSIVE 3D POP-OUT figure of the SAME MODEL in SAME OUTFIT walking dynamically towards camera, reaching out. Drop shadows on grid. All faces razor sharp, f/22 deep focus, no blur, consistent face, consistent clothes, 8k resolution, eclectic fashion editorial --ar 2:3 --v 6.1 --stylize 400 --quality 2
+
+适合艺术展示/先锋品牌/视觉冲击
+
+这个大佬 的迭代改版真不错https://t.co/Xq3vl0WyOx
+
+这位散人大佬的帖子是源头，大家快去围观一下https://t.co/1bTIUPWWdA
+
+蛙趣，这个大佬的风格太有韩范了https://t.co/HbuFXRzCAb
+
+@94vanAI @servasyy_ai 这个效果实现得也太好了吧，有点原图那味了https://t.co/aJj20EFMtS
+
+这个效果很邻家了https://t.co/mCFYuxBhsv
+
+这个大佬做的真是太有范了https://t.co/oUnFHLRJ8A
+
+这位大佬做的真是妥妥的高定材质https://t.co/UijAWEC0Ka
+
+天呐这个大佬这波迭代简直萌系满满https://t.co/EisaS8mAvh

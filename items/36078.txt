@@ -1,0 +1,209 @@
+GPT-5. 1
+
+Prompt
+
+{
+
+"image_type": "realistic fashion magazine cover",
+
+"face_reference": {
+
+"source": "uploaded_image",
+
+"identity_preservation": "100%",
+
+"facial_integrity": "unaltered original facial structure, eyes, nose, lips, jawline"
+
+},
+
+"subject": {
+
+"gender": "female",
+
+"age_range": "early to mid 20s",
+
+"expression": {
+
+"left_eye": "wink",
+
+"mouth": "playful duck-face pout",
+
+"emotion": "confident, playful, charismatic"
+
+},
+
+"pose": {
+
+"hands": "both hands raised forming a heart/love gesture near the face",
+
+"posture": "upright, elegant, fashion-forward"
+
+}
+
+},
+
+"environment": {
+
+"scene": "luxury fashion photoshoot surrounded by paparazzi",
+
+"elements": [
+
+"multiple professional DSLR cameras",
+
+"smartphones held from different angles",
+
+"some phone screens displaying live image of the subject"
+
+],
+
+"background": {
+
+"style": "soft HDR studio background",
+
+"details": "dark neutral tones with cinematic highlights",
+
+"depth_of_field": "strong background blur, creamy bokeh"
+
+}
+
+},
+
+"appearance": {
+
+"skin": {
+
+"texture": "realistic, natural skin texture",
+
+"finish": "flawless glowing complexion",
+
+"retouching": "editorial-level, not plastic or AI-looking"
+
+},
+
+"makeup": {
+
+"style": "natural luxury makeup",
+
+"lips": "glossy soft pink",
+
+"cheeks": "soft blush",
+
+"highlights": "subtle, luminous",
+
+"eyes": "clean eyeliner, soft lashes"
+
+},
+
+"hair": {
+
+"color": "light brown",
+
+"style": "low neat updo",
+
+"details": "a few loose strands framing the face naturally"
+
+}
+
+},
+
+"wardrobe_and_accessories": {
+
+"outfit": {
+
+"dress": "minimalist beige-white strapless evening gown",
+
+"fabric": "smooth luxury fabric with gentle folds"
+
+},
+
+"jewelry": [
+
+"Louis Vuitton necklace (subtle, elegant)",
+
+"diamond ring",
+
+"high-end fashion jewelry accents"
+
+]
+
+},
+
+"photography": {
+
+"style": "Vogue editorial fashion photography",
+
+"camera_look": {
+
+"lens": "85mm portrait lens",
+
+"aperture": "f/1.8",
+
+"focus": "crisp facial focus with smooth falloff"
+
+},
+
+"lighting": {
+
+"type": "professional cinematic studio lighting",
+
+"setup": [
+
+"soft key light for face",
+
+"gentle rim light for hair separation",
+
+"balanced fill light for skin realism"
+
+]
+
+},
+
+"resolution": "8K ultra-detailed",
+
+"quality": "hyper-realistic, professional photographer finish"
+
+},
+
+"composition": {
+
+"framing": "close-up to half-body portrait",
+
+"layout": "Vogue magazine cover layout",
+
+"logo": {
+
+"text": "VOGUE",
+
+"placement": "large bold typography at the top",
+
+"style": "classic fashion editorial font"
+
+},
+
+"design": "clean, elegant, luxury magazine cover framing"
+
+},
+
+"mood_and_vibe": {
+
+"tone": "playful yet luxurious",
+
+"energy": "high-fashion confidence",
+
+"aesthetic": "premium beauty editorial",
+
+"realism": "indistinguishable from real professional photography"
+
+},
+
+"additional_stylish_enhancements": {
+
+"color_grading": "soft warm highlights with neutral shadows",
+
+"micro_details": "visible fabric texture, natural skin pores, realistic jewelry reflections",
+
+"editorial_polish": "subtle vignette, balanced contrast, fashion-magazine finish"
+
+}
+
+}

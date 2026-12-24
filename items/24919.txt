@@ -1,0 +1,1 @@
+我想看到 {argument name="subject" default="美丽的猫耳少女"} 奔向夏天。你能生成一张 {argument name="style" default="类似于 Niji-journey 的清晰数字插画"} 吗？

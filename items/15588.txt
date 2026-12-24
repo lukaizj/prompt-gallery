@@ -1,0 +1,1 @@
+基于我们之前的对话内容，为我创作一张符合我个人风格的 {argument name="character type" default="VTuber"} 图像。

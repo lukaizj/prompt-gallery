@@ -1,0 +1,14 @@
+{
+  "id": "17577",
+  "title": "戌亥床剪甲莉泽·赫露艾斯塔插画",
+  "category": "游戏",
+  "subcategory": "游戏",
+  "width": 1200,
+  "height": 900,
+  "prompt": "绘制一张 {argument name=\"character 1\" default=\"戌亥床\"} 正在 {argument name=\"action\" default=\"为...剪脚趾甲\"} {argument name=\"character 2\" default=\"莉泽·赫露艾斯塔\"} 的插画。",
+  "image": "images/17577.jpg",
+  "thumb": "images/thumbs/17577.webp",
+  "likes": 37,
+  "person": false,
+  "seq": 7401
+}

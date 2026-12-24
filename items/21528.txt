@@ -1,0 +1,1 @@
+{argument name="location" default="太空飞船"} {argument name="subject" default="女性仿生人"}

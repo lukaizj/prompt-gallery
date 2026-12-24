@@ -1,0 +1,14 @@
+{
+  "id": "23811",
+  "title": "沙漏身材日本模特，海滩时尚海报",
+  "category": "性感写真",
+  "subcategory": "大凶美女",
+  "width": 675,
+  "height": 1199,
+  "prompt": "曲线优美且比例协调的沙漏型身材，{argument name=\"expression\" default=\"可爱俏皮\"} 的眼神与表情，一位 {argument name=\"person\" default=\"20 岁左右的成熟日本女模特\"}，时尚海滩装扮，{argument name=\"style\" default=\"电影海报\"}",
+  "image": "images/23811.jpg",
+  "thumb": "images/thumbs/23811.webp",
+  "likes": 30,
+  "person": false,
+  "seq": 5135
+}

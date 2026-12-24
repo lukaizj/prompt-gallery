@@ -1,0 +1,14 @@
+{
+  "id": "13716",
+  "title": "抖音美女直播界面截图",
+  "category": "其他",
+  "subcategory": "直播画面",
+  "width": 555,
+  "height": 1200,
+  "prompt": "生成一张 {argument name=\"person\" default=\"美女\"} 在 {argument name=\"platform\" default=\"抖音\"} 上进行直播的移动端截图",
+  "image": "images/13716.jpg",
+  "thumb": "images/thumbs/13716.webp",
+  "likes": 29,
+  "person": false,
+  "seq": 6942
+}

@@ -1,0 +1,14 @@
+{
+  "id": "26890",
+  "title": "输出：活力电影分镜图",
+  "category": "人像写真",
+  "subcategory": "男性",
+  "width": 1200,
+  "height": 673,
+  "prompt": "创建一个 {argument name=\"aspect ratio\" default=\"16:9\"} 充满活力的 {argument name=\"subject\" default=\"villain-duel\"} 电影感项目分镜图像。",
+  "image": "images/26890.jpg",
+  "thumb": "images/thumbs/26890.webp",
+  "likes": 45,
+  "person": false,
+  "seq": 1209
+}

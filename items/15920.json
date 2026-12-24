@@ -1,0 +1,14 @@
+{
+  "id": "15920",
+  "title": "虞姬试穿红裙剑舞巴黎秀",
+  "category": "人像写真",
+  "subcategory": "高端女性杂志",
+  "width": 901,
+  "height": 1199,
+  "prompt": "{argument name=\"character\" default=\"虞姬\"} 正在试穿高级时装礼服，身着 {argument name=\"dress description\" default=\"红色拖尾长裙并佩戴一把剑\"}，置身于 {argument name=\"location\" default=\"巴黎时装秀\"} 的聚光灯下",
+  "image": "images/15920.jpg",
+  "thumb": "images/thumbs/15920.webp",
+  "likes": 54,
+  "person": false,
+  "seq": 902
+}

@@ -1,0 +1,14 @@
+{
+  "id": "17081",
+  "title": "Chappy拟人美少女插画",
+  "category": "动漫二次元",
+  "subcategory": "动漫",
+  "width": 900,
+  "height": 1200,
+  "prompt": "尝试将我的 {argument name=\"subject\" default=\"Chappy\"} 拟人化并塑造为一位美少女。",
+  "image": "images/17081.jpg",
+  "thumb": "images/thumbs/17081.webp",
+  "likes": 43,
+  "person": false,
+  "seq": 2884
+}

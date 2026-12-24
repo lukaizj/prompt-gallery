@@ -1,0 +1,14 @@
+{
+  "id": "26240",
+  "title": "猫耳少女烟花插画，数字油画风格",
+  "category": "插画艺术",
+  "subcategory": "油画or水彩",
+  "width": 1200,
+  "height": 960,
+  "prompt": "我想要一张笔触简洁的手绘风格插画，主角是 {argument name=\"character\" default=\"一位猫耳少女和她温柔的猫耳朋友\"}，留着 {argument name=\"hair color\" default=\"彩虹色\"} 的头发，背景是 {argument name=\"background\" default=\"仲夏烟花\"}。你能生成一张类似 Midjourney 油画风格、清晰度高的数字插画吗？",
+  "image": "images/26240.jpg",
+  "thumb": "images/thumbs/26240.webp",
+  "likes": 35,
+  "person": false,
+  "seq": 6764
+}

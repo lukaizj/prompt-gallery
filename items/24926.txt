@@ -1,0 +1,1 @@
+我想看到美丽的 {argument name="subject" default="猫耳"} 在夏日中绽放。你能以 {argument name="style" default="NijiJourney"} 的风格生成一张毛茸茸的数字插画吗？

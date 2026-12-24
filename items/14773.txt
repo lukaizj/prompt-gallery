@@ -1,0 +1,1 @@
+生成一张手绘风格的宣传海报，用于介绍 {argument name="subject" default="hermes agent"}

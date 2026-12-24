@@ -1,0 +1,17 @@
+{
+  "id": "36071",
+  "title": "香蕉少女装摆拍，室内门前景",
+  "category": "性感写真",
+  "subcategory": "大凶美女",
+  "width": 896,
+  "height": 1200,
+  "prompt": "Nano Banana Pro in @GeminiApp\n\nPrompt:\n\n\"prompt_description\": {\n\n\"subject\": {\n\n\"appearance\": \"Young woman with fair skin and long, straight black hair. 'Cute' makeup style with pink blush on cheeks and glossy lips.\",\n\n\"outfit\": \"Classic black bunny girl costume. Black satin strapless bodysuit (leotard) with a sweetheart neckline. Black sheer pantyhose/tights. Accessories include large black lace bunny ears headband, a white collar with a black bowtie, and white french cuffs on the wrists. A beaded bracelet on the right wrist.\",\n\n\"environment\": \"Indoor domestic setting. Standing in front of a light-colored wooden door with a silver handle. A white wall is visible to the left with a partial view of a yellow poster/artwork.\"\n\n},\n\n\"technical_style\": \"Candid snapshot aesthetic, direct flash photography, influencer social media style, high key brightness.\"\n\n},\n\n\"pose_specs\": {\n\n\"body_position\": \"Standing facing forward, cut off at the thighs (medium shot).\",\n\n\"arms\": \"Both arms raised, elbows bent out to the sides. Hands positioned near the face with index fingers poking into the cheeks.\",\n\n\"head\": \"Facing directly forward. Eyes closed or looking down in a playful manner. Lips pursed in a 'kissy' or whistling expression.\",\n\n\"expression\": \"Playful, cute, 'aegyo' pose.\"\n\n},\n\n\"camera_settings\": {\n\n\"viewpoint\": \"Eye-level.\",\n\n\"focal_length\": \"28mm to 35mm (Smartphone wide lens style).\",\n\n\"aperture\": \"f/1.8 to f/2.8\",\n\n\"shutter_speed\": \"1/60s (Flash synced).\",\n\n\"iso\": \"400\",\n\n\"composition\": \"Centered composition, framing from mid-thigh to above the bunny ears.\"\n\n},\n\n\"lighting_setup\": {\n\n\"type\": \"On-camera direct flash.\",\n\n\"qualities\": \"Hard, frontal light source close to the lens axis.\",\n\n\"shadows\": \"Distinct, hard drop shadow visible on the wooden door directly behind the subject, indicating the flash is mounted on or very near the camera.\",\n\n\"color_temperature\": \"Flash white balance (approx 5500K), mixed with slightly warmer indoor ambient tones.\"\n\n}\n\n}",
+  "image": "images/36071.jpg",
+  "thumb": "images/thumbs/36071.webp",
+  "likes": 0,
+  "person": false,
+  "seq": 5616,
+  "extraImages": [
+    "images/extra/36071-1.jpg"
+  ]
+}

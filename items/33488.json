@@ -1,0 +1,17 @@
+{
+  "id": "33488",
+  "title": "猎人角色参考图，多角度展示",
+  "category": "动漫二次元",
+  "subcategory": "角色板or三视图",
+  "width": 2048,
+  "height": 1536,
+  "prompt": "Create a wide, horizontal character reference sheet featuring Hunter (see reference photo 1). The background should be white grid paper.\n\nThe page should include multiple angles of the same character:\n\nA front close-up\nA confident standing front pose \nA back-facing standing pose\nA confident pose of him spinningan arrow in his hand (low-angle rear-side view)\nAn action pose of him using Rapid Fire (low-angle rear-side view)\n\nThe layout should be customized to fit the character’s personality—visually rich yet clean and easy to read. You may include handwritten-style annotations, small arrows, and a prominent title area styled like a character name header.\nAdd these info below for his info box:\nHunter Maximoff \n\nAlias: The Elven Archer\nAge: 15 (Super Legion 7 ‘Original Timeline and Revised Timeline'), 40 (Super Legion Tartarus)\nSpecies: Night-Terror (Elf)\nOccupation: Student of Night-Terror Academy (Graduated), Member of the Super Legion East\nRealm: Niflheim \nResistance: The Clover Isles \n\nHeight: 5'6\n\nAdd this info to his item section (make images of them)\nWeapons: Intercept Bow\n\n\nAdd this info to his Ability section\nSpecial Moves: Hurricane Bow, Up Haven Blast, Stinger, Savage Blast, Dead On, Sky Alert, Rapid Fire",
+  "image": "images/33488.png",
+  "thumb": "images/thumbs/33488.webp",
+  "likes": 5,
+  "person": false,
+  "seq": 3760,
+  "extraImages": [
+    "images/extra/33488-1.png"
+  ]
+}

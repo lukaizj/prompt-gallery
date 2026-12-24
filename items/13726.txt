@@ -1,0 +1,1 @@
+创建一个关于 {argument name="genre" default="classic fantasy"} 且以 {argument name="theme" default="star"} 为主题的动漫主视觉图

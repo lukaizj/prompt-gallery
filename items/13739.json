@@ -1,0 +1,14 @@
+{
+  "id": "13739",
+  "title": "亮红法拉利跑车，沿海公路摄影",
+  "category": "车辆机械",
+  "subcategory": "车",
+  "width": 1200,
+  "height": 800,
+  "prompt": "一张逼真的汽车摄影作品，展示了一辆 {argument name=\"car color\" default=\"亮红色\"} {argument name=\"car model\" default=\"法拉利跑车\"} 停在 {argument name=\"setting\" default=\"沿海公路\"} 上。车辆以一定角度朝向镜头，展现出流畅的空气动力学曲线、银色五辐合金轮毂以及带有黑色进气口的锋利前脸。背景为 {argument name=\"background\" default=\"带有岩石海岸线的壮丽海景\"}、深蓝色的海水和晴朗的天空。明亮的日光在柏油路上投下清晰的阴影，突显了汽车光泽的漆面。",
+  "image": "images/13739.jpg",
+  "thumb": "images/thumbs/13739.webp",
+  "likes": 26,
+  "person": false,
+  "seq": 7276
+}

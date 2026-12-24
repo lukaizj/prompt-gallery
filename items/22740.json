@@ -1,0 +1,14 @@
+{
+  "id": "22740",
+  "title": "日系杂志泳装广告，九宫格模特展示",
+  "category": "海报设计",
+  "subcategory": "9宫格",
+  "width": 675,
+  "height": 1200,
+  "prompt": "{argument name=\"clothing\" default=\"泳装\"} 时尚杂志广告页面，{argument name=\"region\" default=\"日系\"} 成熟模特，S 型曲线。多种姿势和风格，以九宫格形式展示，并保持角色面部特征的一致性。",
+  "image": "images/22740.jpg",
+  "thumb": "images/thumbs/22740.webp",
+  "likes": 41,
+  "person": false,
+  "seq": 4348
+}

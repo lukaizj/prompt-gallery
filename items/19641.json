@@ -1,0 +1,14 @@
+{
+  "id": "19641",
+  "title": "运动员姓名运动拼贴海报",
+  "category": "人像写真",
+  "subcategory": "人物背景",
+  "width": 720,
+  "height": 1080,
+  "prompt": "一张关于 {argument name=\"athlete name\" default=\"运动员姓名\"} 的专业运动拼贴海报，采用高细节的电影风格。构图左侧为运动员向前凝视的超写实侧面特写。画面叠加了多个动作镜头：包括运动员运球、张开双臂庆祝以及展示球衣号码的背影。背景为奶油色纹理纸张，并带有 {argument name=\"team colors\" default=\"球队配色\"} 的艺术喷溅和水彩晕染效果。",
+  "image": "images/19641.jpg",
+  "thumb": "images/thumbs/19641.webp",
+  "likes": 48,
+  "person": false,
+  "seq": 967
+}

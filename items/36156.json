@@ -1,0 +1,17 @@
+{
+  "id": "36156",
+  "title": "时尚杂志封面：红毯明星，高清直出",
+  "category": "人像写真",
+  "subcategory": "高端女性杂志",
+  "width": 896,
+  "height": 1200,
+  "prompt": "🔥国际顶流时尚杂志封面，这档次一下子就拉起来了哈哈！\n\n改了下走红毯版本跟中文标题，Nano Banana Pro 直出 4K 高清，一张图都快 20M 了😍\n\n提示词👇\n\n{\n\n\"meta\": {\n\n\"system_instruction\": \"Create a high-end fashion magazine cover. Use the uploaded face for strict identity preservation.\",\n\n\"aspect_ratio\": \"3:4\",\n\n\"quality\": \"ultra-detailed\",\n\n\"resolution\": \"8k\",\n\n\"style\": \"Met Gala red carpet event, direct flash photography, glamorous celebrity candid\"\n\n},\n\n\"reference_usage\": {\n\n\"instruction\": \"Strictly preserve facial identity (eyes, nose, mouth) from the uploaded reference. Body proportions should be model-like and tall.\",\n\n\"focus\": \"100% Face Identity Match\"\n\n},\n\n\"scene\": {\n\n\"location\": \"The Met Gala Red Carpet (New York)\",\n\n\"environment\": [\n\n\"chaotic background with paparazzi cameras\",\n\n\"red velvet ropes\",\n\n\"bursts of camera flashes (bokeh orbs)\",\n\n\"dark night sky contrast\"\n\n],\n\n\"atmosphere\": \"electric, exclusive, superstar energy\"\n\n},\n\n\"lighting\": {\n\n\"type\": \"Direct Flash (Paparazzi Style)\",\n\n\"effect\": \"High contrast hard light, glistening skin, sharp shadows behind the subject, bright reflections on dress\"\n\n},\n\n\"subject\": {\n\n\"face\": {\n\n\"expression\": \"Seductive confident smile, looking back over shoulder\",\n\n\"makeup\": \"bold red lip, sharp contouring, glowing highlighter\"\n\n},\n\n\"pose\": {\n\n\"action\": \"walking away but turning head 45 degrees to look at camera\",\n\n\"body\": \"elegant posture, back slightly arched\",\n\n\"hair\": \"blowing dramatically in the wind\"\n\n},\n\n\"outfit\": {\n\n\"dress\": \"Futuristic liquid-metal silver gown\",\n\n\"details\": \"backless design, reflecting the camera flashes, sequin texture\",\n\n\"jewelry\": \"Diamond choker, large stud earrings\"\n\n}\n\n},\n\n\"composition\": {\n\n\"layout\": \"Magazine Cover Layout\",\n\n\"branding\": {\n\n\"main_logo\": \"Large bold 'Harper's BAZAAR' logo at the top in white or silver\",\n\n\"text_elements\": [\n\n\"Include Chinese text subtitles on the side\",\n\n\"Small text: '红毯之夜' (Night of the Red Carpet)\",\n\n\"Headline: '独家直击' (Exclusive Look)\",\n\n\"Bottom text: '年度风尚大典' (Fashion Awards of the Year)\"\n\n]\n\n}\n\n},\n\n\"vibe\": \"Luxurious, expensive, A-list celebrity, glossy magazine finish\",\n\n\"negative_prompt\": \"low resolution, ugly hands, distorted face, missing logo, text error, watermark, casual clothing, daylight, soft lighting\"\n\n}\n\n@miilesus You did a great job!🥳",
+  "image": "images/36156.jpg",
+  "thumb": "images/thumbs/36156.webp",
+  "likes": 0,
+  "person": false,
+  "seq": 1849,
+  "extraImages": [
+    "images/extra/36156-1.jpg"
+  ]
+}

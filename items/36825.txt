@@ -1,0 +1,4 @@
+masterpiece, best quality,
+souryuu_asuka_langley, 1girl, solo, long orange hair, blue eyes,
+(kubo_tite_artstyle:1.0), (murata_yuusuke:0.9),
+dynamic_pose, bold_outlines, high_contrast

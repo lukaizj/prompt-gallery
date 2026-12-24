@@ -1,0 +1,19 @@
+{
+  "id": "33777",
+  "title": "3D渲染玩具，悬浮中心，灰色背景",
+  "category": "车辆机械",
+  "subcategory": "3D",
+  "width": 1200,
+  "height": 1200,
+  "prompt": "[SUBJECT], ultra realistic 3D render, smooth inflated glossy plastic material, soft pillowy balloon like contours, subtle stitched panel seams and paneling, high specular highlights, clean reflections, soft contact shadows, designer collectible toy aesthetic, cute proportions, premium polished finish, floating centered, plain light gray studio background, soft diffused studio lighting, sharp focus, high resolution, 8k, 1:1, no text, no logo, no watermark",
+  "image": "images/33777.jpg",
+  "thumb": "images/thumbs/33777.webp",
+  "likes": 0,
+  "person": false,
+  "seq": 7363,
+  "extraImages": [
+    "images/extra/33777-1.jpg",
+    "images/extra/33777-2.jpg",
+    "images/extra/33777-3.jpg"
+  ]
+}

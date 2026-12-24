@@ -1,0 +1,32 @@
+FACE IDENTITY:
+Use the attached face reference as the ONLY facial identity reference. Preserve the exact facial features, facial proportions, eye shape, nose, lips, skin tone, hairstyle, and overall appearance without redesigning, replacing, or reinterpreting the face.
+
+BODY:
+Maintain realistic feminine anatomy with a petite East Asian fashion-model frame, a naturally feminine hourglass silhouette, narrow shoulders, a softly rounded naturally full bust with realistic weight and gentle lower fullness, a slim defined waist, balanced hips, toned thighs, elegant long legs, authentic body proportions, subtle collarbones, natural skin folds, and believable fabric interaction.
+
+SCENE:
+A shallow mountain stream flowing through a peaceful forest on a warm summer morning. Soft golden sunlight filters through the trees, illuminating moss-covered rocks, lush greenery, and crystal-clear water. A beautiful young East Asian woman lies naturally in the shallow stream with part of her body gently submerged, creating a peaceful and refreshing atmosphere surrounded by untouched nature.
+
+POSE / FACIAL EXPRESSION:
+She lies comfortably on her back in the clear water. One arm rests naturally above her head while the other relaxes beside her body. She wears a gentle, cheerful smile with relaxed lips and softly opened eyes, looking toward the camera. Her expression feels calm, candid, and naturally joyful, capturing a quiet summer moment rather than a posed photograph.
+
+SKIN / TEXTURE:
+Natural fair skin with realistic texture, subtle pores, and tiny water droplets across the shoulders, arms, abdomen, and legs. Soft reflections from the flowing water create gentle highlights while preserving realistic shadows and healthy skin tones.
+
+OUTFIT / STYLING:
+A fitted white bandeau tube top made from thick, opaque, non-transparent fabric, layered with a loose white button-up shirt casually left open. White fitted swim shorts with small side ties, made from structured matte swimwear fabric that keeps its shape naturally when wet. Modest coverage, tasteful summer styling, no jewelry or unnecessary accessories.
+
+HAIR:
+A short black bob haircut with soft wispy curtain bangs. The damp hair floats gently with the river current while maintaining its natural shape. Individual strands catch the backlight with realistic movement.
+
+LIGHTING:
+Warm dappled sunlight filters through the forest canopy, creating soft backlighting, delicate rim light around the hair and shoulders, sparkling reflections across the water surface, and scattered patches of warm sunlight on the skin.
+
+CAMERA:
+Vertical portrait composition photographed from directly above with a natural overhead perspective. Waist-up to upper-leg framing, shallow depth of field, soft circular bokeh, relaxed lifestyle composition, realistic smartphone photography aesthetic with comfortable negative space.
+
+STYLE / QUALITY:
+Ultra-photorealistic lifestyle photography, peaceful summer atmosphere, crystal-clear mountain stream, realistic skin texture, authentic anatomy, natural body proportions, HDR, RAW photo, soft natural color grading, shallow depth of field, cinematic lighting, highly detailed fabric textures, 8K resolution.
+
+NEGATIVE PROMPT:
+Different face, altered facial proportions, long hair, childlike appearance, unrealistic anatomy, exaggerated curves, plastic skin, excessive beauty filters, CGI, illustration, anime, extra fingers, fused limbs, distorted hands or feet, unrealistic water physics, blurry image, low quality, watermark, logo, text, UI elements, oversaturated colors, overprocessed skin.

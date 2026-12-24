@@ -1,0 +1,1 @@
+{argument name="player" default="马拉多纳"} 在 {argument name="team" default="博卡青年队"} 的信息图海报

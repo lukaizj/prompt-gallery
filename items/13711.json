@@ -1,0 +1,14 @@
+{
+  "id": "13711",
+  "title": "TikTok女主播直播界面",
+  "category": "其他",
+  "subcategory": "直播画面",
+  "width": 555,
+  "height": 1200,
+  "prompt": "UGC 风格，随机 {argument name=\"subject\" default=\"年轻女性主播\"} 正在 {argument name=\"platform\" default=\"TikTok\"} 上进行直播",
+  "image": "images/13711.jpg",
+  "thumb": "images/thumbs/13711.webp",
+  "likes": 53,
+  "person": false,
+  "seq": 6940
+}

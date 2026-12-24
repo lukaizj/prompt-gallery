@@ -1,0 +1,19 @@
+{
+  "id": "31008",
+  "title": "像素RPG立绘：奇幻冒险小队角色肖像",
+  "category": "动漫二次元",
+  "subcategory": "日漫艺术创作",
+  "width": 941,
+  "height": 1672,
+  "prompt": "比例：9:16\n风格：16-bit像素RPG立绘 + 复古掌机色盘 + 清晰像素网格\n主题：奇幻冒险小队角色肖像（每张一个角色）\n人物槽位：{原创成年剑士 / 法师 / 游侠 / 机工}，各自标志性配色与武器剪影\n构图：半身到腰，正面略侧，纯色渐变背景，适合当壁纸\n约束：可爱清晰、非色情；无真实国旗符号；无大段文字",
+  "image": "images/31008.jpg",
+  "thumb": "images/thumbs/31008.webp",
+  "likes": 68,
+  "person": false,
+  "seq": 3510,
+  "extraImages": [
+    "images/extra/31008-1.jpg",
+    "images/extra/31008-2.jpg",
+    "images/extra/31008-3.jpg"
+  ]
+}

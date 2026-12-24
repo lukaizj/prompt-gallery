@@ -1,0 +1,121 @@
+🔥国际顶流时尚杂志封面，这档次一下子就拉起来了哈哈！
+
+改了下走红毯版本跟中文标题，Nano Banana Pro 直出 4K 高清，一张图都快 20M 了😍
+
+提示词👇
+
+{
+
+"meta": {
+
+"system_instruction": "Create a high-end fashion magazine cover. Use the uploaded face for strict identity preservation.",
+
+"aspect_ratio": "3:4",
+
+"quality": "ultra-detailed",
+
+"resolution": "8k",
+
+"style": "Met Gala red carpet event, direct flash photography, glamorous celebrity candid"
+
+},
+
+"reference_usage": {
+
+"instruction": "Strictly preserve facial identity (eyes, nose, mouth) from the uploaded reference. Body proportions should be model-like and tall.",
+
+"focus": "100% Face Identity Match"
+
+},
+
+"scene": {
+
+"location": "The Met Gala Red Carpet (New York)",
+
+"environment": [
+
+"chaotic background with paparazzi cameras",
+
+"red velvet ropes",
+
+"bursts of camera flashes (bokeh orbs)",
+
+"dark night sky contrast"
+
+],
+
+"atmosphere": "electric, exclusive, superstar energy"
+
+},
+
+"lighting": {
+
+"type": "Direct Flash (Paparazzi Style)",
+
+"effect": "High contrast hard light, glistening skin, sharp shadows behind the subject, bright reflections on dress"
+
+},
+
+"subject": {
+
+"face": {
+
+"expression": "Seductive confident smile, looking back over shoulder",
+
+"makeup": "bold red lip, sharp contouring, glowing highlighter"
+
+},
+
+"pose": {
+
+"action": "walking away but turning head 45 degrees to look at camera",
+
+"body": "elegant posture, back slightly arched",
+
+"hair": "blowing dramatically in the wind"
+
+},
+
+"outfit": {
+
+"dress": "Futuristic liquid-metal silver gown",
+
+"details": "backless design, reflecting the camera flashes, sequin texture",
+
+"jewelry": "Diamond choker, large stud earrings"
+
+}
+
+},
+
+"composition": {
+
+"layout": "Magazine Cover Layout",
+
+"branding": {
+
+"main_logo": "Large bold 'Harper's BAZAAR' logo at the top in white or silver",
+
+"text_elements": [
+
+"Include Chinese text subtitles on the side",
+
+"Small text: '红毯之夜' (Night of the Red Carpet)",
+
+"Headline: '独家直击' (Exclusive Look)",
+
+"Bottom text: '年度风尚大典' (Fashion Awards of the Year)"
+
+]
+
+}
+
+},
+
+"vibe": "Luxurious, expensive, A-list celebrity, glossy magazine finish",
+
+"negative_prompt": "low resolution, ugly hands, distorted face, missing logo, text error, watermark, casual clothing, daylight, soft lighting"
+
+}
+
+@miilesus You did a great job!🥳

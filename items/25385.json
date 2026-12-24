@@ -1,0 +1,14 @@
+{
+  "id": "25385",
+  "title": "女性西装剪裁，淡蓝天空下飞鸟掠面",
+  "category": "海报设计",
+  "subcategory": "艺术女性海报",
+  "width": 675,
+  "height": 1200,
+  "prompt": "时尚杂志大片拍摄，{argument name=\"subject\" default=\"一位女性\"} 身着剪裁利落的 {argument name=\"blazer color\" default=\"深蓝绿色\"} 西装，站在 {argument name=\"background\" default=\"淡蓝色开阔天空\"} 下。一只飞鸟掠过面部，形成强烈的动态模糊，以纯粹的超现实手法遮挡五官。粗颗粒胶片质感，柔和的电影级布光，极简构图。杂志封面视觉，左侧带有干净的白色竖条，配以醒目的黑色文字。冷调柔和的配色，刻意的模糊处理，35mm 胶片质感，先锋时尚氛围。",
+  "image": "images/25385.jpg",
+  "thumb": "images/thumbs/25385.webp",
+  "likes": 46,
+  "person": false,
+  "seq": 4480
+}

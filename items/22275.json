@@ -1,0 +1,14 @@
+{
+  "id": "22275",
+  "title": "极简主义摄影聚焦产品之美",
+  "category": "海报设计",
+  "subcategory": "9宫格",
+  "width": 1200,
+  "height": 960,
+  "prompt": "通过 {argument name=\"photography style\" default=\"极简主义产品摄影\"} 探索优雅的本质。得益于简洁的线条和充足的留白，视觉焦点将完全集中在产品之美上。柔和的漫射光突显了产品的流畅设计，为您呈现一场关于简约与精致的视觉盛宴。",
+  "image": "images/22275.jpg",
+  "thumb": "images/thumbs/22275.webp",
+  "likes": 51,
+  "person": false,
+  "seq": 4325
+}

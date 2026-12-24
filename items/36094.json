@@ -1,0 +1,17 @@
+{
+  "id": "36094",
+  "title": "高饱和红背景海报，黑白色块对比",
+  "category": "人像写真",
+  "subcategory": "高端男性杂志",
+  "width": 784,
+  "height": 1168,
+  "prompt": "Grok and nano banana pro\n\nThe poster features a predominantly high-saturation red background paired with high-contrast black and white imagery, creating a striking visual impact. The image heavily utilizes coarse grain noise, worn textures, and montage-style typography to soften the realistic spatial feel and amplify the visual impact. A tense rhythm is created through strong juxtaposition of text and image. The mountain bike downhill scene employs experimental typography. Masterful composition.",
+  "image": "images/36094.jpg",
+  "thumb": "images/thumbs/36094.webp",
+  "likes": 0,
+  "person": false,
+  "seq": 1846,
+  "extraImages": [
+    "images/extra/36094-1.jpg"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "37026",
+  "title": "还原参考照片中美女肖像，保持面部100%一致",
+  "category": "性感写真",
+  "subcategory": "不漏诱惑",
+  "width": 900,
+  "height": 1199,
+  "prompt": "Ultra-photorealistic 8K RAW DSLR portrait of a beautiful young woman recreating the exact reference image, 100% identical face, features, skin texture, and identity as in the provided reference photo -- do not alter the face at all, keep the face 100% same as reference.\n\nSubject: Same woman with warm medium skin tone, long voluminous wavy dark brown hair with soft highlights cascading over shoulders, confident radiant smile showing perfect white teeth, playful sparkling eyes with natural eyeliner and mascara, subtle glowing makeup. She wears a form-fitting bright yellow cut-out dress: twisted bandeau-style halter top with central knot, deep plunging cutouts at midriff and waist creating sexy skin exposure, figure-hugging skirt. Pose exactly as reference: right arm bent with hand behind head (elbow up), left hand resting on hip/thigh, body slightly angled, looking directly at camera with joyful expression.\n\nEnvironment: Modern dressing room / vanity area. Large mirror with round warm vanity bulbs mounted above it casting flattering light. Makeup counter in foreground with black leather pouch, brushes, pink powder puff, scattered cosmetics. Her reflection visible in the mirror showing the back of the dress and pose.\n\nLighting: Soft warm cinematic lighting from the vanity bulbs creating gentle highlights on skin and fabric, subtle rim lighting, natural shadows, high dynamic range, creamy bokeh in background.\n\nCamera & Technical: Shot on Sony A7R IV, 85mm f/1.8 lens, shallow depth of field, visible skin pores and natural skin texture, realistic fabric sheen and stretch on the yellow dress, intricate folds and cutout details, 8K UHD photorealism, film grain, sharp focus on face and dress details.\n\nNegative prompt: deformed, blurry, low quality, cartoon, painting, over-saturated, plastic skin, altered face, different identity, extra limbs, bad anatomy, watermark, text.",
+  "image": "images/37026.jpg",
+  "thumb": "images/thumbs/37026.webp",
+  "likes": 30,
+  "person": false,
+  "seq": 5786,
+  "extraImages": [
+    "images/extra/37026-1.jpg",
+    "images/extra/37026-2.jpg"
+  ]
+}

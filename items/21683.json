@@ -1,0 +1,14 @@
+{
+  "id": "21683",
+  "title": "牛仔夹克杂志海报，撕纸拼贴构图",
+  "category": "人像写真",
+  "subcategory": "高端女性杂志",
+  "width": 670,
+  "height": 1200,
+  "prompt": "( 使用上传的照片以获得精确的面部和发型 )\n{\n\"prompt_name\": \"LUXURY_VOGUE_TORN_PAPER_EDITORIAL\",\n\"style_analysis\": {\n\"gender\": \"女性\",\n\"camera_angle\": \"混合时尚人像构图，包含特写剪裁层\",\n\"pose\": \"优雅的杂志大片姿势，手部姿态柔和，体态流畅\",\n\"lens_feel\": \"85mm 奢华时尚镜头，面部焦点清晰\",\n\"expression\": \"冷静、梦幻、精致的奢华氛围\",\n\"hair\": \"长直发，与原图一致，带有自然的风吹感\",\n\"outfit\": \"牛仔夹克，极简奢华时尚造型，高级配饰\",\n\"lighting\": \"柔和的摄影棚灯光，高光干净，阴影平衡\",\n\"color_palette\": \"皇家蓝、白色、柔和肤色、深海军蓝点缀\",\n\"background\": \"极简大胆的蓝色杂志背景，配合层叠排版\",\n\"effects\": \"撕纸拼贴层，杂志剪报构图，光面时尚质感\",\n\"mood\": \"高级时尚 Vogue 杂志大片，奢华韩系时尚广告美学\"\n},\n\"generated_prompt\": \"创作一张超写实的奢华 Vogue 风格杂志海报，使用上传的面部作为精确的身份参考。10000% 保留面部特征、下颌线、眼睛、嘴唇、皮肤纹理、发际线和自然不对称感，零变形。设计精美的杂志拼贴构图，包含撕纸层、优雅的面部特写剪裁、与原图一致的飘逸发型、柔和的杂志大片手部姿势、牛仔奢华时尚造型、极简配饰、大胆的皇家蓝背景、超大排版布局、光面杂志美学、干净的摄影棚灯光、柔和的电影感阴影、高级韩系时尚广告氛围、超细腻的皮肤和织物纹理、清晰的面部焦点、奢华杂志构图、16K 超高清、9:16 竖屏。\",\n\"signature\": {\n\"text\": \"@SHARMA_BEATS_AI\",\n\"font_style\": \"Autography\",\n\"placement\": \"左下角\"\n},\n\"identity_lock\": {\n\"source\": \"uploaded_user_image\",\n\"strength\": \"最大化\",\n\"preserve\": [\n\"精确的面部结构\",\n\"肤色\",\n\"眼睛\",\n\"鼻子\",\n\"嘴唇\",\n\"头发纹理\",\n\"自然的脸部细节\"\n],\n\"forbidden\": [\n\"面部变形\",\n\"美颜滤镜\",\n\"AI 磨皮\",\n\"身份偏移\",\n\"剪切粘贴式的面部效果\"\n]\n},\n\"negative_prompt\": [\n\"动漫\",\n\"卡通\",\n\"CGI\",\n\"3D 渲染\",\n\"模糊\",\n\"低质量\",\n\"解剖结构错误\",\n\"多余的手指\",\n\"塑料感皮肤\",\n\"水印\",\n\"文字伪影\",\n\"面部不匹配\",\n\"过度锐化\",\n\"平淡的灯光\"\n],\n\"output_settings\": {\n\"quality\": \"16K 超高清\",\n\"aspect_ratio\": \"9:16\",\n\"realism\": \"超写实奢华杂志大片\",\n\"style_accuracy\": \"完全一致\"\n}\n}{\n\"task\": \"带面部锁定的精确风格重现\",\n\"input\": {\n\"style_prompt\": \"在此粘贴生成的风格 JSON\",\n\"face_image\": \"uploaded_user_image\"\n},\n\n\"identity_lock\": {\n\"source\": \"uploaded_user_image\",\n\"strength\": \"最大化\",\n\"preserve\": [\n\"精确的面部结构\",\n\"肤色\",\n\"眼睛/鼻子/嘴唇\",\n\"自然纹理\",\n\"头发 (无变化)\"\n],\n\"forbidden\": [\n\"面部改变\",\n\"美颜滤镜\",\n\"重塑\",\n\"AI 磨皮\"\n]\n},\n\n\"generation_rules\": [\n\"应用 style_prompt 中 100% 相同的风格\",\n\"保持精确的姿势、灯光和构图\",\n\"匹配主体大小和取景\",\n\"自然融合面部 (无剪切粘贴感)\"\n],\n\n\"output\": {\n\"quality\": \"16K 超高清\",\n\"aspect_ratio\": \"9:16\",\n\"realism\": \"超写实，无 AI 痕迹\"\n},\n\n\"negative\": [\n\"卡通、动漫、CGI、模糊、畸变、水印、文字、解剖结构错误、面部不匹配\"\n]\n}",
+  "image": "images/21683.jpg",
+  "thumb": "images/thumbs/21683.webp",
+  "likes": 70,
+  "person": false,
+  "seq": 1012
+}

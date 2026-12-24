@@ -1,0 +1,14 @@
+{
+  "id": "14119",
+  "title": "雷电将军Cosplay上海漫展自拍",
+  "category": "游戏",
+  "subcategory": "原神",
+  "width": 1179,
+  "height": 884,
+  "prompt": "{argument name=\"event\" default=\"上海漫展\"} 上的 {argument name=\"character\" default=\"雷电将军\"}《原神》Cosplay 自拍",
+  "image": "images/14119.jpg",
+  "thumb": "images/thumbs/14119.webp",
+  "likes": 34,
+  "person": false,
+  "seq": 7383
+}

@@ -1,0 +1,14 @@
+{
+  "id": "22579",
+  "title": "南亚女性时尚肖像拼贴",
+  "category": "海报设计",
+  "subcategory": "9宫格",
+  "width": 800,
+  "height": 1200,
+  "prompt": "一张高质量的时尚肖像拼贴，主角是一位年轻的 {argument name=\"ethnicity\" default=\"南亚裔\"} 女性，留着 {argument name=\"hair style\" default=\"深棕色波浪卷发\"}，戴着眼镜，笑容温暖。她穿着一件鲜艳的 {argument name=\"shirt color\" default=\"米白色\"} 超大号衬衫，胸前口袋带有 {argument name=\"patch type\" default=\"可爱的熊猫贴片\"}，下身搭配高腰阔腿黑色牛仔裤。她穿着干净的白色厚底运动鞋，并佩戴着一块精致的手表。",
+  "image": "images/22579.jpg",
+  "thumb": "images/thumbs/22579.webp",
+  "likes": 51,
+  "person": false,
+  "seq": 4342
+}

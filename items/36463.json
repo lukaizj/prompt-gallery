@@ -1,0 +1,14 @@
+{
+  "id": "36463",
+  "title": "票据风格AI配图生成器",
+  "category": "海报设计",
+  "subcategory": "多文字海报",
+  "width": 3168,
+  "height": 1267,
+  "prompt": "前几天我经常一种票据风格的提示词帮我的内容生成图片，很多朋友一直问啥时候发。\n\n终于腾出手来折腾一下，把这个风格打包成了一个为你的文章生成配图和封面的 Skills。\n\n这也是我为自己做的内容生产 Skills 系统中的一部分。\n\n**所以这篇内容既有图片提示词也有 Skills，你可以选择自己喜欢的方式使用。**\n\n**这个 Skills 的项目地址：https://github.com/op7418/Document-illustrator-skill**\n\n这个 Skills 具体的功能有：\n\n比如我前几天分享的 Cursor 关于 AI 编程概念的文章配图就是用这个生成的。\n\n**简直是发小红书、微信图文、抖音图文的神器！**\n\n**目前 Skills 里面内置了三套风格：票据风格、矢量插画风格、渐变玻璃卡片风格。**\n\n大家可以按照自己的喜好让模型生成对应风格的图片。\n\n接下来说一下怎么用。\n\n你可以直接打开终端输入这段代码然后回车就行，他会自动安装。\n\n安装完成之后你需要跟着 AI 的引导在 .env 文件里面填写你的 AI Studio API Key。\n\n这里获取 API Key：aistudio.google.com/api-keys\n\n因为调用的 Nano Banana Pro，所以你的 API 需要开启付费哈。\n\n之后就在 Claude Code 里面跟他聊天就行：\n\n“帮我用 /document-illustrator 这个Skills为 @\"文档名称\" 这个文档生成配图”\n\n之后他就会让你选择一些选项，确保生成的图片符合你的要求。\n\n在之后等待就行。\n\n当然你要说我实在是不想用这个 Skills，我想要从自己的的渠道生成图片。\n\n**也可以的，直接从下面这里复制提示词使用，其实就是我在去年三月发的给模型写代码的提示词。**\n\n然后图片生成也可以用，这里可以看到 Nano Banana Pro 这模型有多强大。\n\n好了，这就是今天的内容。\n\n如果你感兴趣的话，也可以直接访问这个 GitHub （https://github.com/op7418/Document-illustrator-skill）项目，帮我点一个 Star。\n\n**或者直接在这里帮我转发一下。毕竟这年头，像藏师傅这么大方的人不多了。**\n\n感谢各位！",
+  "image": "images/36463.jpg",
+  "thumb": "images/thumbs/36463.webp",
+  "likes": 0,
+  "person": false,
+  "seq": 5013
+}

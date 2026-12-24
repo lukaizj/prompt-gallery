@@ -1,0 +1,1 @@
+制作一张高影响力的电商产品信息图，展示“{argument name="product name" default="Apple Pods Pro 3"}” {argument name="product type" default="无线耳机"}。

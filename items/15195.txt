@@ -1,0 +1,1 @@
+绘制一幅宋代工笔画，以呈现“{argument name="philosophical concept" default="不为毁誉所动，不为谗言所惧，循道而行，正身自持。"}”的艺术意境。并添加文字和说明。

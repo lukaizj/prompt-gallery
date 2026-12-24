@@ -1,0 +1,14 @@
+{
+  "id": "26130",
+  "title": "暗黑女王封面解析",
+  "category": "人像写真",
+  "subcategory": "高端女性杂志",
+  "width": 960,
+  "height": 1200,
+  "prompt": "{argument name=\"outfit\" default=\"黑色礼服\"}, {argument name=\"weapon\" default=\"长剑\"}, {argument name=\"makeup\" default=\"红唇\"}, 蕾丝",
+  "image": "images/26130.jpg",
+  "thumb": "images/thumbs/26130.webp",
+  "likes": 27,
+  "person": false,
+  "seq": 1169
+}

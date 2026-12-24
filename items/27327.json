@@ -1,0 +1,14 @@
+{
+  "id": "27327",
+  "title": "夏日时尚海报：红框墨镜少女，棕榈树影",
+  "category": "人像写真",
+  "subcategory": "高端女性杂志",
+  "width": 960,
+  "height": 1200,
+  "prompt": "宽幅夏日时尚海报，{argument name=\"subject\" default=\"留着赤褐色头发、戴着红色圆框墨镜的年轻女性\"}，斑驳的棕榈树影投射在脸上，右下角有向上延伸的青色花朵，深邃的电影级琥珀色调，分割式构图，左侧为简洁的黑色面板，印有巨大的做旧金色垂直文字 \"{argument name=\"text\" default=\"SUMMER\"}\"，下方配有一句醒目的单行引语，留白充裕以保持清晰的层级感，4:5 垂直构图 --ar 4:5 --v 6",
+  "image": "images/27327.jpg",
+  "thumb": "images/thumbs/27327.webp",
+  "likes": 33,
+  "person": false,
+  "seq": 1230
+}

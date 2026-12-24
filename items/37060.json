@@ -1,0 +1,19 @@
+{
+  "id": "37060",
+  "title": "东亚少女肖像，50mm镜头，f/2.0光圈",
+  "category": "性感写真",
+  "subcategory": "不漏诱惑",
+  "width": 1024,
+  "height": 1536,
+  "prompt": "A medium portrait captured with a 50mm lens at f/2.0. The subject is a young East Asian woman, early 20s, with soft rounded facial features — high cheekbones, almond-shaped dark eyes, natural thin brows, and slight visible pores on the nose bridge. Her lips carry only a faint nude gloss, skin has a natural dewy texture with no digital smoothing applied. She wears an oversized white cotton button-down shirt that has slipped slightly off her left shoulder, hem at mid-thigh — the fabric draping with natural relaxed weight, not styled. She is positioned slightly left of center in a three-quarter body frame, arms raised loosely gathering loose black hair, head tilted softly to the right. The primary light source is cool diffused morning light entering through a Japanese shoji paper screen window directly to her left — blue-white color temperature approximately 5000K, no directional cast shadows, soft even wrap-around fill across her entire figure. The room behind her is a minimal Japanese interior: bare light oak wood floor, plain white walls with no decoration or furniture visible. Photographic texture and quality: subtle ISO 400 film grain visible in darker fabric folds and shadow areas, faint halation bloom in brightest window-side highlights, Kodak Ultramax 400 color profile — cool teal cast in shadows, desaturated neutral midtones, barely overexposed specular highlights. Avoid: AI-smoothed plastic skin, geometrically perfect hair placement, oversaturated colors, studio glamour lighting.",
+  "image": "images/37060.jpg",
+  "thumb": "images/thumbs/37060.webp",
+  "likes": 59,
+  "person": false,
+  "seq": 5792,
+  "extraImages": [
+    "images/extra/37060-1.jpg",
+    "images/extra/37060-2.jpg",
+    "images/extra/37060-3.jpg"
+  ]
+}

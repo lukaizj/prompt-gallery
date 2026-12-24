@@ -1,0 +1,14 @@
+{
+  "id": "19668",
+  "title": "版画美学情侣阅读，粗线扭曲，柔和色调海报",
+  "category": "插画艺术",
+  "subcategory": "治愈风格",
+  "width": 848,
+  "height": 1200,
+  "prompt": "生成一个 {argument name=\"subject\" default=\"背靠背阅读的情侣\"}，采用清晰的版画美学风格，具有粗线条和自然的扭曲效果。包含 {argument name=\"color tone\" default=\"柔和色调\"}、复古印刷质感、轻微错位的墨层以及粗糙的纸张纹理。构图呈现宁静的海报风格，留有充足的负空间。道具和背景保持极简。配色方案：{argument name=\"color count\" default=\"2–3 种颜色\"}。",
+  "image": "images/19668.jpg",
+  "thumb": "images/thumbs/19668.webp",
+  "likes": 9,
+  "person": false,
+  "seq": 6624
+}

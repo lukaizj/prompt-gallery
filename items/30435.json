@@ -1,0 +1,19 @@
+{
+  "id": "30435",
+  "title": "黑色世界杯海报设计",
+  "category": "其他",
+  "subcategory": "其他/未归类",
+  "width": 1122,
+  "height": 1402,
+  "prompt": "世界杯主题黑色风格",
+  "image": "images/30435.jpg",
+  "thumb": "images/thumbs/30435.webp",
+  "likes": 27,
+  "person": false,
+  "seq": 7063,
+  "extraImages": [
+    "images/extra/30435-1.jpg",
+    "images/extra/30435-2.jpg",
+    "images/extra/30435-3.jpg"
+  ]
+}

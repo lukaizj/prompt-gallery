@@ -1,0 +1,14 @@
+{
+  "id": "25395",
+  "title": "地铁中女性低头看手机纪实照",
+  "category": "随手拍",
+  "subcategory": "随手拍",
+  "width": 900,
+  "height": 1200,
+  "prompt": "一张令人惊艳的 {argument name=\"subject\" default=\"女性\"} 低头看着她的 {argument name=\"device\" default=\"智能手机\"}，同时乘坐 {argument name=\"location\" default=\"地铁\"} 的照片，采用纪实街拍风格拍摄。",
+  "image": "images/25395.jpg",
+  "thumb": "images/thumbs/25395.webp",
+  "likes": 35,
+  "person": false,
+  "seq": 6098
+}

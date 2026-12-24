@@ -1,0 +1,17 @@
+{
+  "id": "36825",
+  "title": "名作品质，橙发蓝眼少女，动态姿态，鲜明轮廓",
+  "category": "动漫二次元",
+  "subcategory": "动漫个人海报",
+  "width": 768,
+  "height": 1368,
+  "prompt": "masterpiece, best quality,\nsouryuu_asuka_langley, 1girl, solo, long orange hair, blue eyes,\n(kubo_tite_artstyle:1.0), (murata_yuusuke:0.9),\ndynamic_pose, bold_outlines, high_contrast",
+  "image": "images/36825.png",
+  "thumb": "images/thumbs/36825.webp",
+  "likes": 0,
+  "person": false,
+  "seq": 3897,
+  "extraImages": [
+    "images/extra/36825-1.png"
+  ]
+}

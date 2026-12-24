@@ -1,0 +1,14 @@
+{
+  "id": "22709",
+  "title": "照片元素标注，手绘轮廓，简短文案",
+  "category": "插画艺术",
+  "subcategory": "手绘标注",
+  "width": 801,
+  "height": 1200,
+  "prompt": "观察照片中的元素，并为每个元素添加富有意义的手绘标注。使用 {argument name=\"line color\" default=\"white\"} 颜色和 {argument name=\"line style\" default=\"rough\"} 风格的线条勾勒轮廓，保持装饰 {argument name=\"decoration amount\" default=\"minimal\"}，并添加与氛围相符的简短文案。",
+  "image": "images/22709.jpg",
+  "thumb": "images/thumbs/22709.webp",
+  "likes": 49,
+  "person": false,
+  "seq": 6701
+}

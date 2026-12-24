@@ -1,0 +1,14 @@
+{
+  "id": "37067",
+  "title": "封面：超写实杂志封面，统一女性肖像，奢华美妆",
+  "category": "海报设计",
+  "subcategory": "艺术女性海报",
+  "width": 1122,
+  "height": 1402,
+  "prompt": "Use the uploaded reference image as the exact face reference. Preserve identical facial features, skin tone, proportions, and expression in every portrait.\nCreate an ultra-realistic luxury beauty magazine cover for [MAGAZINE NAME] – BEAUTY ISSUE with 1 large hero portrait + 3 smaller portraits (close-up, three-quarter, side profile), all featuring the same woman.\n\nSoft-glam makeup, glowing skin, glossy nude lips, soft waves, gold jewelry, champagne & ivory tones. Luxury gold foil masthead, premium headlines, collector's badge, barcode, matte paper, embossed typography.\nPhotorealistic 8K, soft beauty lighting, realistic skin pores.\nNegative: different face, inconsistent identity, full body, CGI, anime, illustration, plastic skin, blur, text artifacts.",
+  "image": "images/37067.jpg",
+  "thumb": "images/thumbs/37067.webp",
+  "likes": 94,
+  "person": false,
+  "seq": 5058
+}

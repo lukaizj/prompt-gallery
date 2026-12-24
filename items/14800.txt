@@ -1,0 +1,1 @@
+游戏内截图 {argument name="game title" default="battlefield 6"}

@@ -1,0 +1,19 @@
+{
+  "id": "30389",
+  "title": "极简风衣女，手持细剑，银手套，黑白银封面",
+  "category": "人像写真",
+  "subcategory": "高端女性杂志",
+  "width": 1122,
+  "height": 1402,
+  "prompt": "白色极简棚拍背景，成年东亚女性，黑色长发微湿凌乱，冷淡眼神，黑色长风衣 / 黑色衬衫，腰带收腰，银色机械手套，手持细剑 / 西洋剑，黑白银配色，高级时尚杂志封面风，冷白光，干净构图，大面积留白，优雅但有压迫感，真实摄影质感，细腻皮肤，轻微发丝凌乱，Vogue editorial style，large serif typography，minimal English layout，silence focus precision，noir edition，8K，high fashion portrait\n\n反向词：\n\n低清晰度，脸崩，手指错误，肢体扭曲，比例奇怪，塑料皮肤，过度磨皮，廉价特效，杂乱背景，文字乱码，水印，logo，过曝，脏乱构图，AI感太重",
+  "image": "images/30389.jpg",
+  "thumb": "images/thumbs/30389.webp",
+  "likes": 61,
+  "person": false,
+  "seq": 1459,
+  "extraImages": [
+    "images/extra/30389-1.jpg",
+    "images/extra/30389-2.jpg",
+    "images/extra/30389-3.jpg"
+  ]
+}

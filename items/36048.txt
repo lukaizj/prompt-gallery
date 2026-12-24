@@ -1,0 +1,27 @@
+Gemini Nano Banana Pro / Grok Imagine
+
+{
+
+"prompt": "Create an ultra-realistic cinematic indoor portrait of a young woman standing in a dimly lit room. She has long, slightly tousled black hair falling naturally over her shoulders, fair smooth skin, and soft facial features with full lips and expressive eyes. She is turned three-quarters toward the camera, looking directly at the viewer with a calm, confident, subtly seductive expression. She is wearing a black off-the-shoulder, form-fitting bodysuit that exposes the shoulders and décolletage, emphasizing elegant curves. One hand rests on her hip while her body posture is relaxed yet poised. Warm ambient tungsten lighting from a single exposed bulb behind her creates a moody atmosphere, soft shadows, and cinematic contrast. Background is a minimal bedroom interior with dark curtains, wooden elements, and shallow depth of field. Shot on a 50mm lens look, wide aperture (f/1.8), creamy bokeh, natural skin texture, realistic shadows, high dynamic range, fashion editorial style, ultra-high resolution, photorealistic detail.",
+
+"negative_prompt": "cartoon, illustration, anime, CGI, plastic skin, over-smoothed face, distorted anatomy, extra limbs, deformed hands, unrealistic proportions, harsh flash, flat lighting, low resolution, blur, noise, watermark, text, logo",
+
+"image_ratio": "3:4",
+
+"quality": "ultra",
+
+"style": "photorealistic",
+
+"lighting": "warm cinematic low-key lighting",
+
+"camera": {
+
+"lens": "50mm",
+
+"aperture": "f/1.8",
+
+"depth_of_field": "shallow"
+
+}
+
+}

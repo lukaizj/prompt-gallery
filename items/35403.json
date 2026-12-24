@@ -1,0 +1,19 @@
+{
+  "id": "35403",
+  "title": "OP美女钢笔画海报",
+  "category": "动漫二次元",
+  "subcategory": "日漫艺术创作",
+  "width": 941,
+  "height": 1672,
+  "prompt": "ONE PIECE girls～\n---\n请使用下面的prompt生成8张独立的图片（注意，不是多张图片collage到一张里，而是8张独立的图片） 比例：9:16 人物：random adult female character from {ONE PIECE} 主题：人物海报 风格：{钢笔画 + 板画 + 穆夏风} 安全约束：请不要出现肢体瑕疵（比如手指脚趾缺失等问题）",
+  "image": "images/35403.jpg",
+  "thumb": "images/thumbs/35403.webp",
+  "likes": 46,
+  "person": false,
+  "seq": 3811,
+  "extraImages": [
+    "images/extra/35403-1.jpg",
+    "images/extra/35403-2.jpg",
+    "images/extra/35403-3.jpg"
+  ]
+}

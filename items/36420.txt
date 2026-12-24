@@ -1,0 +1,139 @@
+アニメ系のコンセプトアート
+Prompt:
+visual_blueprint:
+  identity:
+    medium: "High-end digital graphic design / Sci-Fi promotional poster"
+    genre: "Hard Sci-Fi / Cyberpunk"
+    style: "Typographic maximalism, Anime aesthetics, Constructivist design"
+    essence: >
+      A visually dense, information-overloaded sci-fi graphic. It depicts a 
+      high-tech narrative through a chaotic yet structured collage of text 
+      and character art, strictly adhering to a black, white, and red palette.
+
+  subject:
+    primary:
+      description: >
+        A new fictional character: A cybernetically enhanced young woman (Bishoujo)
+        functioning as a tactical operator. She has sleek, asymmetrical white hair 
+        with red digital streaks. She wears a futuristic, form-fitting tactical 
+        bodysuit (tech-wear aesthetic) with visible mechanical joints on her arms 
+        and neck. She holds a heavy, railgun-style sci-fi weapon.
+      
+      surface:
+        materials: "Carbon fiber armor, glossy latex, metallic cybernetics, glowing interfaces"
+        textures: "Clean digital rendering with halftone shading accents"
+        finish: "Matte skin vs. glossy armor"
+        condition: "Battle-ready, cool, calculated"
+      
+      colors:
+        primary: "Black (Armor, gear)"
+        secondary: "White (Hair, skin, accent panels)"
+        accents: "Red (Eyes, weapon glow, interface lights)"
+        
+    secondary_elements:
+      - description: "Floating HUD Interface"
+        relationship: "Surrounding the character's head, displaying dense data"
+      - description: "Heavy Railgun Weapon"
+        relationship: "Held across the body, integrated with cables"
+
+  environment:
+    setting:
+      location: "Virtual Data Space / Cockpit Interface"
+      depth: "Compressed graphic layers, no vanishing point"
+      
+    atmosphere:
+      mood: "Urgent, Technocratic, Oppressive Information Density"
+      effects: "Digital noise, glitch artifacts, scanlines, floating particulates"
+      
+    background:
+      description: >
+        A sheer wall of typography. System specs, boot sequences, error logs, 
+        and massive geometric shapes. No empty space—every inch is filled with 
+        graphic design elements.
+      focus: "Sharp throughout (Graphic style)"
+
+  composition:
+    framing:
+      strategy: "Typographic grid system, cluttered but hierarchical"
+      viewpoint: "Eye-level, confronting the viewer"
+      
+    hierarchy:
+      focal_point: "Character's red eyes amidst the monochrome text"
+      flow: "Eye jumps between the massive title text and the detailed weapon mechanisms"
+      balance: "Asymmetrical tension created by text weight"
+
+  lighting:
+    primary:
+      source: "Self-illuminated graphic elements"
+      direction: "Frontal, flat lighting style"
+      quality: "Artificial, screen-like glow"
+      
+    shadows:
+      density: "Ink black shadows (Comic style)"
+      edges: "Razor sharp"
+      
+    overall:
+      key: "High contrast"
+      contrast: "Maximum possible (Binary black/white)"
+
+  color:
+    palette:
+      dominant: "Black, White"
+      accent: "Vivid Crimson Red (#FF0000)"
+      neutrals: "None (Strict tri-color)"
+      
+    characteristics:
+      saturation: "Zero saturation except for the red channel"
+      harmony: "Aggressive graphic contrast"
+      
+    treatment: "Posterized, Screen-printed look"
+
+  text_and_symbols:
+    text:
+      - content: "RED_PROTOCOL // SYSTEM OVERRIDE"
+        typography: "Gothic/Industrial sans-serif, massive scale"
+        placement: "Background header and footer, cropped by frame"
+      - content: "WARNING: CRITICAL FAILURE / UNAUTHORIZED ACCESS"
+        typography: "Repeated warning tape style"
+        placement: "Diagonal stripes across background"
+      - content: "Machine code, hex dumps, binary streams"
+        typography: "Monospace, tiny font size, high density"
+        placement: "Filling all negative space"
+      - content: "NO SIGNAL / DISCONNECTED / 404"
+        typography: "Glitch style"
+        placement: "Overlaid on character parts"
+        
+    symbols:
+      - type: "UI Elements"
+        description: "Crosshairs, battery indicators, radar grids, QR codes"
+        placement: "Scattered everywhere"
+      - type: "Fictional Logos"
+        description: "Corporation logos 'NEO-TECH', 'VOID CORP'"
+        placement: "On armor and corners"
+
+  exclusions:
+    anti_patterns: >
+      Maid outfits, animal ears, tails, fantasy elements, magic, soft focus, 
+      pastels, gradients, minimalism, clean backgrounds, Zenless Zone Zero specific designs.
+      
+    boundaries: >
+      Do not leave large empty spaces. 
+      Do not use colors other than Black, White, Red.
+      Do not make the text meaningless gibberish if possible (simulate data).
+
+  prompt:
+    core: >
+      A hyper-stylish, high-contrast Sci-Fi poster art featuring a new anime cyber-operative girl. 
+      Strict Black, White, and Vivid Red color palette. 
+      The subject is a cool, detached female cyborg with white hair and red ocular implants, wearing a sleek black tactical bodysuit with mechanical components. 
+      She is holding a futuristic railgun. 
+      
+      The image is defined by an overwhelming density of text and information. 
+      The background is a chaotic yet structured collage of massive industrial typography, warning labels, scrolling system logs, hex code, and schematics that fill every pixel of negative space. 
+      Words like "SYSTEM OVERRIDE", "WARNING", "PROTOCOL 7", and dense paragraphs of technical data create a wall of text behind and around her. 
+      Visual elements include halftone patterns, diagonal hazard stripes, barcode overlays, and HUD interfaces. 
+      The aesthetic is "Typographic Brutalism" meets "Anime Cyberpunk." 
+      Flat, vector-like shading with sharp edges.
+      
+    critical_elements: >
+      Overwhelming text density (Typography Maximalism), Black/White/Red palette, Cyberpunk Bishoujo subject, Sci-Fi HUD elements, Warning stripes, No maid elements.

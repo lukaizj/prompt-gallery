@@ -1,0 +1,14 @@
+{
+  "id": "17584",
+  "title": "数字线条厚涂，简约唇部变形",
+  "category": "插画艺术",
+  "subcategory": "漫画",
+  "width": 900,
+  "height": 1200,
+  "prompt": "数字线条与着色，使用 {argument name=\"painting style\" default=\"厚涂\"}。{argument name=\"aesthetic\" default=\"简约流畅的线条与着色\"}。整个画面应保持简洁，避免杂乱。使用唇部不明显的变形处理。无文字。",
+  "image": "images/17584.jpg",
+  "thumb": "images/thumbs/17584.webp",
+  "likes": 16,
+  "person": false,
+  "seq": 6564
+}

@@ -1,0 +1,14 @@
+{
+  "id": "13985",
+  "title": "平假名拆解图：兔子学习表",
+  "category": "插画艺术",
+  "subcategory": "人or物拆解",
+  "width": 1091,
+  "height": 1200,
+  "prompt": "{argument name=\"animal\" default=\"rabbit\"} {argument name=\"character type\" default=\"hiragana\"} 学习表（浅色版）",
+  "image": "images/13985.jpg",
+  "thumb": "images/thumbs/13985.webp",
+  "likes": 23,
+  "person": false,
+  "seq": 6487
+}

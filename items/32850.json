@@ -1,0 +1,17 @@
+{
+  "id": "32850",
+  "title": "新中式服装，美少女光影剪影",
+  "category": "人像写真",
+  "subcategory": "时尚摄影",
+  "width": 941,
+  "height": 1672,
+  "prompt": "竖版 9:16，新中式服装，美少女，上白下黑，上面隐约透明，背景是锦簇花团",
+  "image": "images/32850.png",
+  "thumb": "images/thumbs/32850.webp",
+  "likes": 6,
+  "person": false,
+  "seq": 1727,
+  "extraImages": [
+    "images/extra/32850-1.png"
+  ]
+}

@@ -1,0 +1,16 @@
+1. 人物特征
+主体： 1girl, solo, young woman, pale skin (白皙皮肤), delicate face (精致面容), small chin (小下巴).
+发型： black hair (黑发), long hair (长发), twin tails (双马尾), hime cut (姬发式/公主切 - 关键特征，指脸颊两侧切平的头发), blunt bangs (齐刘海).
+配饰（头部）： black cat ears (黑猫耳), animal ears (兽耳), hair ornament (发饰).
+2. 服装与配饰
+上衣： black latex corset (黑色乳胶/漆皮紧身胸衣), shiny clothes (光泽感衣服), wet look (湿润/油亮质感), front zipper (前拉链), strapless (无肩带/抹胸), cleavage (乳沟), tight fitting (紧身).
+颈部： black choker (黑色项圈), leather collar (皮质项圈), bell (铃铛), metal ring (金属环).
+手部细节： long fingernails (长指甲), sharp nails (尖指甲), hands on chest (手放在胸口), manicure (美甲).
+3. 妆容风格
+眼妆： heavy blush (重腮红), red blush under eyes (眼下红晕), igari makeup (宿醉妆/微醺妆), droopy eyes (下垂眼), long eyelashes (长睫毛), pink eyeshadow (粉色眼影).
+唇妆： glossy lips (光泽嘴唇), plump lips (饱满嘴唇), coral lips (珊瑚色嘴唇), slightly open mouth (微张的嘴).
+4. 氛围与画质
+风格： gothic lolita influence (哥特萝莉影响), cyberpunk aesthetic (赛博朋克美学), cosplay, anime style (动漫风格), 2.5d (2.5次元).
+光影： soft lighting (柔光), indoor lighting (室内光), depth of field (景深/背景虚化).
+质量： masterpiece, best quality, highly detailed, photorealistic texture (照片级纹理 - 特别是针对漆皮材质).
+masterpiece, best quality, ultra-detailed, 8k, photorealistic, soft lighting, cinematic lighting, depth of field, sharp focus on eyes, dreamy atmosphere.

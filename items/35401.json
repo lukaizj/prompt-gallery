@@ -1,0 +1,19 @@
+{
+  "id": "35401",
+  "title": "NARUTO女侠海报，竹韵侠影",
+  "category": "动漫二次元",
+  "subcategory": "日漫艺术创作",
+  "width": 941,
+  "height": 1672,
+  "prompt": "NARUTO girls～\n---\n请使用下面的prompt生成8张独立的图片（注意，不是多张图片collage到一张里，而是8张独立的图片）\n比例：9:16\n人物：random adult female character from {NARUTO}\n主题：人物海报\n风格：{竹艺}\n安全约束：请不要出现肢体瑕疵（比如手指脚趾缺失等问题）",
+  "image": "images/35401.jpg",
+  "thumb": "images/thumbs/35401.webp",
+  "likes": 79,
+  "person": false,
+  "seq": 3809,
+  "extraImages": [
+    "images/extra/35401-1.jpg",
+    "images/extra/35401-2.jpg",
+    "images/extra/35401-3.jpg"
+  ]
+}

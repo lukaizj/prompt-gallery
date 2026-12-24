@@ -1,0 +1,14 @@
+{
+  "id": "23439",
+  "title": "高端抹茶饮铝罐设计",
+  "category": "海报设计",
+  "subcategory": "饮料甜品海报",
+  "width": 960,
+  "height": 1200,
+  "prompt": "生成一个逼真的产品包装样机，用于名为“{argument name=\"brand name\" default=\"FOCUS LEAF\"}”的 {argument name=\"product type\" default=\"高端抹茶能量饮料\"}。场景：一个时尚的铝罐放置在哑光石材表面上，伴有柔和的清晨窗光。重要细节：日式极简主义设计，淡绿色与奶油色调，冷凝水珠，逼真的阴影。包含准确的标签文字：“FOCUS LEAF”、“MATCHA + L-THEANINE”、“ZERO SUGAR”、“12 FL OZ”。使用场景：产品概念设计。约束条件：所有文字拼写必须正确，不得添加额外的品牌名称，不得出现排版扭曲。",
+  "image": "images/23439.jpg",
+  "thumb": "images/thumbs/23439.webp",
+  "likes": 48,
+  "person": false,
+  "seq": 4380
+}

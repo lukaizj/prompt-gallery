@@ -1,0 +1,14 @@
+{
+  "id": "21528",
+  "title": "太空飞船仿生人插画",
+  "category": "动漫二次元",
+  "subcategory": "其他动漫",
+  "width": 960,
+  "height": 1200,
+  "prompt": "{argument name=\"location\" default=\"太空飞船\"} {argument name=\"subject\" default=\"女性仿生人\"}",
+  "image": "images/21528.jpg",
+  "thumb": "images/thumbs/21528.webp",
+  "likes": 37,
+  "person": false,
+  "seq": 3129
+}

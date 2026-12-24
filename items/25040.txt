@@ -1,0 +1,1 @@
+两人面对面在 {argument name="restaurant" default="海底捞"} 用餐。男生坐在对面，正使用 {argument name="phone model" default="iPhone 17 Pro Max"} 为女生拍照。

@@ -1,0 +1,14 @@
+{
+  "id": "14774",
+  "title": "瑞幸咖啡×《原神》纳西妲联名新品海报",
+  "category": "海报设计",
+  "subcategory": "饮料甜品海报",
+  "width": 800,
+  "height": 1200,
+  "prompt": "生成一张商业海报的品牌发布图片，内容为 {argument name=\"brand A\" default=\"瑞幸咖啡\"} 与 {argument name=\"brand B\" default=\"《原神》纳西妲\"} 的新产品联名。",
+  "image": "images/14774.jpg",
+  "thumb": "images/thumbs/14774.webp",
+  "likes": 12,
+  "person": false,
+  "seq": 4044
+}

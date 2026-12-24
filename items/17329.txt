@@ -1,0 +1,1 @@
+照片中的汽车伪装成了 {argument name="transformation target" default="Transformer"}；发挥你的想象力，展现出它 {argument name="transformation target" default="Transformer"} 的形态。

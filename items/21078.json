@@ -1,0 +1,14 @@
+{
+  "id": "21078",
+  "title": "比基尼模特写真，日本美女",
+  "category": "性感写真",
+  "subcategory": "大凶美女",
+  "width": 768,
+  "height": 1024,
+  "prompt": "{argument name=\"swimwear type\" default=\"泳装\"}, {argument name=\"aspect ratio\" default=\"3:4\"}, {argument name=\"model\" default=\"日本模特\"}, S 型曲线, 自然光线, 逼真的摄影质感",
+  "image": "images/21078.jpg",
+  "thumb": "images/thumbs/21078.webp",
+  "likes": 21,
+  "person": false,
+  "seq": 5094
+}

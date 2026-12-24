@@ -1,0 +1,1 @@
+曲线优美且比例协调的沙漏型身材，{argument name="expression" default="可爱俏皮"} 的眼神与表情，一位 {argument name="person" default="20 岁左右的成熟日本女模特"}，时尚海滩装扮，{argument name="style" default="电影海报"}

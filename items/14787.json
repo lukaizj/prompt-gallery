@@ -1,0 +1,14 @@
+{
+  "id": "14787",
+  "title": "三十女性品牌拆解图",
+  "category": "插画艺术",
+  "subcategory": "人or物拆解",
+  "width": 849,
+  "height": 1200,
+  "prompt": "为 {argument name=\"target audience\" default=\"30 多岁的女性\"} 创建一份具有 {argument name=\"brand style\" default=\"高端品牌感\"} 的品牌指南",
+  "image": "images/14787.jpg",
+  "thumb": "images/thumbs/14787.webp",
+  "likes": 53,
+  "person": false,
+  "seq": 6507
+}

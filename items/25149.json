@@ -1,0 +1,14 @@
+{
+  "id": "25149",
+  "title": "韩国少女棕发青柠夹，纯白墙前黑衣摆姿",
+  "category": "随手拍",
+  "subcategory": "随手拍",
+  "width": 960,
+  "height": 1200,
+  "prompt": "生成一张图片，主角是一位年轻的 {argument name=\"ethnicity\" default=\"韩国\"} 女性，留着中长款 {argument name=\"hair color\" default=\"棕色\"} 头发，两侧别着 {argument name=\"accent color\" default=\"青柠绿\"} 发夹。她以纯白墙面为背景摆出姿势，身穿黑色短款长袖上衣和黑色高腰裤，肩上斜挎着一个鲜艳的青柠绿蛇纹马鞍包。",
+  "image": "images/25149.jpg",
+  "thumb": "images/thumbs/25149.webp",
+  "likes": 58,
+  "person": false,
+  "seq": 6087
+}

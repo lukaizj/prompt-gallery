@@ -1,0 +1,51 @@
+If you had a chance to get one wish granted, what would you wish for?
+
+{PROMPT 👇🏻
+
+"title": "Shopping Version",
+
+"description": {
+
+"real_woman": {
+
+"appearance": "A real human woman wearing a stylish polka dot dress",
+
+"pose": "Holding shopping bags with a happy expression",
+
+"style": "Full photorealistic photography",
+
+"details": "Vibrant colors, sharp detail, realistic skin texture, natural lighting",
+
+"restriction": "Must remain photorealistic and not cartoon"
+
+},
+
+"background_comic": {
+
+"style": "Intricately detailed multi-panel black-and-white comic strip",
+
+"character": "Same woman depicted as a cartoon",
+
+"story_panels": [
+
+"Entering the store excitedly",
+
+"Fighting over sale items",
+
+"Trying ridiculous outfits",
+
+"Struggling with an overflowing cart",
+
+"Checking an empty wallet with a shocked expression"
+
+],
+
+"connection": "Comic narrative continues directly from her realistic shopping pose"
+
+},
+
+"overall_goal": "Create a seamless story where the photorealistic woman is the 'real moment' inside her own comic adventure"
+
+}
+
+}

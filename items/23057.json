@@ -1,0 +1,14 @@
+{
+  "id": "23057",
+  "title": "编辑级机甲概念艺术，科幻电影级风格化展示",
+  "category": "动漫二次元",
+  "subcategory": "角色板or三视图",
+  "width": 1200,
+  "height": 675,
+  "prompt": "根据以下输入，创作一个高端、非对称的编辑级角色概念展示：\n\n[STYLE]：{argument name=\"art style\" default=\"风格化 3D 电影级科幻动画 / 高细节高达风格机甲概念艺术\"}，具备清晰的机械面板线条、整洁的贴花以及氛围感光效",
+  "image": "images/23057.jpg",
+  "thumb": "images/thumbs/23057.webp",
+  "likes": 60,
+  "person": false,
+  "seq": 3222
+}

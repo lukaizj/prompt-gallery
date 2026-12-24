@@ -1,0 +1,14 @@
+{
+  "id": "27431",
+  "title": "烤芝士三明治拉丝瞬间",
+  "category": "产品电商",
+  "subcategory": "美食产品海报",
+  "width": 904,
+  "height": 1200,
+  "prompt": "一张电影感美食动作摄影作品，展示了双手将烤芝士三明治拉开的瞬间，长长的融化 {argument name=\"cheese type\" default=\"切达\"} 芝士丝在两半之间戏剧性地拉伸。烤面包边缘金黄酥脆，碎屑在半空中飘落，场景采用温暖舒适的光线照明，呈现出令人垂涎欲滴、高细节的微距美食摄影效果。",
+  "image": "images/27431.jpg",
+  "thumb": "images/thumbs/27431.webp",
+  "likes": 51,
+  "person": false,
+  "seq": 7226
+}

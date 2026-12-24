@@ -1,0 +1,39 @@
+Nano banana Pro on Gemini App 🔥
+
+Prompt: 
+{
+  "task": "text_to_image_generation",
+  "style_preset": "photographic",
+  "prompt_data": {
+    "subject": {
+      "description": "Ultra-realistic nighttime portrait of an elegant adult woman standing on a modern balcony overlooking a harbor.",
+      "appearance": "Fair skin, long soft platinum-blonde hair styled in loose, natural waves with realistic volume and individual strands visible. Delicate and symmetrical facial features, light eyes, natural brows, subtle eye makeup, and muted rose lipstick.",
+      "expression": "Calm, confident, and slightly seductive, with a relaxed gaze directed toward the camera.",
+      "wardrobe": "Form-fitting, sleeveless nude-beige satin dress with thin straps, hugging natural body proportions (no exaggeration). Fabric shows natural stretch, folds, and soft highlights.",
+      "accessories": "Holding a small silver crystal clutch bag in one hand, reflecting warm ambient light with realistic sparkle and texture.",
+      "pose": "One hand gently raised near her shoulder in a relaxed, graceful pose."
+    },
+    "environment": {
+      "setting": "High-rise balcony at night with warm indoor lighting spilling onto the terrace floor. Potted plants and railing visible in the foreground.",
+      "background": "Large illuminated luxury cruise ship docked, softly out of focus, with city lights and buildings creating depth and bokeh. Night sky is deep and clean, no noise."
+    },
+    "technical_specs": {
+      "lighting": "Cinematic mixed lighting — warm ambient balcony light on the subject’s skin, combined with cool city and ship lights in the background. Natural shadows under chin and arms, smooth light falloff.",
+      "camera": "Full-body to mid-length framing, eye-level perspective, shallow depth of field, DSLR photography look, 85mm lens feel, f/1.8.",
+      "focus": "Ultra-sharp focus on subject, background softly blurred.",
+      "aesthetic": "Professional fashion photography, luxury lifestyle editorial aesthetic."
+    },
+    "quality_assurance": [
+      "photorealistic",
+      "8K detail",
+      "true-to-life color grading",
+      "natural anatomy",
+      "realistic lighting physics",
+      "no AI artifacts",
+      "no distortion",
+      "authentic high-end night portrait shot"
+    ],
+    "full_combined_prompt": "Ultra-realistic nighttime portrait of an elegant adult woman standing on a modern balcony overlooking a harbor. She has fair skin and long, soft platinum-blonde hair styled in loose, natural waves. She is wearing a form-fitting, sleeveless nude-beige satin dress with thin straps and holds a small silver crystal clutch. Environment is a high-rise balcony at night with warm indoor lighting; background features a large illuminated luxury cruise ship, softly out of focus with city lights. Lighting is cinematic mixed lighting (warm ambient + cool city). Camera settings: 85mm lens feel, f/1.8, shallow depth of field, DSLR look. Professional fashion photography, luxury lifestyle editorial aesthetic, 8K detail, photorealistic."
+  },
+  "negative_prompt": "cartoon, CGI, anime, illustration, painting, plastic skin, over-smooth skin, distorted body, extra fingers, bad hands, fake lighting, unrealistic shadows, harsh flash, overexposed highlights, low resolution, blur, noise, watermark, text, logo"
+}

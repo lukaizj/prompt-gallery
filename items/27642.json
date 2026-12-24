@@ -1,0 +1,14 @@
+{
+  "id": "27642",
+  "title": "闪光灯手机抓拍：颗粒低光室内，昏暗氛围表情",
+  "category": "海报设计",
+  "subcategory": "9宫格",
+  "width": 675,
+  "height": 1199,
+  "prompt": "带有 {argument name=\"camera style\" default=\"复古 CCD 卡片相机\"} 质感的闪光灯手机快照：颗粒感十足的室内低光场景，杂乱昏暗的房间氛围，不经意的抓拍感，轻微的动态模糊，{argument name=\"subject\" default=\"年轻韩国女偶像\"} 带着柔和纯真的表情。",
+  "image": "images/27642.jpg",
+  "thumb": "images/thumbs/27642.webp",
+  "likes": 59,
+  "person": false,
+  "seq": 4582
+}

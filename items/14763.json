@@ -1,0 +1,14 @@
+{
+  "id": "14763",
+  "title": "古风直播间，琵琶弹唱赏金潮",
+  "category": "其他",
+  "subcategory": "直播画面",
+  "width": 900,
+  "height": 1200,
+  "prompt": "{argument name=\"character\" default=\"李师师\"} 的直播间，一位古风美女正在弹奏琵琶并演唱，直播间弹幕滚动着“{argument name=\"comment\" default=\"打赏 10,000\"}”。",
+  "image": "images/14763.jpg",
+  "thumb": "images/thumbs/14763.webp",
+  "likes": 56,
+  "person": false,
+  "seq": 6978
+}

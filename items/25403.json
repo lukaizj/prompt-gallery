@@ -1,0 +1,14 @@
+{
+  "id": "25403",
+  "title": "F1赛车设计图详览",
+  "category": "车辆机械",
+  "subcategory": "车",
+  "width": 1199,
+  "height": 675,
+  "prompt": "高度详细的 {argument name=\"vehicle\" default=\"F1 car\"} 设计图，\n概念展示布局，\n技术插图，\n角色 + 载具设计图，\n预演项目，\n照片级真实感渲染，\n多个角度与视图，\n生产级演示文稿，",
+  "image": "images/25403.jpg",
+  "thumb": "images/thumbs/25403.webp",
+  "likes": 73,
+  "person": false,
+  "seq": 7330
+}

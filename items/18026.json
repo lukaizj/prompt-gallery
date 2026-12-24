@@ -1,0 +1,14 @@
+{
+  "id": "18026",
+  "title": "现代亚模禅意封面，墨染渐变背景",
+  "category": "人像写真",
+  "subcategory": "高端女性杂志",
+  "width": 800,
+  "height": 1200,
+  "prompt": "Luxury editorial cover, title \"{argument name=\"magazine title\" default=\"ZEN MODE\"}\", featuring a conceptual portrait of a {argument name=\"subject\" default=\"modern Asian model\"},\n\nbackground with ink wash gradients and abstract brush textures, light mist atmosphere,\n\nflowing fabric inspired by traditional garments, minimal and contemporary styling,\n\nsoft cinematic lighting, low contrast, gallery-level composition,\n\n{argument name=\"color palette\" default=\"ink black, ivory, and muted gold palette\"},\n\nhigh fashion + contemporary art fusion, ultra refined, 8K --ar 2:3 --style raw",
+  "image": "images/18026.jpg",
+  "thumb": "images/thumbs/18026.webp",
+  "likes": 62,
+  "person": false,
+  "seq": 928
+}

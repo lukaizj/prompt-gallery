@@ -1,0 +1,19 @@
+{
+  "id": "35398",
+  "title": "忍者为糖：年画少女海报",
+  "category": "动漫二次元",
+  "subcategory": "日漫艺术创作",
+  "width": 941,
+  "height": 1672,
+  "prompt": "风格炼金术：{年画 + 棉花糖}\nONE PIECE girls～\n---\n请使用下面的prompt生成8张独立的图片（注意，不是多张图片collage到一张里，而是8张独立的图片）\n比例：9:16\n人物：random adult female character from {NARUTO}，吊带+短裙，身材苗条纤细；\n镜头：轻微低视角；\n主题：人物海报\n风格：{年画 + 棉花糖}\n安全约束：请不要出现肢体瑕疵（比如手指脚趾缺失等问题）",
+  "image": "images/35398.jpg",
+  "thumb": "images/thumbs/35398.webp",
+  "likes": 54,
+  "person": false,
+  "seq": 3806,
+  "extraImages": [
+    "images/extra/35398-1.jpg",
+    "images/extra/35398-2.jpg",
+    "images/extra/35398-3.jpg"
+  ]
+}

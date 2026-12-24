@@ -1,0 +1,14 @@
+{
+  "id": "13721",
+  "title": "刘亦菲手持直播标牌，抖音直播截图",
+  "category": "其他",
+  "subcategory": "直播画面",
+  "width": 675,
+  "height": 1199,
+  "prompt": "9:16 比例，生成一张抖音直播截图，画面人物为 {argument name=\"character\" default=\"刘亦菲\"}。她手中拿着一个标牌，上面写着 \"{argument name=\"sign text\" default=\"今晚直播，欢迎来和亦菲聊天！\"}\"",
+  "image": "images/13721.jpg",
+  "thumb": "images/thumbs/13721.webp",
+  "likes": 36,
+  "person": false,
+  "seq": 6944
+}

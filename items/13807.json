@@ -1,0 +1,14 @@
+{
+  "id": "13807",
+  "title": "动漫少女角色设计图解",
+  "category": "动漫二次元",
+  "subcategory": "角色板or三视图",
+  "width": 1128,
+  "height": 1200,
+  "prompt": "{\n  \"type\": \"动漫角色设计参考图表\",\n  \"header\": \"{argument name=\\\"document title\\\" default=\\\"❖ 角色设定资料 ❖\\\"}\",\n  \"character\": {\n    \"description\": \"{argument name=\\\"character description\\\" default=\\\"长双马尾动漫少女\\\"}\",\n    \"hair_color\": \"{argument name=\\\"hair color\\\" default=\\\"浅蓝色\\\"}\",\n    \"eye_color\": \"{argument name=\\\"eye color\\\" default=\\\"蓝色\\\"}\",\n    \"outfit\": \"{argument name=\\\"outfit style\\\" default=\\\"米色开衫、白色衬衫、蓝色领带、灰色格子裙、蓝色袜子、黑色乐福鞋\\\"}\"\n  },\n  \"layout\": {\n    \"left_column\": {\n      \"title\": \"三面图\",\n      \"description\": \"身高对照表（0cm-160cm）及全身姿势\",\n      \"count\": 3,\n      \"labels\": [\"正面\", \"侧面\", \"背面\"]\n    },\n    \"bottom_left_grid\": {\n      \"title\": \"服装细节\",\n      \"description\": \"包含文字说明和布料纹理的单项服装网格\",\n      \"count\": 6,\n      \"labels\": [\"衬衫\", \"领带\", \"开衫\", \"裙子\", \"袜子\", \"鞋子\"]\n    },\n    \"top_right\": {\n      \"title\": \"发型特征\",\n      \"description\": \"要点说明、发型角度特写及丝带细节\",\n      \"count\": 3,\n      \"labels\": [\"刘海与呆毛形状\", \"侧面\", \"背面（丝带结构）\"]\n    },\n    \"middle_right_color_bar\": {\n      \"title\": \"发色细节\",\n      \"description\": \"水平颜色渐变条\",\n      \"count\": 4,\n      \"labels\": [\"阴影\", \"底色\", \"高光\", \"强高光\"]\n    },\n    \"middle_right_eye\": {\n      \"title\": \"眼睛特征\",\n      \"description\": \"要点说明及眼睛特写插图\",\n      \"count\": 1,\n      \"labels\": [\"瞳孔特写\"]\n    },\n    \"middle_right_palette\": {\n      \"title\": \"整体配色\",\n      \"description\": \"要点说明及圆形色卡\",\n      \"count\": 9,\n      \"labels\": [\"头发\", \"瞳孔\", \"丝带（正面）\", \"丝带（背面）\", \"衬衫\", \"领带/袜子\", \"开衫\", \"裙子\", \"鞋子\"]\n    },\n    \"bottom_right_expressions\": {\n      \"title\": \"角色印象与设定意象\",\n      \"description\": \"表情特写\",\n      \"count\": 3,\n      \"labels\": [\"微笑\", \"生气\", \"得意\"]\n    }\n  }\n}",
+  "image": "images/13807.jpg",
+  "thumb": "images/thumbs/13807.webp",
+  "likes": 52,
+  "person": false,
+  "seq": 2707
+}

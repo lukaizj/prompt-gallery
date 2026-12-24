@@ -1,0 +1,14 @@
+{
+  "id": "13736",
+  "title": "输出：动漫角色设计文档：紫色眼眸剪影少女",
+  "category": "动漫二次元",
+  "subcategory": "角色板or三视图",
+  "width": 549,
+  "height": 1200,
+  "prompt": "{\n  \"type\": \"角色设计文档\",\n  \"header\": \"角色设计文档：{argument name=\\\"character name\\\" default=\\\"SHIBUYA SHION\\\"}\",\n  \"character\": {\n    \"hair\": \"{argument name=\\\"hair color\\\" default=\\\"黑色波波头，带有紫色挑染\\\"}\",\n    \"eyes\": \"紫色\",\n    \"outfit\": \"{argument name=\\\"hoodie color\\\" default=\\\"淡紫色\\\"} 超大款连帽衫，做旧牛仔短裤，黑色高帮帆布鞋，黑色双肩包\",\n    \"pose\": \"站姿，脸旁比出剪刀手，一只手插在连帽衫口袋里\"\n  },\n  \"layout\": {\n    \"centerpiece\": \"角色全身动漫插画\",\n    \"top_right\": \"角色背面平涂/线稿视图\",\n    \"left_panels\": {\n      \"count\": 3,\n      \"descriptions\": [\n        \"角色面部特写\",\n        \"黑色双肩包特写\",\n        \"黑色高帮帆布鞋特写\"\n      ]\n    },\n    \"text_blocks\": [\n      {\n        \"position\": \"左下角\",\n        \"content\": [\n          \"姓名：{argument name=\\\"character name\\\" default=\\\"SHIBUYA SHION\\\"}\",\n          \"简介：{argument name=\\\"profile description\\\" default=\\\"城市探索者 / 平面设计师\\\"}\",\n          \"年龄：20\"\n        ]\n      },\n      {\n        \"position\": \"底部中心页脚\",\n        \"content\": [\n          \"项目：{argument name=\\\"project name\\\" default=\\\"SHIBUYA ARTIST\\\"}\",\n          \"日期：2025 年 12 月\"\n        ]\n      }\n    ],\n    \"swatches\": {\n      \"color_palette\": {\n        \"count\": 5,\n        \"labels\": [\n          \"发色：深紫/黑色\",\n          \"眼色：紫色\",\n          \"连帽衫：淡紫色\",\n          \"牛仔：石磨蓝\",\n          \"鞋子：黑/白帆布\"\n        ]\n      },\n      \"material_textures\": {\n        \"count\": 5,\n        \"labels\": [\n          \"连帽衫面料（毛圈棉）\",\n          \"连帽衫面料（毛圈棉）\",\n          \"牛仔布（赤耳丹宁）\",\n          \"双肩包帆布（尼龙）\",\n          \"金属（枪灰色拉链）\"\n        ]\n      }\n    }\n  }\n}",
+  "image": "images/13736.jpg",
+  "thumb": "images/thumbs/13736.webp",
+  "likes": 62,
+  "person": false,
+  "seq": 2703
+}

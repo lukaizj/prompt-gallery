@@ -1,0 +1,27 @@
+Create image: use the attached image as the main facial reference with high precision. Preserve exact facial structure, natural asymmetry, skin tone, facial proportions, and recognizable features. Extreme tight beauty selfie, iPhone 17 Pro camera realism.
+
+A candid self-portrait inside a cozy lived-in bedroom. The subject is turned with her back mostly facing the camera while her face is shown in elegant side profile, looking softly to the side. She wears a deep purple ribbed backless cropped top with thin straps and a low open back, showing the connected body-art design clearly.
+
+The artwork is professional festival face painting inspired by henna-style ornamental linework. Fine black decorative swirls, dotted trails, teardrop shapes, curved filigree, small jewel-like accents, and delicate symmetrical motifs begin at the side of the face, flow down the neck, continue across the shoulder, wrap slightly onto the upper arm, and connect down the side of the back. The paint sits physically on top of the skin with visible brush texture, crisp linework, layered pigment, realistic cosmetic paint thickness, and natural skin interaction.
+
+POSE / ANGLE:
+Strong handheld Dutch angle. Back facing the camera, head turned sideways into a clean side-profile view. One hand rests softly on the opposite shoulder to guide attention toward the shoulder and arm paint. Relaxed, elegant, candid bedroom pose.
+
+SHOT / FRAMING:
+Medium-close self-portrait, not extreme tight. Upper body, back, side profile, neck, shoulder, and arm are visible. Crop can cut part of the hair, lower back, or elbow naturally. The paint connection from face to neck to shoulder to back must remain readable.
+
+SKIN / MAKEUP:
+Rosy complexion with Korean glass skin and pinkish glow. Dewy hydrated skin, visible pores, glossy lips, highlighter on upper cheeks, nose bridge, collarbone, shoulders, and cupid's bow. Feathered brushed-up brows, soft lashes, subtle rosy makeup.
+
+HAIR:
+Long dark brown hair with natural volume and soft loose strands around the face and neck.
+
+BACKGROUND:
+Well lived-in bedroom, cozy but not messy and not cluttered. Bed with soft rumpled sheets, wooden dresser, mirror, lamp, small wall art, plant, warm natural indoor light, realistic everyday room details.
+
+CAMERA:
+iPhone 17 Pro natural HDR, crisp skin texture, sharp face-paint linework, realistic smartphone depth, no beauty filter, no DSLR blur, no cinematic grading.
+
+--ar 4:5
+
+Negative prompt: front-facing pose, floral design, tattoo, permanent ink, digital sticker, messy room, cluttered room, dirty clothing, wide distant framing, missing back paint, missing neck paint, blurry face paint, waxy skin, missing pores, beauty filter, distorted face, extra fingers, broken hands, DSLR bokeh, cinematic grading.

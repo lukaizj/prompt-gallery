@@ -1,0 +1,14 @@
+{
+  "id": "13728",
+  "title": "机器人动画电影封面",
+  "category": "海报设计",
+  "subcategory": "电影封面",
+  "width": 800,
+  "height": 1200,
+  "prompt": "为 {argument name=\"genre\" default=\"机器人动画\"} 创建一张电影级主视觉图",
+  "image": "images/13728.jpg",
+  "thumb": "images/thumbs/13728.webp",
+  "likes": 6,
+  "person": false,
+  "seq": 4007
+}

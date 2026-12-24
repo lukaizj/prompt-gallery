@@ -1,0 +1,14 @@
+{
+  "id": "17555",
+  "title": "核心人物服饰解析与设计图",
+  "category": "动漫二次元",
+  "subcategory": "角色板or三视图",
+  "width": 1200,
+  "height": 800,
+  "prompt": "解析图像中核心人物的服饰并生成时装设计图。内容需包含服装结构、配色方案、材质、配饰、道具、正面/侧面/背面视图、细节特写以及真人穿着效果，比例设定为 3:2。",
+  "image": "images/17555.jpg",
+  "thumb": "images/thumbs/17555.webp",
+  "likes": 32,
+  "person": false,
+  "seq": 2902
+}

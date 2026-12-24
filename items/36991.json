@@ -1,0 +1,19 @@
+{
+  "id": "36991",
+  "title": "米莉·波比·布朗，微笑回望，阿根廷球衣",
+  "category": "海报设计",
+  "subcategory": "体育海报",
+  "width": 670,
+  "height": 1200,
+  "prompt": "{\n  \"type\": \"image_prompt\",\n  \"description\": {\n    \"subject\": {\n      \"identity\": \"Millie Bobby Brown\",\n      \"appearance\": {\n        \"hair\": \"Long, straight hair flowing down her back, with a few loose strands softly framing her face.\",\n        \"skin\": \"Smooth, flawless skin with subtle, natural makeup that enhances her features.\",\n        \"body_type\": \"Curvy, fit physique with a prominent lower body.\"\n      },\n      \"expression\": {\n        \"face\": \"Looking back over her left shoulder directly at the camera with a bright, wide, genuine smile showing her teeth.\",\n        \"mood\": \"Cheerful, energetic, lively, and naturally expressive.\"\n      }\n    },\n    \"clothing\": {\n      \"top\": {\n        \"type\": \"Slightly cropped Argentina national football team jersey\",\n        \"design\": \"Wide vertical light blue and white stripes.\",\n        \"back_details\": {\n          \"name\": \"KEOR\",\n          \"number\": \"10\",\n          \"color\": \"Black\"\n        }\n      },\n      \"bottom\": {\n        \"type\": \"High-waisted fitted white gym shorts\",\n        \"details\": \"Raw, frayed unfinished hems.\"\n      }\n    },\n    \"pose\": {\n      \"position\": \"Seated sideways on the edge of a blue plastic folding stadium seat.\",\n      \"body_orientation\": \"Lower body facing left while her torso twists backward.\",\n      \"head\": \"Turned over her left shoulder toward the camera.\",\n      \"arms\": \"One hand rests near her hip while holding a small black clutch.\"\n    },\n    \"environment\": {\n      \"location\": \"Hard Rock Stadium during a FIFA World Cup 2026 match between Argentina and Cape Verde.\",\n      \"background\": {\n        \"field\": \"A vivid green football pitch clearly visible behind her.\",\n        \"crowd\": \"Massive multi-tiered stands packed with thousands of spectators.\"\n      }\n    },\n    \"props\": [\n      \"Small black clutch held near her hip.\",\n      \"Blue plastic folding stadium seats.\"\n    ],\n    \"lighting\": {\n      \"type\": \"Bright overhead stadium floodlights.\",\n      \"quality\": \"Even, high-intensity illumination with soft, natural shadows.\",\n      \"effect\": \"Accentuates her hair color, skin tone, and the crisp white elements of her outfit.\"\n    },\n    \"atmosphere\": {\n      \"emotion\": \"Exciting, vibrant, joyful, and energetic.\",\n      \"ambience\": \"Captures the authentic excitement and festive atmosphere of a major international football match.\"\n    },\n    \"technical\": {\n      \"camera\": {\n        \"framing\": \"Medium portrait.\",\n        \"angle\": \"Slightly elevated eye-level angle from behind the subject.\"\n      },\n      \"style\": \"Photorealistic lifestyle photography with a candid social media aesthetic.\",\n      \"quality\": {\n        \"detail\": \"Highly detailed.\",\n        \"focus\": \"Sharp focus on the subject.\",\n        \"depth_of_field\": \"Slightly shallow depth of field with a naturally blurred background.\",\n        \"resolution\": \"High resolution.\"\n      },\n      \"aspect_ratio\": \"9:16\"\n    }\n  }\n}",
+  "image": "images/36991.jpg",
+  "thumb": "images/thumbs/36991.webp",
+  "likes": 269,
+  "person": false,
+  "seq": 5052,
+  "extraImages": [
+    "images/extra/36991-1.jpg",
+    "images/extra/36991-2.jpg",
+    "images/extra/36991-3.jpg"
+  ]
+}

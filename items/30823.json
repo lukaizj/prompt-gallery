@@ -1,0 +1,19 @@
+{
+  "id": "30823",
+  "title": "复古美式餐厅人像换脸，半梦半醒英文排版",
+  "category": "人像写真",
+  "subcategory": "高端女性杂志",
+  "width": 1086,
+  "height": 1448,
+  "prompt": "上传一张人像作为人物参考，把原图中的人物替换成参考人像，保留原图的动作、表情、眼神、姿势、构图和鱼眼镜头效果。人物为黑色长卷发，五官自然，表情灵动，不要有生硬换脸感。\n\n场景保持复古美式餐厅风格：红色卡座、黑白棋盘格地面、涂鸦墙、复古红色电话、CCD直闪和轻微胶片颗粒。服装保持浅蓝条纹上衣、白色短裤或短裙、白色堆堆袜、粉色凉鞋。\n\n加入半梦半醒感的英文排版：\n\nHALF AWAKE\nDREAM STATE\nSOMEWHERE BETWEEN\nWAKING SLOW\n\n画面真实自然，手脚正常，人物有情绪感，3:4竖版，不要水印、品牌Logo、乱码文字",
+  "image": "images/30823.jpg",
+  "thumb": "images/thumbs/30823.webp",
+  "likes": 63,
+  "person": false,
+  "seq": 1518,
+  "extraImages": [
+    "images/extra/30823-1.jpg",
+    "images/extra/30823-2.jpg",
+    "images/extra/30823-3.jpg"
+  ]
+}

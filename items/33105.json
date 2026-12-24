@@ -1,0 +1,14 @@
+{
+  "id": "33105",
+  "title": "红色碎片摄影海报风格",
+  "category": "人像写真",
+  "subcategory": "高端男性杂志",
+  "width": 1024,
+  "height": 1536,
+  "prompt": "{\n\"style_name\": \"Scarlet Shard Photo Type Poster Style\",\n\"style_slug\": \"scarlet-shard-photo-type-poster-style\",\n\"style_version\": \"1.0.0\",\n\"style_summary\": \"A high-energy editorial poster system built from a scarlet grain field, oversized white geometric shards, cropped cyan-tinted photography, and stacked modern sans typography arranged around a central fractured aperture.\",\n\"environment_variables\": {\n\"SUBJECT\": \"main subject\",\n\"SUBJECT_ACTION\": \"main action\",\n\"PRODUCT_OR_PROP\": \"object, product, or prop\",\n\"LOCATION\": \"environment or setting\",\n\"BACKGROUND_ELEMENTS\": \"secondary scene details\",\n\"MAIN_TEXT\": \"main headline or graphic text\",\n\"SECONDARY_TEXT\": \"small repeated supporting text\",\n\"ACCENT_SYMBOL\": \"separator or decorative symbol\",\n\"WARDROBE_STYLE\": \"styling direction\",\n\"STYLE_FIDELITY_ANCHORS\": \"observable style traits that must remain visible\",\n\"SOURCE_CONTENT_TO_AVOID\": \"literal source content that generated samples must not recreate\",\n\"ASPECT_RATIO\": \"9:16 or 16:9\"\n},",
+  "image": "images/33105.png",
+  "thumb": "images/thumbs/33105.webp",
+  "likes": 4,
+  "person": false,
+  "seq": 1734
+}

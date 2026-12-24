@@ -1,0 +1,14 @@
+{
+  "id": "15186",
+  "title": "永恒意志ARPG世界截图",
+  "category": "游戏",
+  "subcategory": "游戏",
+  "width": 1024,
+  "height": 1024,
+  "prompt": "帮我生成一张 ARPG MMO 开放世界游戏截图，主题为 \"{argument name=\"theme\" default=\"A Will Eternal\"}\"",
+  "image": "images/15186.jpg",
+  "thumb": "images/thumbs/15186.webp",
+  "likes": 16,
+  "person": false,
+  "seq": 7390
+}

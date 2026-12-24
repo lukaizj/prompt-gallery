@@ -1,0 +1,14 @@
+{
+  "id": "20535",
+  "title": "九宫格广告项目：产品多角度展示与人物互动",
+  "category": "海报设计",
+  "subcategory": "9宫格",
+  "width": 1200,
+  "height": 675,
+  "prompt": "生成一个 9 宫格项目（Storyboard），用于 {argument name=\"product\" default=\"奶茶\"} 广告，展示 {argument name=\"product\" default=\"奶茶\"} 产品在不同角度下的画面，以及一位 {argument name=\"subject\" default=\"美丽的 18 岁女孩\"}。",
+  "image": "images/20535.jpg",
+  "thumb": "images/thumbs/20535.webp",
+  "likes": 34,
+  "person": false,
+  "seq": 4250
+}

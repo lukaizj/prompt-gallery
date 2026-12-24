@@ -1,0 +1,72 @@
+{
+  "type": "image_prompt",
+  "description": {
+    "subject": {
+      "identity": "Millie Bobby Brown",
+      "appearance": {
+        "hair": "Long, straight hair flowing down her back, with a few loose strands softly framing her face.",
+        "skin": "Smooth, flawless skin with subtle, natural makeup that enhances her features.",
+        "body_type": "Curvy, fit physique with a prominent lower body."
+      },
+      "expression": {
+        "face": "Looking back over her left shoulder directly at the camera with a bright, wide, genuine smile showing her teeth.",
+        "mood": "Cheerful, energetic, lively, and naturally expressive."
+      }
+    },
+    "clothing": {
+      "top": {
+        "type": "Slightly cropped Argentina national football team jersey",
+        "design": "Wide vertical light blue and white stripes.",
+        "back_details": {
+          "name": "KEOR",
+          "number": "10",
+          "color": "Black"
+        }
+      },
+      "bottom": {
+        "type": "High-waisted fitted white gym shorts",
+        "details": "Raw, frayed unfinished hems."
+      }
+    },
+    "pose": {
+      "position": "Seated sideways on the edge of a blue plastic folding stadium seat.",
+      "body_orientation": "Lower body facing left while her torso twists backward.",
+      "head": "Turned over her left shoulder toward the camera.",
+      "arms": "One hand rests near her hip while holding a small black clutch."
+    },
+    "environment": {
+      "location": "Hard Rock Stadium during a FIFA World Cup 2026 match between Argentina and Cape Verde.",
+      "background": {
+        "field": "A vivid green football pitch clearly visible behind her.",
+        "crowd": "Massive multi-tiered stands packed with thousands of spectators."
+      }
+    },
+    "props": [
+      "Small black clutch held near her hip.",
+      "Blue plastic folding stadium seats."
+    ],
+    "lighting": {
+      "type": "Bright overhead stadium floodlights.",
+      "quality": "Even, high-intensity illumination with soft, natural shadows.",
+      "effect": "Accentuates her hair color, skin tone, and the crisp white elements of her outfit."
+    },
+    "atmosphere": {
+      "emotion": "Exciting, vibrant, joyful, and energetic.",
+      "ambience": "Captures the authentic excitement and festive atmosphere of a major international football match."
+    },
+    "technical": {
+      "camera": {
+        "framing": "Medium portrait.",
+        "angle": "Slightly elevated eye-level angle from behind the subject."
+      },
+      "style": "Photorealistic lifestyle photography with a candid social media aesthetic.",
+      "quality": {
+        "detail": "Highly detailed.",
+        "focus": "Sharp focus on the subject.",
+        "depth_of_field": "Slightly shallow depth of field with a naturally blurred background.",
+        "resolution": "High resolution."
+      },
+      "aspect_ratio": "9:16"
+    }
+  }
+}

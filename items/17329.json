@@ -1,0 +1,14 @@
+{
+  "id": "17329",
+  "title": "汽车变身变形金刚场景",
+  "category": "车辆机械",
+  "subcategory": "车",
+  "width": 675,
+  "height": 1199,
+  "prompt": "照片中的汽车伪装成了 {argument name=\"transformation target\" default=\"Transformer\"}；发挥你的想象力，展现出它 {argument name=\"transformation target\" default=\"Transformer\"} 的形态。",
+  "image": "images/17329.jpg",
+  "thumb": "images/thumbs/17329.webp",
+  "likes": 24,
+  "person": false,
+  "seq": 7305
+}

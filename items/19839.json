@@ -1,0 +1,14 @@
+{
+  "id": "19839",
+  "title": "高端产品模特展示，透视焦点震撼图",
+  "category": "海报设计",
+  "subcategory": "饮料甜品海报",
+  "width": 720,
+  "height": 900,
+  "prompt": "创建一个具有照片级真实感的高端产品营销海报，比例为 4:5 竖版。产品：{argument name=\"product name\" default=\"[产品名称]\"} 品牌风格：{argument name=\"brand style\" default=\"[品牌 / 高端 / 奢华 / 科技 / 美妆 / 食品 / 饮品]\"} 主体：{argument name=\"subject\" default=\"一位自信的模特在镜头前展示产品，产品处于清晰对焦状态，模特位于产品后方稍远处\"}。使用强有力的透视角度，使产品呈现出震撼、高端且核心的视觉效果。",
+  "image": "images/19839.jpg",
+  "thumb": "images/thumbs/19839.webp",
+  "likes": 54,
+  "person": false,
+  "seq": 4229
+}

@@ -1,0 +1,14 @@
+{
+  "id": "13892",
+  "title": "孙悟空外卖任务截图",
+  "category": "游戏",
+  "subcategory": "游戏",
+  "width": 1200,
+  "height": 960,
+  "prompt": "{\n  \"type\": \"电子游戏截图样机\",\n  \"style\": \"电影感，写实 3D 画面，阴天，雨天，类似《死亡搁浅》(Death Stranding) 的荒凉岩石景观\",\n  \"character\": {\n    \"identity\": \"{argument name=\\\"character identity\\\" default=\\\"孙悟空\\\"}\",\n    \"features\": \"猴脸，金箍，手持金箍棒\",\n    \"outfit\": \"带有黑色点缀的黄色外卖夹克，巨大的方形黑黄配色外卖背包\",\n    \"branding\": \"夹克和背包上有袋鼠标志及 {argument name=\\\"delivery company\\\" default=\\\"美团外卖\\\"} 文字\"\n  },\n  \"environment\": {\n    \"foreground\": \"带有溪流的岩石地形\",\n    \"background\": \"带有高大天线的未来主义圆形建筑，发光文字 {argument name=\\\"building name\\\" default=\\\"BRIDGES 配送中心\\\"}\"\n  },\n  \"layout\": {\n    \"ui_elements\": 7,\n    \"sections\": [\n      {\n        \"position\": \"左上角\",\n        \"type\": \"任务目标\",\n        \"text\": \"第 3 节：南部结点城 / {argument name=\\\"mission objective\\\" default=\\\"连接南部结点城，拓展开罗尔网络。\\\"} / [订单 No.12] 美团外卖配送：南部结点城 / 将外卖送达给收件人。\"\n      },\n      {\n        \"position\": \"中右侧\",\n        \"type\": \"目的地标记\",\n        \"text\": \"目的地 / 南部结点城 / 约 1.8 km\",\n        \"icon\": \"星形\"\n      },\n      {\n        \"position\": \"中心\",\n        \"type\": \"负重信息\",\n        \"text\": \"负重 / 28.5 kg / 125.0 kg\",\n        \"attached_to\": \"背包\"\n      },\n      {\n        \"position\": \"中右侧偏下\",\n        \"type\": \"订单信息\",\n        \"text\": \"订单信息 / [订单 No.12] / 配送物品：外卖 / 收件人：南部结点城·工作人员 / 时限：30:00 / 报酬：+198 ¥520\",\n        \"attached_to\": \"背包\"\n      },\n      {\n        \"position\": \"右下角\",\n        \"type\": \"操作提示\",\n        \"text\": \"移动 / 保持平衡 / 切换视角 / 打开终端\",\n        \"icons\": \"手柄按键\"\n      },\n      {\n        \"position\": \"底部中心\",\n        \"type\": \"字幕\",\n        \"text\": \"孙悟空： / {argument name=\\\"subtitle text\\\" default=\\\"俺老孙来也！这外卖也要送到西天去！\\\"}\"\n      },\n      {\n        \"position\": \"左下角\",\n        \"type\": \"HUD\",\n        \"elements\": \"蓝色生命值/体力条，十字键工具图标\"\n      }\n    ]\n  }\n}",
+  "image": "images/13892.jpg",
+  "thumb": "images/thumbs/13892.webp",
+  "likes": 74,
+  "person": false,
+  "seq": 7381
+}

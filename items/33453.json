@@ -1,0 +1,17 @@
+{
+  "id": "33453",
+  "title": "游戏策略指南竖页，角色全身主图，精美网格设计",
+  "category": "动漫二次元",
+  "subcategory": "角色板or三视图",
+  "width": 1086,
+  "height": 1448,
+  "prompt": "Generate a vertical page of a game strategy guide, with this character's full body as the main visual. Use a beautiful grid design, clear and concise typography, illustrations, and English text.",
+  "image": "images/33453.png",
+  "thumb": "images/thumbs/33453.webp",
+  "likes": 9,
+  "person": false,
+  "seq": 3759,
+  "extraImages": [
+    "images/extra/33453-1.png"
+  ]
+}

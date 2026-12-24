@@ -1,0 +1,1 @@
+为一部名为 "{argument name="title" default="A Bolt from the Blue"}" 的虚构动画创作一张影院级电影海报。

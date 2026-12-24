@@ -1,0 +1,14 @@
+{
+  "id": "27902",
+  "title": "新宿80年代复古街景海报",
+  "category": "建筑空间",
+  "subcategory": "建筑or空间",
+  "width": 1200,
+  "height": 600,
+  "prompt": "{argument name=\"era\" default=\"1980s\"} 风格的虚构城市，{argument name=\"location\" default=\"Shinjuku\"}",
+  "image": "images/27902.jpg",
+  "thumb": "images/thumbs/27902.webp",
+  "likes": 15,
+  "person": false,
+  "seq": 7498
+}

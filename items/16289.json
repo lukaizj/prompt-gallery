@@ -1,0 +1,14 @@
+{
+  "id": "16289",
+  "title": "招贴画风插画宣传“丽江古城”，背景纳西古巷",
+  "category": "海报设计",
+  "subcategory": "城市海报",
+  "width": 848,
+  "height": 1200,
+  "prompt": "请创作一张宣传“{argument name=\"place name\" default=\"place name\"}”的招贴画风格插画。将该插画置于中心位置，并展示旅游景点或著名地标的照片及名称。保持插画风格统一。背景应能体现该地点的特色。请介绍几个地点。",
+  "image": "images/16289.jpg",
+  "thumb": "images/thumbs/16289.webp",
+  "likes": 29,
+  "person": false,
+  "seq": 4120
+}

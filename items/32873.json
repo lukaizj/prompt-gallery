@@ -1,0 +1,17 @@
+{
+  "id": "32873",
+  "title": "真实替换：面容参照图1，坐姿还原图2",
+  "category": "性感写真",
+  "subcategory": "大凶美女",
+  "width": 941,
+  "height": 1672,
+  "prompt": "REFERENCE RULES:\r\n\r\nImage 1 = FACE REFERENCE ONLY\r\nUse only the face identity from Image 1.\r\n\r\nImage 2 = MAIN REFERENCE\r\nKeep exactly the same pose, body position, camera angle, composition, facial expression, smile, lighting atmosphere, hand position, background environment, depth of field and framing from Image 2.\r\n\r\nCreate a highly realistic portrait of the woman from Image 1 naturally replacing the person in Image 2.\r\n\r\nPreserve the beautiful gentle smile from Image 2.\r\nPreserve the exact sitting pose, arm position resting on the table, head tilt, eye direction and body proportions from Image 2.\r\n\r\nSoft elegant beauty makeup:\r\nnatural Korean beauty makeup,\r\nsoft blush,\r\nsmooth realistic skin texture,\r\nnatural pink lips,\r\nsubtle eyeliner,\r\nbright expressive eyes,\r\ngentle feminine appearance,\r\nno heavy makeup.\r\n\r\nLong natural black wavy hair.\r\nNatural skin texture with visible pores.\r\nRealistic facial details.\r\nAuthentic human appearance.\r\n\r\nEnvironment:\r\nwarm cozy luxury café,\r\nwooden furniture,\r\ngreen plants and vines,\r\nambient golden lighting,\r\nnight café atmosphere,\r\ncocktail glass on table,\r\ncinematic bokeh background,\r\nhigh-end lifestyle photography.\r\n\r\nPhotography:\r\nUltra Photorealistic,\r\nHigh Realistic,\r\nHollywood Quality,\r\nshot on iPhone 15 Pro,\r\n24mm wide lens,\r\nISO 50,\r\nf/1.8,\r\nHDR,\r\n8K UHD,\r\nultra sharp focus,\r\nprofessional smartphone photography,\r\nnatural shadows,\r\nrealistic reflections,\r\nhigh dynamic range,\r\nextremely detailed skin,\r\nrealistic hair strands.\r\n\r\nNegative \r\nAI face,\r\nplastic skin,\r\ncartoon,\r\nanime,\r\ncgi,\r\n3d render,\r\nlow quality,\r\nblur,\r\ndeformed body,\r\nbad anatomy,\r\nextra fingers,\r\nextra arms,\r\ncropped hands,\r\nunnatural smile,\r\nexpressionless face,\r\noversaturated skin,\r\nheavy makeup,\r\nfake lighting,\r\nbackground distortion,\r\nface mismatch,\r\ndifferent pose,\r\ndifferent smile.",
+  "image": "images/32873.png",
+  "thumb": "images/thumbs/32873.webp",
+  "likes": 17,
+  "person": false,
+  "seq": 5369,
+  "extraImages": [
+    "images/extra/32873-1.png"
+  ]
+}

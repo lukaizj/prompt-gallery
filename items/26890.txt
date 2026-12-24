@@ -1,0 +1,1 @@
+创建一个 {argument name="aspect ratio" default="16:9"} 充满活力的 {argument name="subject" default="villain-duel"} 电影感项目分镜图像。

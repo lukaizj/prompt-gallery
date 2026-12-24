@@ -1,0 +1,14 @@
+{
+  "id": "24633",
+  "title": "Firefly赛车专注宅家",
+  "category": "动漫二次元",
+  "subcategory": "可爱动漫",
+  "width": 800,
+  "height": 1200,
+  "prompt": "{argument name=\"character\" default=\"Firefly\"} 在家中全神贯注地进行模拟赛车",
+  "image": "images/24633.jpg",
+  "thumb": "images/thumbs/24633.webp",
+  "likes": 19,
+  "person": false,
+  "seq": 3300
+}

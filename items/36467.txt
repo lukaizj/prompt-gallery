@@ -1,0 +1,43 @@
+you didn't look enough...
+
+Gemini Nano Banana Pro
+
+Prompt:
+
+{
+  "subject": {
+    "body": {
+      "physique": "Voluptuous hourglass figure with significantly enlarged breasts that fill the bikini top. Broad shoulders and defined waist leading to wider hips and glutes. Muscle tone visible in core and legs.",
+      "anatomy": {
+        "shoulders": "Broad, defined.",
+        "waist": "Narrow, defined waist.",
+        "hips": "Wide hips with prominent glutes.",
+        "breasts": "Extremely large, very full breasts causing cleavage and stretching the bikini fabric.",
+        "waist-to-hip_ratio": "Pronounced hourglass."
+      }
+    },
+    "wardrobe": {
+      "hat": "Red baseball cap with yellow embroidered McDonald's Golden Arches logo.",
+      "bikini_top": "Red triangle bikini top with yellow McDonald's Golden Arches logo on left cup, stretched over very large breasts.",
+      "bikini_bottom": "Matching red string bikini bottoms.",
+      "jewelry": "Small silver necklace."
+    },
+    "pose": "Leaning forward slightly towards the mirror, holding a blue iPhone to take a selfie, winking and making a kissy face."
+  },
+  "scene": {
+    "location": "Bedroom, seen through a large mirror.",
+    "background": "Unmade white bedding, dresser with items, window with bright daylight, white walls, wooden floor.",
+    "lighting": {
+      "type": "Natural daylight from window, casting strong sunlight and shadows across the room and subject.",
+      "quality": "Bright, warm, directional light.",
+      "shadows": "Defined sunlight patterns and shadows on walls, floor, and body."
+    }
+  },
+  "camera": {
+    "type": "Smartphone camera mirror selfie.",
+    "lens": "Wide-angle smartphone lens.",
+    "focus": "Sharp focus on the woman.",
+    "composition": "Vertical portrait (9:16 aspect ratio), full body shot in mirror.",
+    "style": "Realistic, candid photo style."
+  }
+}

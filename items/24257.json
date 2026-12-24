@@ -1,0 +1,14 @@
+{
+  "id": "24257",
+  "title": "赛博竞技场悬浮耳机，全息RGB光影",
+  "category": "产品电商",
+  "subcategory": "电子产品海报",
+  "width": 960,
+  "height": 1200,
+  "prompt": "{argument name=\"product\" default=\"未来感游戏耳机\"} 悬浮在 {argument name=\"environment\" default=\"霓虹赛博竞技场\"} 中，RGB 光轨，全息特效，电影级游戏氛围，戏剧性对比光影，高端产品渲染，超写实材质，高端电竞广告，8K 分辨率。",
+  "image": "images/24257.jpg",
+  "thumb": "images/thumbs/24257.webp",
+  "likes": 40,
+  "person": false,
+  "seq": 7206
+}

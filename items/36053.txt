@@ -1,0 +1,147 @@
+Gemini Nano Banana Pro
+
+{
+
+"scene_description": "A wide panoramic stage scene showing a lineup of multiple women kneeling or squatting in synchronized poses, viewed from behind, wearing coordinated but varied dance outfits under soft stage lighting.",
+
+"characters": [
+
+{
+
+"name": "Unknown",
+
+"age": "Young adult",
+
+"gender": "Female",
+
+"ethnicity": "Unclear / mixed",
+
+"skin_tone": "Light to medium tones",
+
+"hair": {
+
+"style": "Long, straight or slightly wavy, worn loose",
+
+"color": "Dark brown to black"
+
+},
+
+"clothing": {
+
+"head": "None",
+
+"torso": "Fitted crop tops, camisoles, or sports bras in black, white, or dark colors",
+
+"legs": "Short skirts, fitted shorts, or bodysuits",
+
+"feet": "High-heeled shoes",
+
+"materials": ["fabric", "spandex", "leather-like materials"]
+
+},
+
+"pose": "Squatting or kneeling with knees bent, backs straight, facing away from the camera",
+
+"facial_expression": "Not visible (rear view)",
+
+"accessories": ["None visible"],
+
+"held_objects": [],
+
+"position_in_scene": "Foreground to midground, evenly spaced across the stage",
+
+"emotions": ["Neutral", "Focused", "Performance-ready"]
+
+}
+
+],
+
+"environment": {
+
+"setting": "Indoor stage or performance hall",
+
+"background_elements": ["Plain backdrop", "Soft gradient lighting"],
+
+"architectural_features": ["Flat stage floor", "Open performance space"],
+
+"weather": "Not applicable",
+
+"lighting": {
+
+"type": "Artificial",
+
+"sources": ["Overhead stage lights"],
+
+"shadows": "Soft",
+
+"reflections": "Subtle reflections on the stage floor"
+
+},
+
+"atmosphere": "Clean, controlled, professional performance environment"
+
+},
+
+"objects": [
+
+{
+
+"name": "Stage floor",
+
+"type": "Surface",
+
+"position": "Foreground and midground",
+
+"appearance": "Smooth, polished surface",
+
+"materials": ["Wood or laminate"],
+
+"interaction": "Yes, performers kneeling and balancing on it"
+
+}
+
+],
+
+"logos_or_text": [
+
+{
+
+"content": "Small watermark or logo in bottom right corner",
+
+"font_family": "Sans-serif",
+
+"font_style": "Regular",
+
+"font_size": "Small",
+
+"color": "# FFFFFF",
+
+"position": "Bottom right",
+
+"effects": ["None"]
+
+}
+
+],
+
+"mood": "Stylized, synchronized, performance-focused",
+
+"dominant_colors": ["#000000", "# 2F2F2F", "# F 5F5F5", "#8 B5E3C"],
+
+"camera": {
+
+"perspective": "Third-person",
+
+"angle": "Eye-level",
+
+"position": "Directly behind the subjects",
+
+"focal_length": "Wide",
+
+"depth_of_field": "Deep, all subjects in focus",
+
+"composition": "Symmetry and repetition across the frame"
+
+}
+
+}

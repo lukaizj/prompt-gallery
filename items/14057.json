@@ -1,0 +1,14 @@
+{
+  "id": "14057",
+  "title": "命运女孩动漫插画",
+  "category": "动漫二次元",
+  "subcategory": "其他动漫",
+  "width": 1200,
+  "height": 800,
+  "prompt": "{argument name=\"subject\" default=\"有着共同命运的两位女孩\"}, {argument name=\"style\" default=\"动漫插画\"}",
+  "image": "images/14057.jpg",
+  "thumb": "images/thumbs/14057.webp",
+  "likes": 30,
+  "person": false,
+  "seq": 2733
+}

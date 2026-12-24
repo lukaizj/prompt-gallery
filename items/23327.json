@@ -1,0 +1,14 @@
+{
+  "id": "23327",
+  "title": "磨砂玻璃纯米色插画",
+  "category": "插画艺术",
+  "subcategory": "极简女生插画",
+  "width": 675,
+  "height": 1199,
+  "prompt": "背景具有 {argument name=\"background color\" default=\"浅纯米色\"} 磨砂玻璃质感，呈现极简风格。",
+  "image": "images/23327.jpg",
+  "thumb": "images/thumbs/23327.webp",
+  "likes": 38,
+  "person": false,
+  "seq": 6716
+}

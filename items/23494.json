@@ -1,0 +1,14 @@
+{
+  "id": "23494",
+  "title": "日本郊区花径春末黄昏摄影",
+  "category": "性感写真",
+  "subcategory": "大凶美女",
+  "width": 799,
+  "height": 1200,
+  "prompt": "{\n  \"subject\": \"uploaded_image\",\n  \"scene\": {\n    \"location\": \"{argument name=\"location\" default=\"日本郊区窄小的花径\"}\",\n    \"environment\": \"茂密的橙色加州罂粟花田、电线杆、架空电线、远处的住宅楼\",\n    \"season\": \"春末\",\n    \"time_of_day\": \"黄金时刻\"\n  },\n  \"composition\": {\n    \"aspect_ratio\": \"2:3\",\n    \"camera_angle\": \"低角度，略微仰拍\",\n    \"framing\": \"坐在地上的全身人像\",\n    \"subject_position\": \"居中\",\n    \"foreground\": \"大面积失焦的橙色花朵，营造梦幻景深\",\n    \"background\": \"柔和模糊的郊区街道景观\",\n    \"depth_of_field\": \"极浅\"\n  },\n  \"subject_details\": {\n    \"pose\": \"随意坐在土路上，双膝向外弯曲，双手在双腿间自然交握\",\n    \"expression\": \"放松、沉思、略带梦幻感\",\n    \"gaze\": \"看向镜头\",\n    \"hair\": \"黑色短波波头，带有轻薄刘海\",\n    \"clothing\": {\n      \"top\": \"{argument name=\"top clothing\" default=\"白色罗纹背心\"}\",\n      \"bottom\": \"宽松的蓝色牛仔裤，卷起裤脚\",\n      \"shoes\": \"磨损的帆布鞋\"\n    },\n    \"accessories\": [\n      \"带有暖橙色镜片的复古圆框太阳镜\"\n    ]\n  },\n  \"lighting\": {\n    \"type\": \"自然日光\",\n    \"quality\": \"柔和、发光、漫射\",\n    \"direction\": \"低侧光\",\n    \"color_temperature\": \"暖金橙色\",\n    \"highlights\": \"皮肤和花朵周围有柔和的光晕\"\n  },\n  \"style\": {\n    \"photography\": \"电影感人像摄影\",\n    \"aesthetic\": \"怀旧日式夏季胶片\",\n    \"mood\": \"{argument name=\"mood\" default=\"梦幻、青春、宁静、浪漫\"}\",\n    \"color_palette\": [\n      \"暖橙色\",\n      \"金黄色\",\n      \"柔蓝色\",\n      \"奶油白\"\n    ]\n  },\n  \"camera\": {\n    \"lens\": \"50mm 复古镜头\",\n    \"aperture\": \"f/1.4\",\n    \"focus\": \"面部清晰，画面其余部分柔和过渡\",\n    \"effects\": [\n      \"镜头光晕\",\n      \"光晕效果\",\n      \"胶片颗粒\",\n      \"细微色差\",\n      \"柔焦光感\",\n      \"模拟胶片质感\"\n    ]\n  },\n  \"quality\": {\n    \"resolution\": \"高\",\n    \"detail\": \"照片级真实感\",\n    \"rendering\": \"自然的皮肤纹理、逼真的花朵细节、电影级景深\"\n  },\n  \"negative_prompt\": [\n    \"过度锐化\",\n    \"HDR 观感\",\n    \"强对比度\",\n    \"塑料感皮肤\",\n    \"多余肢体\",\n    \"解剖结构扭曲\",\n    \"低分辨率\",\n    \"水印\",\n    \"文字\",\n    \"标志\",\n    \"过度饱和\",\n    \"人工照明\"\n  ]\n}",
+  "image": "images/23494.jpg",
+  "thumb": "images/thumbs/23494.webp",
+  "likes": 70,
+  "person": false,
+  "seq": 5132
+}

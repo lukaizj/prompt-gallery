@@ -1,0 +1,19 @@
+{
+  "id": "35407",
+  "title": "九比十六忍者女角色海报，雾山五行风格",
+  "category": "动漫二次元",
+  "subcategory": "日漫艺术创作",
+  "width": 941,
+  "height": 1672,
+  "prompt": "比例：9:16\n人物：random adult female character from {NARUTO}\n主题：人物海报\n风格：{雾山五行} 安全约束：请不要出现肢体瑕疵（比如手指脚趾缺失等问题）",
+  "image": "images/35407.jpg",
+  "thumb": "images/thumbs/35407.webp",
+  "likes": 75,
+  "person": false,
+  "seq": 3815,
+  "extraImages": [
+    "images/extra/35407-1.jpg",
+    "images/extra/35407-2.jpg",
+    "images/extra/35407-3.jpg"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "id": "27152",
+  "title": "九宫格照片拼贴：光影流转中的日记瞬间",
+  "category": "插画艺术",
+  "subcategory": "手绘标注",
+  "width": 1200,
+  "height": 1200,
+  "prompt": "一个 {argument name=\"collage style\" default=\"9-grid\"} 照片拼贴，展示同一个人在不同时刻、角度和距离下的状态。每一格看起来都像是一张真实的照片，具有自然光感、干净的背景以及明亮清新的氛围。{argument name=\"decorative lines\" default=\"白色手绘线条\"} 贯穿整张图片，围绕在人物周围，描绘动作细节，并包含小爱心✨、闪光、波浪和动态线条。整体色调为 {argument name=\"color tone\" default=\"明亮且饱和\"}，色彩柔和自然，带有细节点缀，没有沉重的阴影。最终效果如同生动的日记页面，九个瞬间既各具特色，又在视觉上连接成一个富有节奏感的故事。",
+  "image": "images/27152.jpg",
+  "thumb": "images/thumbs/27152.webp",
+  "likes": 79,
+  "person": false,
+  "seq": 6795
+}

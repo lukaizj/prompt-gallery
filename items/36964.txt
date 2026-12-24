@@ -1,0 +1,44 @@
+{
+  "prompt": "Young woman with dark brown shoulder-length hair featuring warm caramel highlights, olive-tan skin with natural freckles scattered across nose and cheeks, hazel-green eyes with full arched brows, bright natural smile showing white teeth, sitting cross-legged on warm parquet wood floor, resting chin playfully on hand, wearing a green and yellow athletic crop top, gold name bracelet on wrist, small white hamster peeking from top of shirt, pink dumbbell and keys visible in background, shot from overhead angle looking down, candid and intimate home workout energy",
+  "negative_prompt": "heavy makeup, retouched skin, studio lighting, posed stiffness, dark shadows, harsh flash, plastic skin, airbrushed, watermark",
+  "style": "candid lifestyle photography, natural light, authentic UGC aesthetic, editorial fitness influencer",
+  "color_palette": {
+    "primary": "#C4956A",
+    "secondary": "#4A7C59",
+    "accent": "#E8C97A",
+    "skin_base": "#D4A882",
+    "shadow": "#8B6347",
+    "background": "#B5935A"
+  },
+  "lighting": {
+    "type": "soft natural indoor daylight",
+    "direction": "overhead ambient, diffused window light from upper left",
+    "quality": "warm, slightly hazy, no hard shadows",
+    "mood": "golden-hour interior warmth"
+  },
+  "composition": {
+    "angle": "overhead bird's-eye, camera tilted approx 60-70 degrees down",
+    "framing": "subject fills frame, face prominent in upper third",
+    "depth": "shallow depth of field, background softly blurred",
+    "focal_point": "face and smile, slight motion energy in pose"
+  },
+  "mood": "playful, warm, approachable, authentic, the feeling of a real moment caught mid-smile, not posed",
+  "character_details": {
+    "hair": "dark brown bob with copper/caramel highlights, natural part, slightly tousled",
+    "skin": "olive-tan with visible natural freckles, healthy glow, no filter effect",
+    "eyes": "hazel-green, almond-shaped, defined brows, light mascara only",
+    "expression": "wide genuine smile, eyes slightly squinted from smiling, head tilted",
+    "accessories": "silver name bracelet, minimal"
+  },
+  "props": [
+    "pink hand dumbbell (background)",
+    "keys with keychain (background)",
+    "small white hamster tucked in shirt",
+    "parquet hardwood floor"
+  ],
+  "technical_parameters": {
+    "aspect_ratio": "9:16",
+    "resolution": "2048x3072",
+    "rendering": "photorealistic, film grain subtle, no plastic skin"
+  }
+}

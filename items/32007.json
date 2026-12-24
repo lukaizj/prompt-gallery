@@ -1,0 +1,19 @@
+{
+  "id": "32007",
+  "title": "《阳光沙滩少女超写实海报》",
+  "category": "人像写真",
+  "subcategory": "真人日漫",
+  "width": 941,
+  "height": 1672,
+  "prompt": "比例：9:16\n主题：{女孩}坐在海边沙滩上晒太阳，腿直直的伸向镜头方向\n风格：photorealistic 超写实；\n拍摄器材：iPhone16 Pro后置摄像头+人像模式+Live Photo\n构图：莫兰迪色调的纯色色块作为骨架\n镜头：worm eye view，超广角；有明显的透视畸变；\n人物：{女孩} random pick from adult female character from {Demon Slayer} ，东亚审美，韩系Kpop女神范儿，眼睛大而清透，水润唇彩，牛奶肌肤白皙；detailed skin texture with a few moles & clear detailed skin pores；高鼻梁，鹅蛋脸，尖下巴；身材纤细匀称，尤其腿苗条纤细笔直；\n负向约束：不要凸点；不要出现手指/脚趾缺失（或多余）等肢体瑕疵；",
+  "image": "images/32007.jpg",
+  "thumb": "images/thumbs/32007.webp",
+  "likes": 89,
+  "person": false,
+  "seq": 1617,
+  "extraImages": [
+    "images/extra/32007-1.jpg",
+    "images/extra/32007-2.jpg",
+    "images/extra/32007-3.jpg"
+  ]
+}

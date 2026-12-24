@@ -1,0 +1,14 @@
+{
+  "id": "16817",
+  "title": "宋风工笔画LoL角色海报",
+  "category": "动漫二次元",
+  "subcategory": "动漫",
+  "width": 800,
+  "height": 1066,
+  "prompt": "宋代工笔画风格，League of Legends 角色 {argument name=\"character name\" default=\"[角色名称]\"}，右下角带有英雄名称及一列小字 {argument name=\"lines\" default=\"[台词]\"}。",
+  "image": "images/16817.jpg",
+  "thumb": "images/thumbs/16817.webp",
+  "likes": 52,
+  "person": false,
+  "seq": 2876
+}

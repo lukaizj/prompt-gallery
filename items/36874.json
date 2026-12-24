@@ -1,0 +1,18 @@
+{
+  "id": "36874",
+  "title": "深空摄影，星际站卫星，地球边缘，构架海报",
+  "category": "产品电商",
+  "subcategory": "电子产品海报",
+  "width": 1368,
+  "height": 768,
+  "prompt": "Photorealistic deep space photograph, almost pure black cosmos with only a few sparse tiny stars, a highly detailed real space station / satellite positioned in the center-lower area, bottom-right corner shows a small curved edge of Earth with a thin blue atmosphere, realistic metallic textures, cool cinematic lighting, sharp focus, astrophotography style. On the lower portion of the image, a large clean constructivist triangular graphic overlay extends from the bottom of the satellite to the bottom edge of the frame, shaped like a navigation arrow, divided into three stacked hard-edged color bands from top to bottom: ochre / earth yellow, wine red / burgundy, steel blue. Precise geometry, flat graphic overlay, constructivist poster design, high resolution, 16:9 composition.\nthe triangle is a flat 2D graphic overlay, not a physical object\n放大卫星大小\n三角形是倒三角，像立牌一样被吊在卫星下面，算是商标一样的存在，但更大。因为三角形是平面而卫星是二维，所以卫星和三角形之间不需要吊绳，通过画风改变就能看出关系\n不对不对。1、是倒三角，不是正三角\n2、三角形缩小，位于卫星底部到画面底部\n3、卫星主体可以在画面偏上方，放大卫星主体。一条中轴上，由卫星和三角形填满，3:1",
+  "image": "images/36874.png",
+  "thumb": "images/thumbs/36874.webp",
+  "likes": 0,
+  "person": false,
+  "seq": 7266,
+  "extraImages": [
+    "images/extra/36874-1.png",
+    "images/extra/36874-2.png"
+  ]
+}

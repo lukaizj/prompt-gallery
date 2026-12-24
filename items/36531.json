@@ -1,0 +1,18 @@
+{
+  "id": "36531",
+  "title": "触不可及的幻影，高光棚拍",
+  "category": "产品电商",
+  "subcategory": "电子产品海报",
+  "width": 1792,
+  "height": 2400,
+  "prompt": "Out of reach but impossible to ignore made with Gemini Nano Banana Pro \n\nPrompt: {\n \"task\": \"photorealistic_product_visual\",\n \"input\": {\n \"reference_image\": \"USER_UPLOADED_IMAGE\",\n \"preserve_product_identity\": true,\n \"preserve_label_text\": true,\n \"preserve_object_shape\": true,\n \"preserve_centered_composition\": true\n },\n \"scene\": {\n \"environment\": \"high-key studio\",\n \"background\": \"pure white seamless\",\n \"negative_space\": \"very high\",\n \"depth_of_field\": \"layered depth with strong subject isolation\"\n },\n \"subject\": {\n \"primary_object\": \"single product object\",\n \"position\": \"perfectly centered, floating\",\n \"orientation\": \"upright\",\n \"scale\": \"natural product scale\",\n \"clarity\": \"ultra-sharp, high micro-contrast\"\n },\n \"human_elements\": {\n \"hands\": {\n \"count\": 2,\n \"layering\": \"positioned behind a frosted glass surface\",\n \"visual_effect\": \"frosted glass diffusion, milky blur, softened edges\",\n \"transparency\": \"semi-opaque\",\n \"focus\": \"intentionally out of focus\",\n \"gesture\": \"slow, delicate, abstract reach\",\n \"interaction\": \"no contact with the product\"\n }\n },\n \"optical_effects\": {\n \"frosted_glass\": {\n \"applied_to\": \"hands only\",\n \"blur_type\": \"diffusion blur\",\n \"edge_softness\": \"high\",\n \"light_scatter\": \"subtle bloom\"\n }\n },\n \"lighting\": {\n \"style\": \"soft diffused studio lighting\",\n \"direction\": \"frontal with gentle top wash\",\n \"shadows\": \"extremely soft and minimal\",\n \"highlights\": \"clean, controlled highlights on the product only\",\n \"contrast\": \"low overall, high on product\"\n },\n \"materials_rendering\": {\n \"product_surface\": \"premium, realistic, tactile\",\n \"reflections\": \"clean and intentional\",\n \"imperfections\": \"none\"\n },\n \"aesthetic\": {\n \"mood\": \"ethereal, calm, refined\",\n \"style\": \"high-end editorial product photography\",\n \"visual_language\": \"minimal, airy, modern, poetic\",\n \"emotion\": \"care, purity, precision\"\n },\n \"camera\": {\n \"lens\": \"85mm\",\n \"aperture\": \"f/2.0\",\n \"angle\": \"eye-level\",\n \"camera_motion\": \"none\"\n },\n \"post_processing\": {\n \"retouching\": \"luxury commercial polish\",\n \"grain\": \"none\",\n \"color_grading\": \"clean whites with subtle warmth on the product\"\n },\n \"output\": {\n \"resolution\": \"ultra_high_resolution\",\n \"focus_priority\": \"product only\",\n \"clarity_separation\": \"product razor sharp, background and hands diffused\",\n \"artifacts\": \"none\"\n }\n}",
+  "image": "images/36531.jpg",
+  "thumb": "images/thumbs/36531.webp",
+  "likes": 0,
+  "person": false,
+  "seq": 7264,
+  "extraImages": [
+    "images/extra/36531-1.jpg",
+    "images/extra/36531-2.jpg"
+  ]
+}

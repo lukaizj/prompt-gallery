@@ -1,0 +1,19 @@
+{
+  "id": "35408",
+  "title": "海贼系列-雾山五行风格",
+  "category": "动漫二次元",
+  "subcategory": "日漫艺术创作",
+  "width": 941,
+  "height": 1672,
+  "prompt": "请使用下面的prompt生成8张独立的图片（注意，不是多张图片collage到一张里，而是8张独立的图片）： ---\n比例：9:16\n人物：random adult female character from {ONE PIECE}\n主题：人物海报\n风格：{雾山五行}",
+  "image": "images/35408.jpg",
+  "thumb": "images/thumbs/35408.webp",
+  "likes": 76,
+  "person": false,
+  "seq": 3816,
+  "extraImages": [
+    "images/extra/35408-1.jpg",
+    "images/extra/35408-2.jpg",
+    "images/extra/35408-3.jpg"
+  ]
+}

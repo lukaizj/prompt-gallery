@@ -1,0 +1,14 @@
+{
+  "id": "14792",
+  "title": "博卡青年队马拉多纳信息图",
+  "category": "海报设计",
+  "subcategory": "体育海报",
+  "width": 800,
+  "height": 1200,
+  "prompt": "{argument name=\"player\" default=\"马拉多纳\"} 在 {argument name=\"team\" default=\"博卡青年队\"} 的信息图海报",
+  "image": "images/14792.jpg",
+  "thumb": "images/thumbs/14792.webp",
+  "likes": 33,
+  "person": false,
+  "seq": 4046
+}

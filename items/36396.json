@@ -1,0 +1,19 @@
+{
+  "id": "36396",
+  "title": "阿玛斯气场全开封面",
+  "category": "海报设计",
+  "subcategory": "文字+人物海报",
+  "width": 670,
+  "height": 1200,
+  "prompt": "She doesn’t pose. She commands the frame. Ana de Armas 😍🔥\n\n1. Open Gemini / Chat GPT \n\n2. Prompt :\n\"Ana de Armas standing center frame, legs slightly apart, subtle hip shift, arms elegantly bent with hands lightly grazing waist, head slightly tilted forward, piercing calm gaze at camera, soft natural confident smile, sculpted strapless red mini dress with asymmetric hem, matching red sheer stockings and heels, ultra-realistic skin texture, hair with natural volume, cinematic studio lighting creating gentle shadow contours, minimalist luxury interior, Vogue magazine cover editorial perfection, ultra-photorealistic, shallow depth of field\",\n  \"image_quality\": {\"resolution\":\"8K ultra-detailed\",\"focus\":\"ultra-sharp\",\"depth_of_field\":\"shallow\"},\n  \"lighting\":{\"type\":\"soft studio lighting\",\"shadows\":\"gentle\",\"contrast\":\"cinematic\"},\n  \"parameters\":{\"aspect_ratio\":\"9:16\",\"steps\":50,\"cfg_scale\":9.5,\"style\":\"Photorealistic\"}\n}",
+  "image": "images/36396.jpg",
+  "thumb": "images/thumbs/36396.webp",
+  "likes": 0,
+  "person": false,
+  "seq": 5012,
+  "extraImages": [
+    "images/extra/36396-1.jpg",
+    "images/extra/36396-2.jpg",
+    "images/extra/36396-3.jpg"
+  ]
+}

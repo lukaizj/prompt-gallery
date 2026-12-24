@@ -1,0 +1,14 @@
+{
+  "id": "26518",
+  "title": "米色针织背心少女，三格拼贴照片",
+  "category": "海报设计",
+  "subcategory": "9宫格",
+  "width": 800,
+  "height": 1200,
+  "prompt": "{\"layout\":\"{argument name=\\\"layout\\\" default=\\\"垂直 3 格拼贴照片\\\"}\",\"subject\":\"{argument name=\\\"subject\\\" default=\\\"身穿米色针织背心的长发女孩\\\"}\",\"panel_top\":\"特写，下巴抵在课桌上，表情无聊\",\"panel_middle\":\"站在白色教室墙前拿着书，轻微动态模糊\",\"panel_bottom\":\"坐在木地板上系鞋带\",\"aesthetic\":\"{argument name=\\\"aesthetic\\\" default=\\\"2000 年代韩式手机拍摄质感，暖色调，低分辨率，手绘涂鸦叠加，强闪光灯，凌乱韩式少女风\\\"}\"}",
+  "image": "images/26518.jpg",
+  "thumb": "images/thumbs/26518.webp",
+  "likes": 43,
+  "person": false,
+  "seq": 4522
+}

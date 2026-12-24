@@ -1,0 +1,14 @@
+{
+  "id": "27765",
+  "title": "黑夹克少女透视拼贴",
+  "category": "人像写真",
+  "subcategory": "高端女性杂志",
+  "width": 675,
+  "height": 1200,
+  "prompt": "一幅混合媒介拼贴艺术作品，主体为 {argument name=\"subject\" default=\"一位年轻的亚洲女性\"}，留着黑色短波浪卷发，身穿 {argument name=\"clothing\" default=\"一件深色牛仔夹克\"}，直视镜头。一只手戏剧性地向镜头伸出，营造出强烈的透视缩短感和动态运动模糊效果。背景为平面海报设计，结合了 {argument name=\"graphic elements\" default=\"高饱和度的红色竖条、亮橙色圆圈、黑白半色调图案以及鸟类的素描插画\"}。布局中包含醒目的字体，带有日文“知覺する”和英文单词“POUNND AI”。温暖的日落光线照亮她的面部，营造出电影般的氛围。前卫时尚编辑风格，杂志封面美学，复古胶片颗粒质感，35mm 镜头摄影 --ar 3:4",
+  "image": "images/27765.jpg",
+  "thumb": "images/thumbs/27765.webp",
+  "likes": 69,
+  "person": false,
+  "seq": 1267
+}

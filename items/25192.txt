@@ -1,0 +1,1 @@
+我想要一张 {argument name="style" default="手绘风格"} 的插画，主体是 {argument name="subject" default="一位在老街拐角处穿着白裙的猫耳少女"}，画面要极其粗犷，甚至可以被解读为一幅抽象画。你能生成一张风格类似 Midjourney 的、具有油画质感的锐利数字插画吗？

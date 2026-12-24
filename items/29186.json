@@ -1,0 +1,14 @@
+{
+  "id": "29186",
+  "title": "角色三视图+面部特写，像素化处理",
+  "category": "动漫二次元",
+  "subcategory": "角色板or三视图",
+  "width": 1199,
+  "height": 675,
+  "prompt": "生成一张角色三视图，背景颜色为 {argument name=\"background color\" default=\"gray\"}，手中不持有任何物品。添加一张角色面部特写，总共包含四张角色图像。所有四格画面应垂直排列且不含文字，角色面部需面向镜头。面部特写应清晰可见，而较小的面部图像应进行像素化处理。长宽比为 {argument name=\"aspect ratio\" default=\"16:9\"}。",
+  "image": "images/29186.jpg",
+  "thumb": "images/thumbs/29186.webp",
+  "likes": 56,
+  "person": false,
+  "seq": 3480
+}

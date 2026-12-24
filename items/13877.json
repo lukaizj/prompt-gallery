@@ -1,0 +1,14 @@
+{
+  "id": "13877",
+  "title": "动漫角色设定集：绫波雷原画集",
+  "category": "动漫二次元",
+  "subcategory": "角色板or三视图",
+  "width": 800,
+  "height": 1200,
+  "prompt": "{\n  \"type\": \"动漫角色设定集\",\n  \"character\": {\n    \"name_japanese\": \"{argument name=\\\"character name\\\" default=\\\"綾波 レイ\\\"}\",\n    \"name_english\": \"{argument name=\\\"english name\\\" default=\\\"REI AYANAMI\\\"}\",\n    \"hair\": \"{argument name=\\\"hair color\\\" default=\\\"浅蓝色\\\"} 短波波头\",\n    \"eyes\": \"{argument name=\\\"eye color\\\" default=\\\"红色\\\"}\",\n    \"outfit\": \"{argument name=\\\"outfit\\\" default=\\\"蓝色背心裙，白色短袖衬衫，红色蝴蝶结，黑色过膝袜，白色平底鞋\\\"}\"\n  },\n  \"layout\": {\n    \"header\": {\n      \"position\": \"左上角\",\n      \"elements\": [\"日文名\", \"英文名\", \"一段日语描述文本\"]\n    },\n    \"turnaround\": {\n      \"position\": \"右侧\",\n      \"count\": 3,\n      \"poses\": [\"正面\", \"侧面\", \"背面\"]\n    },\n    \"sections\": [\n      {\n        \"title\": \"表情变化\",\n        \"position\": \"中左侧\",\n        \"count\": 6,\n        \"description\": \"不同表情的头像：中性、浅笑、惊讶、眨眼、张嘴、低头\"\n      },\n      {\n        \"title\": \"细节展示\",\n        \"position\": \"中左侧下方\",\n        \"count\": 4,\n        \"items\": [\"红色蝴蝶结\", \"制服上半身\", \"蓝色肩带\", \"蓝色小包\"]\n      },\n      {\n        \"title\": \"配色方案\",\n        \"position\": \"左下角\",\n        \"count\": 5,\n        \"items\": [\"红色蝴蝶结\", \"蓝色背心裙\", \"迷你身份证\", \"黑色袜子\", \"4 个圆形色块（蓝色、浅蓝色、白色、黑色）\"]\n      },\n      {\n        \"title\": \"NERV 身份证\",\n        \"position\": \"右下角\",\n        \"count\": 3,\n        \"items\": [\"白色平底鞋\", \"钥匙扣\", \"挂绳上的 NERV 身份牌\"]\n      }\n    ]\n  },\n  \"style\": \"官方动漫制作原画，赛璐珞风格，线条干净，白色背景配以淡蓝色几何装饰\"\n}",
+  "image": "images/13877.jpg",
+  "thumb": "images/thumbs/13877.webp",
+  "likes": 62,
+  "person": false,
+  "seq": 2712
+}

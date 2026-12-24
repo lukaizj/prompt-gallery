@@ -1,0 +1,74 @@
+Gemini Nano Banana Pro + Magnific AI
+
+Prompt:
+
+{
+  "image_description": {
+    "subject": {
+      "type": "Young woman",
+      "appearance": {
+        "hair": {
+          "color": "Blonde",
+          "style": "Wavy, shoulder-length bob",
+          "texture": "Tousled"
+        },
+        "skin": {
+          "complexion": ". light/fair skin tone,",
+          "features": "Freckles visible on face and chest"
+        },
+        "eyes": {
+          "color": "Blue/Green (light)",
+          "makeup": "Minimal, slight eyeliner"
+        },
+        "pose": {
+          "body_orientation": "Front-facing",
+          "arms": {
+            "left_arm": "Raised, hand touching hair near ear",
+            "right_arm": "Hanging down by side"
+          },
+          "expression": "Neutral, soft gaze"
+        }
+      },
+      "clothing": {
+        "top": {
+          "type": "Strapless corset top / Tube top",
+          "color": "Beige/Nude",
+          "pattern": "Black cursive script writing throughout",
+          "neckline": "Plunging V-wire or notched neckline"
+        },
+        "bottom": {
+          "type": "Jeans",
+          "color": "Dark grey / Faded black denim",
+          "style": "High-waisted",
+          "details": "Visible button fly, pockets, belt loops"
+        },
+        "accessories": {
+          "earrings": "Small silver hoop (visible on left ear)"
+        }
+      }
+    },
+    "setting": {
+      "location": "Balcony or rooftop at night",
+      "background": {
+        "type": "Cityscape",
+        "elements": [
+          "Tall buildings/skyscrapers",
+          "City lights (bokeh effect in distance)",
+          "Street below with crosswalk and cars",
+          "Dark night sky"
+        ]
+      },
+      "foreground": {
+        "element": "Glass railing with grey metal handrail"
+      }
+    },
+    "technical_details": {
+      "lighting": {
+        "source": "Flash photography or strong frontal artificial light",
+        "effect": "Subject is well-lit, background is darker"
+      },
+      "angle": "Eye-level, medium shot (waist up)",
+      "focus": "Sharp focus on subject, slightly softer background"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "17354",
+  "title": "泡泡猫空中梦游图",
+  "category": "动漫二次元",
+  "subcategory": "可爱动漫",
+  "width": 1200,
+  "height": 900,
+  "prompt": "一只 {argument name=\"subject\" default=\"泡泡猫\"} 正在 {argument name=\"location\" default=\"天空\"} 中睡觉",
+  "image": "images/17354.jpg",
+  "thumb": "images/thumbs/17354.webp",
+  "likes": 43,
+  "person": false,
+  "seq": 2899
+}

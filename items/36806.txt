@@ -1,0 +1,33 @@
+[Face Reference]  
+Use the provided reference image to match the subject’s facial identity and structure. Maintain consistent facial features including face shape, eyes, nose, lips, and overall proportions. Keep the likeness highly accurate while blending naturally with the artistic style.
+
+[Style & Mood]  
+Create an ethereal, cinematic portrait in a "dreamcore" / "dark fantasy" aesthetic. Focus on mood, motion, and softness rather than sharp detail. The image should feel emotional, surreal, and slightly haunting, like a fleeting memory or a dream.
+
+[Subject & Pose]  
+A young woman standing facing the camera with a slightly lifted chin, giving a graceful and statuesque presence. Her head is gently tilted to one side, enhancing a natural flow.  
+Her eyes are half-closed (hooded), gazing softly toward the camera with a dreamy, melancholic, introspective emotion.  
+Her lips are slightly parted to create an airy, delicate feeling.
+
+[Hair & Motion]  
+dark, voluminous hair that is wind-swept and tousled. Loose strands flow across her face, adding movement and a sense of wild, untamed beauty.
+
+[Clothing & Fabric]  
+She is wrapped in sheer, translucent white tulle or chiffon fabric. The fabric appears layered, floating, and swirling around her body, partially obscuring her form and creating a ghostly, nymph-like presence.
+
+[Composition]  
+Medium close-up shot. The subject is centered in the frame, becoming the main focal point. Surrounding elements should feel chaotic yet soft, enhancing the surreal mood.
+
+[Lighting]  
+Low-key, moody lighting. Her face is softly illuminated as the brightest point, while the background fades into near darkness. Use a subtle chiaroscuro effect to create depth and drama.
+
+[Color Palette]  
+Muted and minimal tones: deep blacks, soft whites/creams, and natural skin tones. Avoid vibrant colors to maintain a timeless, atmospheric feel.
+
+[Effects & Atmosphere]  
+Use long exposure or intentional camera movement (ICM) to create motion blur and ghosting effects.  
+Add soft streaks or light trails crossing the frame to evoke a sense of passing time or spiritual presence.  
+Apply soft focus overall, keeping only partial clarity on the face while the rest dissolves into a painterly blur.
+
+[Quality & Style Tags]  
+cinematic photography, fine art portrait, soft focus, motion blur, long exposure, dreamcore, dark fantasy, ethereal, moody lighting, high contrast, artistic blur, ghosting effect, surreal atmhere ratio 9:16

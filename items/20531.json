@@ -1,0 +1,14 @@
+{
+  "id": "20531",
+  "title": "层叠剪纸插画，Q版卡通人物",
+  "category": "插画艺术",
+  "subcategory": "手工剪纸",
+  "width": 683,
+  "height": 1024,
+  "prompt": "{\n  \"style\": \"{argument name=\\\"style\\\" default=\\\"层叠剪纸插画，纸艺立体模型，手工艺术美感\\\"}\",\n  \"technique\": {\n    \"layering\": \"多层堆叠的纸张，各层之间带有柔和的投影\",\n    \"depth\": \"从前景到背景有 5–7 个可见的深度平面\",\n    \"edges\": \"平滑、圆润、略带斜角的剪纸边缘\",\n    \"texture\": \"所有表面均带有细腻的纸张纹理和纤维质感\",\n    \"shadows\": \"每层下方柔和、漫射的内部阴影，呈现出物理深度\"\n  },\n  \"character_design\": {\n    \"proportions\": \"Q 版 / 可爱简化风格 — 大圆头，小身体（比例 1:1.5）\",\n    \"face\": {\n      \"eyes\": \"小圆点眼睛，带有光泽高光\",\n      \"cheeks\": \"柔和的圆形粉色腮红\",\n      \"nose\": \"无或仅有极小的点\",\n      \"mouth\": \"简单的微小弧形微笑\"\n    },\n    \"limbs\": \"短小、圆润、粗短的四肢\",\n    \"outline\": \"干净平滑的轮廓，无尖锐棱角\"\n  },\n  \"color_palette\": {\n    \"mood\": \"{argument name=\\\"mood\\\" default=\\\"温暖、舒适、柔和\\\"}\",\n    \"tones\": {argument name=\\\"color palette\\\" default=\\\"[\\\"柔奶油色\\\", \\\"灰粉色\\\", \\\"鼠尾草绿\\\", \\\"暖桃色\\\", \\\"天蓝色\\\", \\\"蜂蜜黄\\\"]\\\"},\n    \"saturation\": \"中低饱和度，柔和且温润\",\n    \"background\": \"暖米白色或柔和的渐变色\"\n  },\n  \"lighting\": {\n    \"type\": \"来自顶部前方的柔和环境光\",\n    \"highlights\": \"顶层边缘带有温和的白色高光\",\n    \"shadows\": \"剪纸层下方呈现暖棕褐色/米色的阴影色调\"\n  },\n  \"environment\": {\n    \"foliage\": \"作为独立纸层的简化圆形叶片和花朵形状\",\n    \"ground\": \"暗示起伏山丘的弧形地平线层\",\n    \"details\": \"微小的装饰元素 — 星星、小爱心、圆点 — 由纸张剪裁而成\"\n  },\n  \"overall_mood\": \"温暖、奇幻、舒适、手工感、绘本风\",\n  \"render_quality\": \"超精细纸艺艺术，摄影棚灯光效果，层边缘聚焦清晰\"\n}",
+  "image": "images/20531.jpg",
+  "thumb": "images/thumbs/20531.webp",
+  "likes": 18,
+  "person": false,
+  "seq": 6646
+}

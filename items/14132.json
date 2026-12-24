@@ -1,0 +1,14 @@
+{
+  "id": "14132",
+  "title": "谷雨节气海报拆解图",
+  "category": "插画艺术",
+  "subcategory": "人or物拆解",
+  "width": 800,
+  "height": 1200,
+  "prompt": "为 {argument name=\"solar term\" default=\"谷雨\"} 节气设计一张海报，风格采用 {argument name=\"style\" default=\"丰子恺绘画风格\"}。",
+  "image": "images/14132.jpg",
+  "thumb": "images/thumbs/14132.webp",
+  "likes": 29,
+  "person": false,
+  "seq": 6488
+}

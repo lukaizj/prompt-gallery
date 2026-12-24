@@ -1,0 +1,14 @@
+{
+  "id": "15166",
+  "title": "赛博朋克肌肉车结构图解",
+  "category": "车辆机械",
+  "subcategory": "汽车拆解",
+  "width": 1200,
+  "height": 675,
+  "prompt": "超未来感 {argument name=\"colors\" default=\"白橙配色\"} {argument name=\"subject\" default=\"肌肉车\"} 的图解，内部结构示意图，剖面视图，带标签的信息图，赛博朋克科学插画，布局简洁，高细节度，深色背景，赛博朋克风格。",
+  "image": "images/15166.jpg",
+  "thumb": "images/thumbs/15166.webp",
+  "likes": 15,
+  "person": false,
+  "seq": 7294
+}

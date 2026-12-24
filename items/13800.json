@@ -1,0 +1,14 @@
+{
+  "id": "13800",
+  "title": "安娜仰卧教室桌，剪刀手微笑插画",
+  "category": "插画艺术",
+  "subcategory": "漫画",
+  "width": 675,
+  "height": 1199,
+  "prompt": "一张 {argument name=\"character name\" default=\"Anna Yanami\"} 仰卧在 {argument name=\"setting\" default=\"教室课桌\"} 上的俯视动漫插画。她留着凌乱的 {argument name=\"hair color\" default=\"蓝色\"} 头发，头顶有一根呆毛，有着明亮的蓝色眼睛。她 {argument name=\"expression\" default=\"面带红晕，笑得很开心\"}，并且 {argument name=\"pose\" default=\"双手比出剪刀手\"}。她穿着一件白色短袖校服衬衫，前襟装饰着四个交替颜色的蝴蝶结（深蓝色、浅蓝色和黄色），搭配一条下摆带有白条纹的浅蓝色百褶裙。场景在温暖的午后阳光照射下，在课桌和她的身体上投射出明显的阴影，背景中可以看到木质地板。",
+  "image": "images/13800.jpg",
+  "thumb": "images/thumbs/13800.webp",
+  "likes": 65,
+  "person": false,
+  "seq": 6480
+}

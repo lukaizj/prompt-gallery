@@ -1,0 +1,14 @@
+{
+  "id": "36407",
+  "title": "镜中时刻，你幸存了吗？",
+  "category": "性感写真",
+  "subcategory": "大凶美女",
+  "width": 928,
+  "height": 1152,
+  "prompt": "Did you survive this mirror moment? 🪞✨\n\n• Gemini Nano banana \n\n{\n  \"type\": \"image_to_image\",\n  \"model\": \"stable-diffusion-xl\",\n  \"prompt\": \"Use the uploaded image as the main reference and keep the same person, face structure, and identity. Create an ultra-realistic indoor mirror selfie in a minimal modern room with white walls and soft carpet flooring. The person is kneeling on the floor in a side-angled pose, looking slightly away from the camera while holding a smartphone for a mirror selfie. Platinum silver hair styled in a high ponytail with straight bangs. Wearing a fitted black off-shoulder long-sleeve top with lace inner straps visible, high-waisted dark denim shorts, and black sheer thigh-high stockings with lace tops. Natural makeup with soft matte skin, subtle blush, defined eyeliner, calm expression. Soft natural indoor lighting, neutral color tones, clean uncluttered background. Vertical composition, realistic proportions, lifestyle fashion photography, Instagram aesthetic, ultra-detailed, hyper-realistic, professional quality.\",\n  \"negative_prompt\": \"blurry, low quality, distorted face, wrong identity, bad anatomy, extra fingers, extra limbs, cartoon, anime, CGI, plastic skin, over-smooth skin, watermark, logo, text\",\n  \"settings\": {\n    \"denoise_strength\": 0.5,\n    \"cfg_scale\": 7,\n    \"steps\": 30,\n    \"sampler\": \"DPM++ 2M Karras\",\n    \"aspect_ratio\": \"3:4\",\n    \"seed\": -1\n  }\n}",
+  "image": "images/36407.jpg",
+  "thumb": "images/thumbs/36407.webp",
+  "likes": 0,
+  "person": false,
+  "seq": 5638
+}

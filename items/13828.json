@@ -1,0 +1,14 @@
+{
+  "id": "13828",
+  "title": "晚风河畔短视频截图",
+  "category": "其他",
+  "subcategory": "直播画面",
+  "width": 556,
+  "height": 1200,
+  "prompt": "{\n  \"type\": \"移动端短视频 App 截图\",\n  \"style\": \"照片级真实感，高度细节化\",\n  \"main_image\": {\n    \"subject\": \"{argument name=\\\"subject description\\\" default=\\\"一位留着深色长发、身穿白色上衣的年轻亚洲女性，回头看向镜头\\\"}\",\n    \"lighting\": \"黄金时刻，日落逆光，温暖的柔光\",\n    \"background\": \"{argument name=\\\"background location\\\" default=\\\"日落时分的河畔，背景为高耸的扭曲塔楼天际线\\\"}\"\n  },\n  \"ui_overlay\": {\n    \"top_bar\": {\n      \"left\": \"时间 9:41，菜单图标\",\n      \"center_tabs\": [\"经验\", \"团购\", \"关注\", \"推荐\"],\n      \"right\": \"信号，WiFi，电池 100，搜索图标\"\n    },\n    \"right_sidebar\": {\n      \"count\": 6,\n      \"elements\": [\n        \"带有红色加号按钮的头像\",\n        \"心形图标，文字为 '{argument name=\\\"like count\\\" default=\\\"23.6万\\\"}'\",\n        \"评论气泡图标，文字为 '1.6万'\",\n        \"星标图标，文字为 '2.8万'\",\n        \"分享箭头图标，文字为 '3.7万'\",\n        \"旋转的唱片图标\"\n      ]\n    },\n    \"bottom_left_info\": {\n      \"username\": \"{argument name=\\\"username\\\" default=\\\"@小鹿的日常\\\"}\",\n      \"caption\": \"{argument name=\\\"caption\\\" default=\\\"吹着晚风，看着日落，这一刻好治愈~ 🌅\\\"}\",\n      \"audio_track\": \"🎵 原声 @小鹿的日常创作的原声\"\n    },\n    \"bottom_nav\": {\n      \"count\": 5,\n      \"tabs\": [\n        \"首页\",\n        \"朋友 (带红色角标 2)\",\n        \"中央方形加号按钮\",\n        \"消息 (带红色角标 5)\",\n        \"我\"\n      ],\n      \"footer\": \"白色主页指示条\"\n    }\n  }\n}",
+  "image": "images/13828.jpg",
+  "thumb": "images/thumbs/13828.webp",
+  "likes": 62,
+  "person": false,
+  "seq": 6951
+}

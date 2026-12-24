@@ -1,0 +1,14 @@
+{
+  "id": "25397",
+  "title": "泳池拍美照，iPhone 17映青春",
+  "category": "人像写真",
+  "subcategory": "多人合照",
+  "width": 671,
+  "height": 1199,
+  "prompt": "{argument name=\"subject\" default=\"四位 20 多岁、可爱漂亮的日本年轻人\"} 在水上乐园游玩。{argument name=\"location\" default=\"泳池\"}。使用 {argument name=\"device\" default=\"iPhone 17\"} 拍摄。",
+  "image": "images/25397.jpg",
+  "thumb": "images/thumbs/25397.webp",
+  "likes": 44,
+  "person": false,
+  "seq": 1144
+}

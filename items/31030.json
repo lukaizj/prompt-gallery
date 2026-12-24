@@ -1,0 +1,19 @@
+{
+  "id": "31030",
+  "title": "水下动漫角色肖像插画",
+  "category": "动漫二次元",
+  "subcategory": "日漫艺术创作",
+  "width": 941,
+  "height": 1672,
+  "prompt": "prompt template\n------\n请生成4张独立9:16图片（不要拼接）：\n比例：9:16\n风格：水下梦幻摄影感插画 + 丁达尔光柱 + 气泡与海藻\n主题：与「海/水」强相关的动漫角色水下肖像\n人物（每张一个，成年）：\n1) Free! 中的七濑遥（成年；运动防晒冲浪服/短袖竞速泳装，清凉非色情）\n2) ONE PIECE中的甚平（鱼人武者气质）\n3) 来自深渊中的莉可（明确成年再演绎，探窟服）\n4) 文豪野犬中的芥川龙之介（黑红异能氛围可 stylize 为水下墨纹）\n构图：半身或三分之二，平视或微仰，水体包裹\n约束：可识别；清凉但非色情；禁止国旗符号",
+  "image": "images/31030.jpg",
+  "thumb": "images/thumbs/31030.webp",
+  "likes": 61,
+  "person": false,
+  "seq": 3515,
+  "extraImages": [
+    "images/extra/31030-1.jpg",
+    "images/extra/31030-2.jpg",
+    "images/extra/31030-3.jpg"
+  ]
+}

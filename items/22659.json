@@ -1,0 +1,14 @@
+{
+  "id": "22659",
+  "title": "抓拍韩女夜巷漫步",
+  "category": "性感写真",
+  "subcategory": "不漏诱惑",
+  "width": 900,
+  "height": 1200,
+  "prompt": "{\n  \"objective\": \"创作一张抓拍风格的智能手机街头照片，拍摄一位极其美丽的苗条 {argument name=\"ethnicity\" default=\"韩国\"} 女性，在夜晚的狭窄城市小巷中自信行走。\",\n  \"aspect_ratio\": \"3:4\",\n  \"composition\": {\n    \"style\": \"单次抓拍\",\n    \"camera_type\": \"智能手机\",\n    \"angle\": \"略微低角度，主体居中朝镜头走来\",\n    \"framing\": \"全身照，自然的非完美构图\",\n    \"aesthetic\": \"原始、未经修饰、街头摄影\"\n  },\n  \"character\": {\n    \"ethnicity\": \"韩国\",\n    \"appearance\": \"极其美丽，身材苗条，面部轮廓柔和\",\n    \"hair\": \"中短长度深色头发，略显凌乱，自然的动态感\",\n    \"expression\": \"自信、略带俏皮、放松\",\n    \"pose\": \"向前迈步中，自然的步伐，手臂轻微摆动\"\n  },\n  \"wardrobe_and_accessories\": {\n    \"outfit\": \"{argument name=\"outfit\" default=\"低领修身迷你裙（浅色，略微紧身）\"}\",\n    \"shoes\": \"过膝长靴\",\n    \"accessories\": [\n      \"时尚太阳镜\",\n      \"随手拎着的手提包\",\n      \"精致的首饰\"\n    ]\n  },\n  \"environment\": {\n    \"setting\": \"{argument name=\"setting\" default=\"夜晚狭窄的城市小巷\"}\",\n    \"details\": [\n      \"带有涂鸦的破旧墙壁\",\n      \"金属门和通风口\",\n      \"上方昏暗的暖色灯光\",\n      \"深邃的阴影与对比\",\n      \"略显潮湿或有质感的地面\"\n    ]\n  },\n  \"lighting\": {\n    \"type\": \"强烈的智能手机直射闪光灯\",\n    \"effect\": \"主体高光强烈，背景暗部衰减，高对比度\",\n    \"realism\": \"手机闪光灯特有的皮肤高光轻微过曝\"\n  },\n  \"style\": {\n    \"rendering\": \"照片级真实感\",\n    \"texture\": \"可见颗粒感、噪点，动态区域有轻微模糊\",\n    \"imperfections\": [\n      \"闪光灯眩光\",\n      \"轻微过曝\",\n      \"光线不均匀\",\n      \"轻微运动模糊\"\n    ],\n    \"color_grading\": \"自然色调，带有轻微暖色调\"\n  },\n  \"negative_prompt\": [\n    \"影棚灯光\",\n    \"完美构图\",\n    \"过度平滑的皮肤\",\n    \"高端时尚大片\",\n    \"电影感\",\n    \"过度修饰\",\n    \"对称的完美\"\n  ]\n}",
+  "image": "images/22659.jpg",
+  "thumb": "images/thumbs/22659.webp",
+  "likes": 69,
+  "person": false,
+  "seq": 5119
+}

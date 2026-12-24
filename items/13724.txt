@@ -1,0 +1,1 @@
+为 {argument name="game one" default="KartRider"} 和 {argument name="game two" default="QQ Speed"} 之间的联动活动生成一张宣传海报。

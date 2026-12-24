@@ -1,0 +1,19 @@
+{
+  "id": "30105",
+  "title": "游戏角色海报：暗黑奇幻，英文字幕",
+  "category": "游戏",
+  "subcategory": "英雄联盟",
+  "width": 1086,
+  "height": 1448,
+  "prompt": "Create a high-end dark fantasy game character poster based on the provided character image.\n\nPreserve the character’s identity, pose, facial features, outfit, weapon, lighting direction, and main composition. Do not change the original character design too much. Enhance the image into a premium collectible splash poster with cinematic atmosphere and integrated English typography.\n\nVisual style:\ndark fantasy anime illustration, semi-realistic game splash art, cinematic lighting, moody blue-black color palette, electric blue / violet / magenta highlights, smoky atmosphere, glowing energy effects, flowing hair, dramatic motion blur, sharp facial rendering, painterly texture, high contrast, premium editorial poster design.\n\nTypography design:\nAdd bold English graphic typography, large condensed uppercase title, distressed metallic texture, icy white text with subtle blue-violet glow, clean spacing, thin divider lines, small UI/HUD elements, decorative frames, tiny icons, barcode details, vertical side text, elegant game interface layout.\n\nText layout:\nPlace the main title in a large bold area without covering the face or important action.\nUse secondary text blocks around the character.\nAdd small side labels, role information, tagline, and graphic ornaments.\nTypography should blend naturally into the artwork, not look pasted on.\n\nPoster text example:\nMain title: “[CHARACTER NAME]”\nSubtitle: “[CHARACTER TITLE]”\nTagline: “[SHORT COOL QUOTE]”\nInfo block:\n“ORIGIN / POWER TYPE / ROLE”\nExample:\n“IONIAN RONIN / STEEL TEMPEST / MID LANE”\n\nDesign details:\nthin border lines, small diamonds, futuristic UI marks, vertical Japanese-inspired text accents, subtle scratches, dust particles, smoky overlays, glowing energy trails, cinematic depth, luxury collectible poster feeling.\n\nComposition:\n3:4 vertical poster, character dominates the frame, large title integrated with negative space, face and weapon remain clear, dynamic but readable layout, dark elegant background, premium game promotional artwork.\n\nAvoid:\nlow-quality text, messy typography, random unreadable words, covering the face, cheap poster loo",
+  "image": "images/30105.jpg",
+  "thumb": "images/thumbs/30105.webp",
+  "likes": 61,
+  "person": false,
+  "seq": 7421,
+  "extraImages": [
+    "images/extra/30105-1.jpg",
+    "images/extra/30105-2.jpg",
+    "images/extra/30105-3.jpg"
+  ]
+}

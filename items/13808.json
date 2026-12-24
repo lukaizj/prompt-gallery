@@ -1,0 +1,14 @@
+{
+  "id": "13808",
+  "title": "星街彗星动漫插画，双马尾校服造型",
+  "category": "插画艺术",
+  "subcategory": "漫画",
+  "width": 567,
+  "height": 1199,
+  "prompt": "一张 {argument name=\"character name\" default=\"星街彗星\"} 的动漫全身插画，她留着长长的 {argument name=\"hair color\" default=\"浅蓝色\"} 头发，扎成蓬松的双马尾，并用深蓝色条纹丝带固定。她有着柔和的紫色双眸和温柔的微笑。她身着 {argument name=\"outfit\" default=\"校服，包括白色翻领衬衫、蓝色领带、一件微微滑落肩头的米色开衫，以及一条灰色格纹百褶短裙\"}。她的装束搭配深蓝色短袜和黑色乐福鞋。她 {argument name=\"pose\" default=\"双手轻扣于腰前，双腿微微交叉，姿态放松地站立\"}。背景为 {argument name=\"background\" default=\"简洁的浅灰色渐变\"}，突显出角色干净的线条和柔和的高品质动漫阴影。",
+  "image": "images/13808.jpg",
+  "thumb": "images/thumbs/13808.webp",
+  "likes": 48,
+  "person": false,
+  "seq": 6483
+}

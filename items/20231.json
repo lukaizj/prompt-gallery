@@ -1,0 +1,14 @@
+{
+  "id": "20231",
+  "title": "棒球赛观众被抓拍瞬间，表情尴尬，实拍氛围字幕",
+  "category": "动漫二次元",
+  "subcategory": "可爱动漫",
+  "width": 960,
+  "height": 1200,
+  "prompt": "生成一张该角色在 {argument name=\"event\" default=\"观看棒球比赛\"} 期间被转播摄像机或体育场大屏幕捕捉到的瞬间图像。他们身穿球衣坐在观众席中，表情略显尴尬，呈现出一种被抓拍时的自然状态。画面需包含体育场氛围、电视转播风格的字幕，并具有仿佛现场实拍般的逼真感。",
+  "image": "images/20231.jpg",
+  "thumb": "images/thumbs/20231.webp",
+  "likes": 66,
+  "person": false,
+  "seq": 3056
+}

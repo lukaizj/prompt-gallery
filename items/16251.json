@@ -1,0 +1,14 @@
+{
+  "id": "16251",
+  "title": "运动艺术装置，女性运动员轻盈漂浮",
+  "category": "海报设计",
+  "subcategory": "运动海报",
+  "width": 1200,
+  "height": 1200,
+  "prompt": "前卫运动服饰广告场景，将 {argument name=\"subject\" default=\"巨大的健身哑铃\"} 转化为雕塑艺术装置，一位 {argument name=\"athlete type\" default=\"女性运动员\"} 轻松地斜靠在张紧的缆绳上，宛如漂浮在设计师款躺椅中。在她身后，单词“{argument name=\"bold text\" default=\"BANGER\"}”以超大号粗体字呈现，作为极具视觉冲击力的核心元素。场景设定在纯净的白色摄影棚内，抛光如镜的球场地板映照出整个画面。奢华运动时尚美学，电影级灯光设计，极简而有力，画面极其纯净，采用 1:1 正方形构图。",
+  "image": "images/16251.jpg",
+  "thumb": "images/thumbs/16251.webp",
+  "likes": 62,
+  "person": false,
+  "seq": 4117
+}

@@ -1,0 +1,1 @@
+使用 GPT image2 创建一张 {argument name="genre" default="虚构"} 动漫电影海报。

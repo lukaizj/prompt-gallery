@@ -1,0 +1,19 @@
+{
+  "id": "35400",
+  "title": "NARUTO女性角色糖画海报",
+  "category": "动漫二次元",
+  "subcategory": "日漫艺术创作",
+  "width": 941,
+  "height": 1672,
+  "prompt": "BLEACH girls～\n---\n请使用下面的prompt生成8张独立的图片（注意，不是多张图片collage到一张里，而是8张独立的图片）\n比例：9:16\n人物：random adult female character from {NARUTO}\n主题：人物海报\n风格：{糖画 + 线描}\n安全约束：请不要出现肢体瑕疵（比如手指脚趾缺失等问题）",
+  "image": "images/35400.jpg",
+  "thumb": "images/thumbs/35400.webp",
+  "likes": 73,
+  "person": false,
+  "seq": 3808,
+  "extraImages": [
+    "images/extra/35400-1.jpg",
+    "images/extra/35400-2.jpg",
+    "images/extra/35400-3.jpg"
+  ]
+}

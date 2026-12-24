@@ -1,0 +1,14 @@
+{
+  "id": "16293",
+  "title": "姓名冒险启程，由你抉择未来",
+  "category": "海报设计",
+  "subcategory": "电影封面",
+  "width": 1200,
+  "height": 848,
+  "prompt": "创作一幅类似于电车广告风格的漫画。角色名称为“{argument name=\"character name\" default=\"姓名\"}”。漫画标题为“{argument name=\"comic title\" default=\"由你决定\"}”，宣传语为“由你决定”。他/她是“{argument name=\"story summary\" default=\"简要描述角色的性格、世界观及故事梗概\"}”。",
+  "image": "images/16293.jpg",
+  "thumb": "images/thumbs/16293.webp",
+  "likes": 47,
+  "person": false,
+  "seq": 4121
+}

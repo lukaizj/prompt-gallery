@@ -1,0 +1,14 @@
+{
+  "id": "33642",
+  "title": "长发女性服饰拆解图",
+  "category": "插画艺术",
+  "subcategory": "人or物拆解",
+  "width": 2048,
+  "height": 1536,
+  "prompt": "{argument name=\"character description\" default=\"长发黑发年轻女性，身穿白色衬衫、黑色丝带、格子裙\"}",
+  "image": "images/33642.png",
+  "thumb": "images/thumbs/33642.webp",
+  "likes": 23,
+  "person": false,
+  "seq": 6864
+}

@@ -1,0 +1,2 @@
+风格：一张 Instagram 快拍快照，主角为 {argument name="character" default="阿贝多 Cosplay"}
+- 内容：{argument name="pose" default="蹲在地上直视镜头"}，做出夸张的叛逆手势，翻着白眼，表情傲慢且不屑

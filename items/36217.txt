@@ -1,0 +1,106 @@
+Gemini Nano Banana Pro 
+
+Prompt:
+{
+  "style": "Ultra Photorealistic Portrait Photography",
+  "render_quality": {
+    "detail_level": "extreme",
+    "skin_texture": "natural pores, soft matte finish, subtle highlight on cheekbones",
+    "sharpness": "high micro-contrast, crisp eyelashes and hair strands",
+    "color_depth": "rich 16-bit color, accurate skin tones",
+    "noise": "minimal, clean sensor output",
+    "dynamic_range": "wide, preserved highlights and soft shadow falloff"
+  },
+  "environment": {
+    "setting": "indoor bedroom or hotel-style room",
+    "background_elements": [
+      "bed with light blue bedding",
+      "wooden door with mounted paper or sign",
+      "blue hard-shell suitcase",
+      "soft neutral-colored walls",
+      "indoor ambient lighting"
+    ],
+    "depth_of_field": "none"
+  },
+  "subject": {
+    "gender_presentation": "feminine",
+    "age_range": "young adult",
+    "skin_tone": "fair, cool undertones",
+    "hair": {
+      "color": "light blonde",
+      "length": "short to medium",
+      "style": "layered bob with soft volume and side part",
+      "texture": "smooth with natural flyaways"
+    },
+    "eyes": {
+      "color": "light green / gray-green",
+      "makeup": "defined eyeliner, long lashes, subtle eyeshadow"
+    },
+    "facial_features": {
+      "eyebrows": "dark, sharply shaped",
+      "nose": "small hoop nose ring on nostril",
+      "lips": "full, glossy nude-pink lipstick"
+    },
+    "body_details": {
+      "tattoos": [
+        "fine-line botanical tattoos across upper chest",
+        "tattoos visible on arms"
+      ]
+    }
+  },
+  "pose_and_expression": {
+    "pose": "close-up selfie portrait, arm raised, hand touching lower lip",
+    "head_angle": "slightly tilted",
+    "gaze": "direct eye contact with camera",
+    "expression": "confident, sultry, relaxed"
+  },
+  "clothing_and_accessories": {
+    "top": {
+      "type": "black lace-trim camisole or bralette",
+      "fit": "form-fitting",
+      "material": "soft fabric with lace edges"
+    },
+    "jewelry": [
+      "silver chain necklace",
+      "multiple cross pendants",
+      "safety-pin style chain detail"
+    ],
+    "nails": {
+      "color": "deep red",
+      "finish": "glossy"
+    }
+  },
+  "lighting": {
+    "primary_light": "soft natural daylight from window",
+    "direction": "front-left angle",
+    "quality": "diffused, flattering, low harsh shadows",
+    "highlight_areas": [
+      "eyes",
+      "cheekbones",
+      "nose bridge",
+      "collarbone"
+    ]
+  },
+  "mood_and_aesthetic": {
+    "mood": "intimate, confident, stylish",
+    "aesthetic": "modern alternative glamour",
+    "vibe": "casual indoor selfie with editorial polish"
+  },
+  "camera_details": {
+    "camera_type": "DSLR or mirrorless",
+    "lens": "35mm or 50mm prime",
+    "aperture": "f/1.8",
+    "iso": "100–200",
+    "shutter_speed": "1/125s",
+    "focus": "eye autofocus, razor-sharp on eyes",
+    "white_balance": "daylight",
+    "framing": "tight portrait, chest-up composition",
+    "perspective": "slightly elevated selfie angle"
+  },
+  "post_processing": {
+    "retouching": "minimal, natural skin smoothing",
+    "contrast": "soft contrast curve",
+    "color_grading": "neutral-warm tones with subtle cinematic balance",
+    "clarity": "enhanced eyes and jewelry only"
+  }
+}

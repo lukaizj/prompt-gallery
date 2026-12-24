@@ -1,0 +1,14 @@
+{
+  "id": "36048",
+  "title": "暗光室内肖像：黑肩衣少女，光影卧室",
+  "category": "性感写真",
+  "subcategory": "大凶美女",
+  "width": 784,
+  "height": 1168,
+  "prompt": "Gemini Nano Banana Pro / Grok Imagine\n\n{\n\n\"prompt\": \"Create an ultra-realistic cinematic indoor portrait of a young woman standing in a dimly lit room. She has long, slightly tousled black hair falling naturally over her shoulders, fair smooth skin, and soft facial features with full lips and expressive eyes. She is turned three-quarters toward the camera, looking directly at the viewer with a calm, confident, subtly seductive expression. She is wearing a black off-the-shoulder, form-fitting bodysuit that exposes the shoulders and décolletage, emphasizing elegant curves. One hand rests on her hip while her body posture is relaxed yet poised. Warm ambient tungsten lighting from a single exposed bulb behind her creates a moody atmosphere, soft shadows, and cinematic contrast. Background is a minimal bedroom interior with dark curtains, wooden elements, and shallow depth of field. Shot on a 50mm lens look, wide aperture (f/1.8), creamy bokeh, natural skin texture, realistic shadows, high dynamic range, fashion editorial style, ultra-high resolution, photorealistic detail.\",\n\n\"negative_prompt\": \"cartoon, illustration, anime, CGI, plastic skin, over-smoothed face, distorted anatomy, extra limbs, deformed hands, unrealistic proportions, harsh flash, flat lighting, low resolution, blur, noise, watermark, text, logo\",\n\n\"image_ratio\": \"3:4\",\n\n\"quality\": \"ultra\",\n\n\"style\": \"photorealistic\",\n\n\"lighting\": \"warm cinematic low-key lighting\",\n\n\"camera\": {\n\n\"lens\": \"50mm\",\n\n\"aperture\": \"f/1.8\",\n\n\"depth_of_field\": \"shallow\"\n\n}\n\n}",
+  "image": "images/36048.jpg",
+  "thumb": "images/thumbs/36048.webp",
+  "likes": 0,
+  "person": false,
+  "seq": 5607
+}

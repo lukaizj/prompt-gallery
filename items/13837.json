@@ -1,0 +1,14 @@
+{
+  "id": "13837",
+  "title": "广州塔日落界面截图，长发女回眸",
+  "category": "其他",
+  "subcategory": "直播画面",
+  "width": 555,
+  "height": 1200,
+  "prompt": "{\n  \"type\": \"社交媒体视频应用界面截图\",\n  \"main_visual\": {\n    \"subject\": \"年轻亚洲女性，长黑发在风中飘动，身穿白色上衣，回眸看向镜头\",\n    \"setting\": \"{argument name=\\\"background location\\\" default=\\\"广州塔江边日落时分\\\"}\",\n    \"lighting\": \"黄金时刻，温暖的夕阳余晖\"\n  },\n  \"ui_layout\": {\n    \"top_status_bar\": {\n      \"elements\": 4,\n      \"labels\": [\"9:41\", \"信号\", \"Wi-Fi\", \"100% 电量\"]\n    },\n    \"top_navigation\": {\n      \"elements\": 6,\n      \"labels\": [\"菜单图标\", \"经验\", \"团购\", \"关注\", \"{argument name=\\\"active tab\\\" default=\\\"推荐\\\"}\", \"搜索图标\"]\n    },\n    \"right_interaction_bar\": {\n      \"elements\": 6,\n      \"labels\": [\"带红色加号的头像\", \"带 {argument name=\\\"like count\\\" default=\\\"23.6万\\\"} 的点赞图标\", \"带 1.6万 的评论图标\", \"带 2.8万 的收藏图标\", \"带 3.7万 的分享图标\", \"旋转的音乐唱片\"]\n    },\n    \"bottom_left_text\": {\n      \"elements\": 3,\n      \"labels\": [\"{argument name=\\\"username\\\" default=\\\"@小鹿的日常\\\"}\", \"{argument name=\\\"caption\\\" default=\\\"吹着晚风，看着日落，这一刻好治愈~ 🌅\\\"}\", \"带音乐符号的图标 原声 @小鹿的日常创作的原声\"]\n    },\n    \"bottom_navigation\": {\n      \"elements\": 5,\n      \"labels\": [\"首页\", \"朋友（带红色角标 2）\", \"方形加号按钮\", \"消息（带红色角标 5）\", \"我\"]\n    }\n  }\n}",
+  "image": "images/13837.jpg",
+  "thumb": "images/thumbs/13837.webp",
+  "likes": 56,
+  "person": false,
+  "seq": 6953
+}

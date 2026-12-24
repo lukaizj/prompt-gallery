@@ -1,0 +1,1 @@
+{argument name="character" default="李师师"} 的直播间，一位古风美女正在弹奏琵琶并演唱，直播间弹幕滚动着“{argument name="comment" default="打赏 10,000"}”。

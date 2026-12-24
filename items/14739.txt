@@ -1,0 +1,1 @@
+一位 {argument name="subject" default="美丽的女性"} 正在 {argument name="location" default="地铁"} 上看着 {argument name="object" default="她的手机"}；一张抓拍照片。

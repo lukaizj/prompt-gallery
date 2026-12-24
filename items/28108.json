@@ -1,0 +1,14 @@
+{
+  "id": "28108",
+  "title": "先锋街头服饰男性角色设计图",
+  "category": "动漫二次元",
+  "subcategory": "角色板or三视图",
+  "width": 1200,
+  "height": 675,
+  "prompt": "角色设计图，全身转面图，{argument name=\"character\" default=\"男性创作者\"}，引人注目的先锋街头服饰。身着 {argument name=\"clothing style\" default=\"哑光黑不对称机能夹克\"}，配有精致的荧光绿滚边，深炭灰色高领毛衣，带有金属扣带的战术工装裤，厚底未来感运动鞋。佩戴几何形状的有色智能眼镜。背景为 {argument name=\"background\" default=\"极简灰白色摄影棚背景\"}。高对比度，电影级布光，利落美学，超精细，8k，Unreal Engine 5 渲染风格 --ar 16:9",
+  "image": "images/28108.jpg",
+  "thumb": "images/thumbs/28108.webp",
+  "likes": 36,
+  "person": false,
+  "seq": 3442
+}

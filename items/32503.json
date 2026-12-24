@@ -1,0 +1,14 @@
+{
+  "id": "32503",
+  "title": "汽车全貌矢量图，细节逼真",
+  "category": "车辆机械",
+  "subcategory": "车",
+  "width": 1672,
+  "height": 941,
+  "prompt": "[Car full description and movie-accurate details], three-quarter view, vector art style, clean bold lines with subtle gradients, lowered aggressive stance, detailed wheels and lights. Background solid [main car color] with soft glossy reflection on ground. Top center: [Brand] logo. Below logo: \"[Model Name]\" sleek modern font. Main car scaled huge dominating the frame, 16:9 aspect ratio, dynamic composition",
+  "image": "images/32503.png",
+  "thumb": "images/thumbs/32503.webp",
+  "likes": 6,
+  "person": false,
+  "seq": 7347
+}

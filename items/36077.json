@@ -1,0 +1,14 @@
+{
+  "id": "36077",
+  "title": "青春少女手机自拍拼贴，暖笑白衬衫",
+  "category": "插画艺术",
+  "subcategory": "涂鸦影子",
+  "width": 680,
+  "height": 1200,
+  "prompt": "Meta AI\n\nprompt\n\n{\n\n\"subject\": {\n\n\"person\": \"young girl\",\n\n\"features\": [\n\n\"long wavy ginger hair\",\n\n\"pale complexion\",\n\n\"blue eyes\",\n\n\"natural makeup\"\n\n],\n\n\"clothing\": \"white oversized button-down shirt with black floral lace or embroidery detail on the torso\",\n\n\"poses\": [\n\n\"holding a silver smartphone looking down\",\n\n\"smiling warmly towards the camera\",\n\n\"neutral expression looking forward\"\n\n]\n\n},\n\n\"composition\": {\n\n\"type\": \"photocollage\",\n\n\"arrangement\": \"three overlapping iterations of the same person at different heights\",\n\n\"background\": \"plain solid white\",\n\n\"layering\": \"central figure in the back, one figure to the bottom left, one figure to the bottom right\"\n\n},\n\n\"style_and_art_direction\": {\n\n\"aesthetic\": \"soft girl, fan-edit, scrapbook style\",\n\n\"outlines\": \"thick hand-drawn white and grey 'sticker' borders around each figure\",\n\n\"decorations\": [\n\n\"scattered dark grey hearts\",\n\n\"small five-pointed stars\",\n\n\"doodle-style graphic elements\"\n\n],\n\n\"color_palette\": {\n\n\"primary\": \"white and cream\",\n\n\"accents\": [\"charcoal grey\", \"muted ginger\", \"monochrome black lace\"]\n\n},\n\n\"lighting\": \"soft, even studio lighting with low contrast and a slightly desaturated matte finish\"\n\n},\n\n\"technical_details\": {\n\n\"aspect_ratio\": \"2:3\",\n\n\"image_quality\": \"clean digital edit, high resolution, sharp focus on subjects, 2D graphic overlay\"\n\n}\n\n}",
+  "image": "images/36077.jpg",
+  "thumb": "images/thumbs/36077.webp",
+  "likes": 0,
+  "person": false,
+  "seq": 6920
+}

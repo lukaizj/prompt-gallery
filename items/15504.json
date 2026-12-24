@@ -1,0 +1,14 @@
+{
+  "id": "15504",
+  "title": "未来镜框雕塑，超模随意坐，粉蓝棚背景",
+  "category": "产品电商",
+  "subcategory": "女性产品海报",
+  "width": 1200,
+  "height": 1200,
+  "prompt": "前卫时尚广告，超大款未来感太阳镜如雕塑般摆放，模特随意地坐在镜框上，仿佛坐在家具上，后方是巨大的粗体白色排版文字 \"{argument name=\"text\" default=\"VISION\"}\"，背景为 {argument name=\"color\" default=\"粉蓝色\"} 的摄影棚背景，反光地板，奢华眼镜广告美学，超简洁布局，杂志编辑风格，1:1",
+  "image": "images/15504.jpg",
+  "thumb": "images/thumbs/15504.webp",
+  "likes": 35,
+  "person": false,
+  "seq": 7154
+}

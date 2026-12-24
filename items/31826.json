@@ -1,0 +1,14 @@
+{
+  "id": "31826",
+  "title": "未来机械女神展海报",
+  "category": "车辆机械",
+  "subcategory": "3D",
+  "width": 941,
+  "height": 1672,
+  "prompt": "Use case: ads-marketing. Asset type: vertical 3D art exhibition poster.\n\nCreate a 9:16 portrait black-background poster featuring a clearly adult feminine porcelain android sculpture centered slightly right. The figure has smooth pearl-white glazed ceramic skin, visible neck and shoulders, an elegant gold filigree masquerade mask, swept-back silver sculpted hair, and two large upward-curving ivory wing structures behind the head and shoulders.\n\nGold ornamental inlays trace the torso and forearms; one graceful articulated hand rests near the upper chest. Use studio 3D rendering with glossy highlights, subtle subsurface translucency, black reflections, warm gold bounce light, and strong depth separation. Keep the background almost pure black with a few large dark geometric planes.\n\nOverlay oversized cold-white condensed sans-serif typography across the foreground, stacked and intentionally cropped: exact words \"NEW / ART / TEST / 2026\". Several foreground letters must be extremely close to camera and heavily defocused while central letters remain partly sharp, creating a layered depth-of-field veil across the sculpture. Add thin white elliptical orbit lines curving behind and in front of the figure.\n\nAt upper left place the exact date \"15—20 JULY\" and beneath it small clean editorial lines reading \"RESOURCE / HOLOGRAPHIC FORM / GRAPHIC POSTER STUDY\". At upper right add a small plain \"genvizu\" wordmark inside a simple outlined rectangle, not a logo imitation.\n\nAdd three small left-aligned text blocks using the exact headings \"FORM\", \"LIGHT\", and \"MATERIAL\" with short readable neutral descriptions; add one small paragraph near lower left. Typography is crisp Swiss-style editorial except for the intentionally blurred giant foreground letters.\n\nPalette black, porcelain white, silver, and restrained antique gold. No third-party audio logo, no real website, no lorem ipsum, no watermark, no signature, no QR code, no exposed anatomy, no religious iconography. Avoid extra figures, rainbow color, flat lighting, plastic toy look, malformed hands, perfectly centered symmetry.",
+  "image": "images/31826.jpg",
+  "thumb": "images/thumbs/31826.webp",
+  "likes": 52,
+  "person": false,
+  "seq": 7344
+}

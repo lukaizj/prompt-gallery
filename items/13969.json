@@ -1,0 +1,14 @@
+{
+  "id": "13969",
+  "title": "青龙装束青年角色设定集",
+  "category": "动漫二次元",
+  "subcategory": "角色板or三视图",
+  "width": 1024,
+  "height": 1024,
+  "prompt": "{\n  \"type\": \"动漫角色设定集\",\n  \"character\": {\n    \"description\": \"年轻男子，{argument name=\\\"hair color\\\" default=\\\"浅蓝色\\\"} 长发高马尾，表情冷静\",\n    \"outfit\": \"{argument name=\\\"outfit style\\\" default=\\\"蓝色和服配金色龙纹刺绣及白色羽织\\\"}\"\n  },\n  \"layout\": {\n    \"header\": {\n      \"title\": \"{argument name=\\\"character title\\\" default=\\\"青龙装束的青年\\\"}\",\n      \"subtitle\": \"角色三面图・设定资料\",\n      \"info_box\": {\n        \"labels\": [\"姓名：\", \"设定：\", \"身高：{argument name=\\\"height\\\" default=\\\"178cm\\\"}\", \"年龄：20岁左右\", \"主题：{argument name=\\\"motif\\\" default=\\\"青龙\\\"}・和装\"]\n      }\n    },\n    \"main_views\": {\n      \"count\": 3,\n      \"poses\": [\"正面\", \"侧面\", \"背面\"],\n      \"labels\": [\"正面\", \"侧面\", \"背面\"]\n    },\n    \"sidebar_right\": {\n      \"expressions\": {\n        \"title\": \"表情集\",\n        \"count\": 4,\n        \"labels\": [\"通常\", \"微笑\", \"冷静\", \"思考\"]\n      },\n      \"details\": {\n        \"title\": \"细节・装饰\",\n        \"count\": 4,\n        \"labels\": [\"家纹装饰金属件\", \"胸前组纽与流苏\", \"和服青龙刺绣\", \"背面家纹\"]\n      }\n    },\n    \"footer\": {\n      \"memo\": {\n        \"title\": \"角色设定备注\",\n        \"bullet_points_count\": 3\n      },\n      \"color_palette\": {\n        \"title\": \"配色方案\",\n        \"count\": 6,\n        \"labels\": [\"头发\", \"眼睛\", \"和服\", \"羽织\", \"点缀色・刺绣\", \"腰带・组纽\"]\n      }\n    }\n  }\n}",
+  "image": "images/13969.jpg",
+  "thumb": "images/thumbs/13969.webp",
+  "likes": 33,
+  "person": false,
+  "seq": 2728
+}

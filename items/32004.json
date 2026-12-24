@@ -1,0 +1,19 @@
+{
+  "id": "32004",
+  "title": "BLEACH女孩光影战斗瞬间",
+  "category": "人像写真",
+  "subcategory": "真人日漫",
+  "width": 941,
+  "height": 1672,
+  "prompt": "比例：9:16\n主题：{女孩}在和敌人进行激烈的战斗ing；\n风格：photorealistic 超写实；\n拍摄器材：iPhone16 Pro后置摄像头+人像模式+Live Photo\n构图：莫兰迪色调的纯色色块作为骨架\n镜头：close-up view, lower angle view，快门1s，有明显光影延时效应；\n人物：{女孩} random adult female character from {BLEACH} ，东亚审美，韩系Kpop女神范儿，眼睛大而清透，水润唇彩，牛奶肌肤白皙；detailed skin texture with a few moles & clear detailed skin pores；高鼻梁，鹅蛋脸，尖下巴；身材纤细匀称，尤其腿苗条纤细笔直；能看到少许但清晰的汗水；\n负向约束：不要出现手指/脚趾缺失（或多余）等肢体瑕疵；",
+  "image": "images/32004.jpg",
+  "thumb": "images/thumbs/32004.webp",
+  "likes": 59,
+  "person": false,
+  "seq": 1614,
+  "extraImages": [
+    "images/extra/32004-1.jpg",
+    "images/extra/32004-2.jpg",
+    "images/extra/32004-3.jpg"
+  ]
+}

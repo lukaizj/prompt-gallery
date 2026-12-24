@@ -1,0 +1,17 @@
+{
+  "id": "37020",
+  "title": "洗衣间白衣少女弯腰回眸",
+  "category": "性感写真",
+  "subcategory": "不漏诱惑",
+  "width": 800,
+  "height": 1200,
+  "prompt": "{\n  \"visual_details\": {\n    \"subject\": \"Woman with long blonde hair and bangs, light eyes, subtle smile.\",\n    \"pose\": \"Bending forward, looking back over shoulder towards camera.\",\n    \"clothing\": \"White ribbed sleeveless crop top, fitted light blue denim shorts with a classic five-pocket design and rolled hems.\",\n    \"setting\": \"Laundry room, white front-loading washing machine and dryer, dark brown upper cabinets.\",\n    \"props\": \"White framed sign reading 'Laundry WASH DRY', cleaning supplies (Tide, Method), basket of clothespins, towels.\"\n  },\n  \"quality_parameters\": {\n    \"resolution\": \"4k HD\",\n    \"style\": \"Raw, unfiltered photograph\",\n    \"lighting\": \"Clear, direct indoor lighting\",\n    \"details\": \"Sharp focus, deep depth of field, natural skin and fabric textures\"\n  },\n  \"prompt\": \"4k HD photorealistic shot of a blonde woman wearing a white ribbed sleeveless crop top and fitted light blue denim shorts with rolled hems, bending over and looking back over her shoulder. Setting is a sharp, clear laundry room with visible washing machines, dark cabinets, a 'Laundry' sign, and detailed cleaning products. No background blurs.\"\n}",
+  "image": "images/37020.jpg",
+  "thumb": "images/thumbs/37020.webp",
+  "likes": 346,
+  "person": false,
+  "seq": 5782,
+  "extraImages": [
+    "images/extra/37020-1.jpg"
+  ]
+}

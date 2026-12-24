@@ -1,0 +1,65 @@
+White clothes, black cat 🐈‍⬛
+
+Nano Banana Pro via Gemini:
+
+{
+
+"subject": {
+
+"person": "A young Japanese woman with platinum blonde hair and a slim hourglass figure, sitting cross-legged on a white floor",
+
+"pose": "Mirror selfie, holding a smartphone, slight smile, relaxed posture",
+
+"clothing": [
+
+"White latex bodysuit",
+
+"White lace tights"
+
+],
+
+"animal": "A sleek black cat with green eyes sitting closely next to the woman"
+
+},
+
+"environment": {
+
+"setting": "Minimalist, bright white bedroom",
+
+"background_elements": [
+
+"White dresser",
+
+"White bed frame with white linens",
+
+"Sheer white curtains with soft natural light diffusing through"
+
+],
+
+"flooring": "Light-colored wood or white laminate floor planks"
+
+},
+
+"aesthetic_and_style": {
+
+"color_palette": ["Monochromatic white", "High-contrast black accent (cat)"],
+
+"lighting": "Soft, diffused natural daylight, bright and airy, minimal shadows",
+
+"composition": "Full-body mirror selfie, vertical orientation, centered subject",
+
+"mood": "Cozy, clean girl aesthetic, serene, minimalist, hygge"
+
+},
+
+"technical_details": {
+
+"camera_angle": "Eye-level mirror reflection",
+
+"focus": "Sharp focus on the subject and cat",
+
+"texture_details": "Visible glossy latex texture on the bodysuit, intricate lace patterns on the tights, smooth fur on the cat"
+
+}
+
+}

@@ -1,0 +1,14 @@
+{
+  "id": "13844",
+  "title": "短视频App界面：亚裔女性日落滨江",
+  "category": "其他",
+  "subcategory": "直播画面",
+  "width": 555,
+  "height": 1200,
+  "prompt": "{\n  \"type\": \"社交媒体短视频 App 界面模型\",\n  \"main_image\": {\n    \"subject\": \"{argument name=\\\"subject description\\\" default=\\\"一位留着深色长发、身穿白色露肩上衣的年轻亚裔女性\\\"}\",\n    \"pose\": \"回头看向镜头，面带温柔微笑，头发在微风中轻轻飘动\",\n    \"setting\": \"{argument name=\\\"background location\\\" default=\\\"日落时分的滨江步道，背景有高大的现代塔楼和城市天际线\\\"}\",\n    \"lighting\": \"黄金时刻，温暖的阳光映照在河面上\"\n  },\n  \"ui_layout\": {\n    \"top_bar\": {\n      \"status_icons\": [\"时间 9:41\", \"蜂窝信号\", \"Wi-Fi\", \"电池 100\"],\n      \"navigation\": {\n        \"left\": \"菜单图标\",\n        \"center_tabs\": [\"经验\", \"团购\", \"关注\", \"{argument name=\\\"active top tab\\\" default=\\\"推荐\\\"}\"],\n        \"right\": \"搜索图标\"\n      }\n    },\n    \"right_sidebar\": {\n      \"count\": 6,\n      \"elements\": [\n        \"带有粉色加号按钮的头像\",\n        \"带有“23.6万”文本的心形图标\",\n        \"带有“1.6万”文本的聊天气泡图标\",\n        \"带有“2.8万”文本的星形图标\",\n        \"带有“3.7万”文本的分享箭头图标\",\n        \"旋转的音乐唱片图标\"\n      ]\n    },\n    \"bottom_left_overlay\": {\n      \"username\": \"{argument name=\\\"username\\\" default=\\\"@小鹿的日常\\\"}\",\n      \"caption\": \"{argument name=\\\"caption text\\\" default=\\\"吹着晚风，看着日落，这一刻好治愈~ 🌅\\\"}\",\n      \"audio_track\": \"🎵 原声 @小鹿的日常创作的原声\"\n    },\n    \"bottom_navigation_bar\": {\n      \"count\": 5,\n      \"tabs\": [\n        \"首页\",\n        \"朋友 (带红色角标 '2')\",\n        \"圆角方形中央加号按钮\",\n        \"消息 (带红色角标 '5')\",\n        \"我\"\n      ]\n    }\n  }\n}",
+  "image": "images/13844.jpg",
+  "thumb": "images/thumbs/13844.webp",
+  "likes": 55,
+  "person": false,
+  "seq": 6955
+}

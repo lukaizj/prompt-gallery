@@ -1,0 +1,17 @@
+{
+  "id": "13951",
+  "title": "《西游记角色头像图标集》",
+  "category": "其他",
+  "subcategory": "表情包",
+  "width": 1200,
+  "height": 1012,
+  "prompt": "{\n  \"type\": \"角色头像图标集\",\n  \"theme\": \"{argument name=\\\"theme\\\" default=\\\"西游记角色\\\"}\",\n  \"style\": \"{argument name=\\\"art style\\\" default=\\\"简洁扁平矢量插画，卡通风格，纯色，粗轮廓\\\"}\",\n  \"background\": \"{argument name=\\\"background\\\" default=\\\"浅灰色纹理背景\\\"}\",\n  \"layout\": {\n    \"description\": \"2 行 4 列圆形肖像，下方均带有中英文文本标签\",\n    \"center_text\": \"{argument name=\\\"watermark\\\" default=\\\"@austinit\\\"}\"\n  },\n  \"avatars\": [\n    {\n      \"chinese_label\": \"孙悟空\",\n      \"english_label\": \"Sun Wukong\",\n      \"visuals\": \"戴着金箍的猴子，身穿黄衫，系着蓝色围巾，手持金箍棒\"\n    },\n    {\n      \"chinese_label\": \"唐僧\",\n      \"english_label\": \"Tang Sanzang\",\n      \"visuals\": \"神态安详的僧人，身穿红金袈裟，头戴华丽的五佛冠，手持禅杖\"\n    },\n    {\n      \"chinese_label\": \"猪八戒\",\n      \"english_label\": \"Zhu Bajie\",\n      \"visuals\": \"面带微笑的猪头人身形象，身穿黑袍，手持九齿钉耙\"\n    },\n    {\n      \"chinese_label\": \"沙悟净\",\n      \"english_label\": \"Sha Wujing\",\n      \"visuals\": \"留着胡须的男子，戴着月牙头带，身穿绿袍，佩戴大念珠，手持降妖宝杖\"\n    },\n    {\n      \"chinese_label\": \"白龙马\",\n      \"english_label\": \"White Dragon Horse\",\n      \"visuals\": \"带有装饰性马笼头的白马头像\"\n    },\n    {\n      \"chinese_label\": \"太上老君\",\n      \"english_label\": \"Taishang Laojun\",\n      \"visuals\": \"留着长白胡须的年长圣人，身穿黄袍，脑后有金色光环，单手举起作讲经状\"\n    },\n    {\n      \"chinese_label\": \"观音菩萨\",\n      \"english_label\": \"Guanyin\",\n      \"visuals\": \"神态安详的女神，身穿白色连帽长袍，佩戴华丽首饰，单手举起作祝福状\"\n    },\n    {\n      \"chinese_label\": \"牛魔王\",\n      \"english_label\": \"Bull Demon King\",\n      \"visuals\": \"凶猛的蓝色皮肤牛头人，长着黑色犄角，红发，身穿盔甲并系着红色围巾\"\n    }\n  ]\n}",
+  "image": "images/13951.jpg",
+  "thumb": "images/thumbs/13951.webp",
+  "likes": 50,
+  "person": false,
+  "seq": 6960,
+  "extraImages": [
+    "images/extra/13951-1.jpg"
+  ]
+}

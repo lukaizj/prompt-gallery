@@ -1,0 +1,14 @@
+{
+  "id": "26686",
+  "title": "运动服饰广告：雕塑装置与运动员，奢华光影美学",
+  "category": "海报设计",
+  "subcategory": "体育海报",
+  "width": 1200,
+  "height": 1200,
+  "prompt": "先锋运动服饰时尚广告，一个超大号的 {argument name=\"prop\" default=\"篮球\"} 被处理成雕塑般的艺术装置，一位女性运动员斜倚在其弧形表面上，宛如躺在设计师家具上，背景中填充着巨大的粗体字 \"{argument name=\"headline\" default=\"ELEVATE\"}\"，浓郁的 {argument name=\"background color\" default=\"焦橙色\"} 工作室背景，高光反射地面，奢华高端运动时尚美学，戏剧性的电影级灯光，极致简约的构图，1:1",
+  "image": "images/26686.jpg",
+  "thumb": "images/thumbs/26686.webp",
+  "likes": 59,
+  "person": false,
+  "seq": 4529
+}

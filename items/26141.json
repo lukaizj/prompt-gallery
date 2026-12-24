@@ -1,0 +1,14 @@
+{
+  "id": "26141",
+  "title": "猫咪拟人化：18岁少年，毛色发色，猫眼人瞳",
+  "category": "人像写真",
+  "subcategory": "男性",
+  "width": 960,
+  "height": 1200,
+  "prompt": "图像生成。\n请将我的猫进行拟人化处理。\n一位 {argument name=\"gender\" default=\"男性\"}，人类年龄约为 {argument name=\"age\" default=\"18 岁\"}。\n发色应与猫的毛色相匹配，眼睛颜色保持不变，但请让瞳孔看起来更像人类。",
+  "image": "images/26141.jpg",
+  "thumb": "images/thumbs/26141.webp",
+  "likes": 42,
+  "person": false,
+  "seq": 1170
+}

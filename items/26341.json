@@ -1,0 +1,14 @@
+{
+  "id": "26341",
+  "title": "涂鸦装饰民间扁平插画，奇幻童趣配色",
+  "category": "插画艺术",
+  "subcategory": "涂鸦画",
+  "width": 800,
+  "height": 1200,
+  "prompt": "请将整张图像转换为 {argument name=\"art style\" default=\"带有涂鸦元素的装饰性民间扁平插画\"}。使用一套与原图完全不同的 {argument name=\"color palette\" default=\"大胆且充满趣味的配色方案\"}。将所有细节简化为简洁的扁平形状，并赋予其手工绘制、略带瑕疵的质感，仿佛是在白纸上绘制而成。整体风格应看起来可爱、童趣且充满奇幻色彩。",
+  "image": "images/26341.jpg",
+  "thumb": "images/thumbs/26341.webp",
+  "likes": 30,
+  "person": false,
+  "seq": 6768
+}

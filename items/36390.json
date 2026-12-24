@@ -1,0 +1,14 @@
+{
+  "id": "36390",
+  "title": "日本高中生全景角色概念图",
+  "category": "动漫二次元",
+  "subcategory": "角色板or三视图",
+  "width": 1200,
+  "height": 1200,
+  "prompt": "Panoramic Character Concept Sheet: 17-Year-Old Japanese JK\n\nCreate With Gemini Nano Banana Pro\n\nPrompt:\n\n{\n  \"Objective\": \"Create a panoramic character concept decomposition sheet for a Japanese high school student. Center: Full-body illustration of female student in JK uniform. Surrounding: Layered clothing showing school uniform layers and casual wear, Expression sheet with cheerful smile, studious concentration, surprised excitement, and shy embarrassment, Texture zoom on uniform fabric and school accessories\",\n  \"FaceReference\": {\n    \"Mode\": \"Strict face preservation\",\n    \"Instruction\": \"Use uploaded reference image for exact facial features, bone structure, and proportions\",\n    \"Consistency\": \"Face must remain identical across all frames\"\n  },\n  \"CharacterDetails\": {\n    \"Subject\": { \"Type\": \"Japanese high school student\", \"Age\": \"17\" },\n    \"ClothingLayers\": [\n      \"School blazer with emblem\",\n      \"White button-down shirt\",\n      \"Pleated skirt\",\n      \"Casual underwear set\",\n      \"Loafers and socks\"\n    ]\n  },\n  \"RelatedItems\": {\n    \"Bag\": \"School satchel with textbooks, notebooks, pencil case, lunch box\",\n    \"SchoolTools\": \"Student ID card, club activity items, study materials\",\n    \"Personal\": \"Smartphone, headphones, cute accessories, manga, snacks\"\n  }\n}",
+  "image": "images/36390.jpg",
+  "thumb": "images/thumbs/36390.webp",
+  "likes": 0,
+  "person": false,
+  "seq": 3824
+}

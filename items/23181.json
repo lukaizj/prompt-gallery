@@ -1,0 +1,14 @@
+{
+  "id": "23181",
+  "title": "奇幻书裂变网格，魔法图书馆模型",
+  "category": "海报设计",
+  "subcategory": "9宫格",
+  "width": 1199,
+  "height": 675,
+  "prompt": "2x2 网格，针对 {argument name=\"subject\" default=\"4 本著名的公有领域无版权书籍\"} 执行此操作：( {argument name=\"base element\" default=\"巨大的切开式精装奇幻书\"} * 2.0 ) + ( {argument name=\"internal scene\" default=\"内部推断的魔法图书馆立体模型\"} * 1.8 ) + ( 微型主角与反派战斗 * 1.5 ) + ( 右上角悬浮的古英语地图叠加层 * 2.0 ) + ( 外部微小的墨水瓶和羽毛笔 * 1.0 ) + ( 干净的羊皮纸工作室背景 * 1.2 ) - ( 电子阅读器 / 2.0 ) - ( 现代服装 / 2.0 ) - ( 凌乱的桌面 )",
+  "image": "images/23181.jpg",
+  "thumb": "images/thumbs/23181.webp",
+  "likes": 18,
+  "person": false,
+  "seq": 4368
+}

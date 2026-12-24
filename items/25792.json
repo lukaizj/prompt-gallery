@@ -1,0 +1,14 @@
+{
+  "id": "25792",
+  "title": "网漫风电影院对视，Emilia眼波流转",
+  "category": "动漫二次元",
+  "subcategory": "可爱动漫",
+  "width": 675,
+  "height": 1200,
+  "prompt": "即使电影正在播放，你与 {argument name=\"character\" default=\"Emilia\"} 对视的那一刻\n“网漫风格”",
+  "image": "images/25792.jpg",
+  "thumb": "images/thumbs/25792.webp",
+  "likes": 36,
+  "person": false,
+  "seq": 3345
+}

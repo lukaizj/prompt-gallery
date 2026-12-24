@@ -1,0 +1,14 @@
+{
+  "id": "18090",
+  "title": "学生涂鸦照片脸，乱写草书配笨拙插画",
+  "category": "插画艺术",
+  "subcategory": "手绘标注",
+  "width": 900,
+  "height": 1200,
+  "prompt": "Draw a student doodling on the attached photo. The handwriting should be messy and crude, with a rough and disorganized script. Draw doodles on the person's face, along with clumsy and poor sketches.",
+  "image": "images/18090.jpg",
+  "thumb": "images/thumbs/18090.webp",
+  "likes": 44,
+  "person": false,
+  "seq": 6576
+}

@@ -1,0 +1,14 @@
+{
+  "id": "22344",
+  "title": "杂志封面：奶油白拼贴，玻璃瓶元素涂鸦",
+  "category": "海报设计",
+  "subcategory": "9宫格",
+  "width": 900,
+  "height": 1200,
+  "prompt": "视觉系统：\n{argument name=\"visual system\" default=\"奶油白、双色调、粗颗粒、杂志拼贴、自由分栏、手写字体、九宫格模块\"}\n\n品牌元素：\n{argument name=\"brand elements\" default=\"玻璃瓶、瓶盖、小店、音乐、便签、生活方式涂鸦\"}",
+  "image": "images/22344.jpg",
+  "thumb": "images/thumbs/22344.webp",
+  "likes": 39,
+  "person": false,
+  "seq": 4328
+}

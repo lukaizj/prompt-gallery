@@ -1,0 +1,1 @@
+请为我绘制 {argument name="character" default="Silver Wolf"} {argument name="action" default="正在玩游戏机"}。

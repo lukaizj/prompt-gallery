@@ -1,0 +1,14 @@
+{
+  "id": "25332",
+  "title": "窗台浅蓝衬衫少女，汉江景致午后光影",
+  "category": "随手拍",
+  "subcategory": "随手拍",
+  "width": 675,
+  "height": 1199,
+  "prompt": "{argument name=\"subject\" default=\"年轻女性\"} 在上传的图片中，身穿浅蓝色牛津衬衫，背着黑色双肩包带，留着深棕色短波波头刘海，倚靠在窗台上，手托下巴回眸看向后方，背景为透过窗户看到的 {argument name=\"background\" default=\"汉江城市景观\"}，{argument name=\"lighting\" default=\"温暖的午后电影感光线\"}，旅行电影抓拍氛围",
+  "image": "images/25332.jpg",
+  "thumb": "images/thumbs/25332.webp",
+  "likes": 49,
+  "person": false,
+  "seq": 6091
+}

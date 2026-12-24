@@ -1,0 +1,14 @@
+{
+  "id": "24276",
+  "title": "二十四节气芒种海报，东方美学风格",
+  "category": "海报设计",
+  "subcategory": "东方文字海报",
+  "width": 960,
+  "height": 1200,
+  "prompt": "生成一张以“{argument name=\"Solar Term\" default=\"芒种\"}”为主题的中国二十四节气海报。\nAI 将自主构思最合适的画面内容与构图，整体风格呈现年轻人喜爱的东方美学高端海报感，融合新中式、极简主义、杂志质感与社交媒体传播属性。\n画面需体现芒种的季节氛围、初夏气息，以及“播种、生长、希望、忙碌与收获”的情感表达，避免陈旧的农业宣传画风格。\n整体要求清新、高端、年轻化，注重留白与美感，适合作为系列节气海报使用。\n画面中需包含清晰优美的文字排版：“{argument name=\"Solar Term Name\" default=\"芒种\"}”及小字英文“{argument name=\"English Translation\" default=\"Grain in Ear\"}”，可搭配 AI 生成的简短文案。\n画面不含 Logo、水印，背景简洁，避免复杂杂乱。",
+  "image": "images/24276.jpg",
+  "thumb": "images/thumbs/24276.webp",
+  "likes": 19,
+  "person": false,
+  "seq": 4424
+}

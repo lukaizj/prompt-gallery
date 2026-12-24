@@ -1,0 +1,14 @@
+{
+  "id": "26960",
+  "title": "童真涂鸦扁平插画重构",
+  "category": "插画艺术",
+  "subcategory": "涂鸦画",
+  "width": 900,
+  "height": 1200,
+  "prompt": "将此图像重构为一幅融合了趣味 {argument name=\"style\" default=\"童真涂鸦\"} 元素的扁平化插画。使用 {argument name=\"color palette\" default=\"大胆、鲜艳且充满奇思妙想\"} 的配色方案，将所有细节简化为简洁的扁平形状。艺术作品应具备 {argument name=\"feel\" default=\"手工制作\"} 的质感，带有略显不完美的手绘线条，营造出一种仿佛在白纸上绘制而成的迷人且富有想象力的风格。",
+  "image": "images/26960.jpg",
+  "thumb": "images/thumbs/26960.webp",
+  "likes": 5,
+  "person": false,
+  "seq": 6790
+}

@@ -1,0 +1,14 @@
+{
+  "id": "36043",
+  "title": "AI摄影：深度计算，光学思维",
+  "category": "海报设计",
+  "subcategory": "9宫格",
+  "width": 3058,
+  "height": 4096,
+  "prompt": "nobody is talking about the hidden camera controls in nano banana pro.\n\ndigging through the api docs, i found parameters that aren't in the main ui. you can control focal length and aperture values with mathematical precision if you use the json input mode. most users are stuck with the default medium shot look.\n\ni set the lens_focal_length to 85mm and f_stop to 1.2 in the code. the bokeh effect is physically accurate. standard prompts just blur the background randomly. this calculates depth based on the subject distance. it changes the compression of the face completely.\n\na 35mm lens makes the face look wider. an 85mm lens flattens it out. artists know this. photographers know this. but prompters are ignoring it. if you want your generations to look like cinema, you need to stop thinking in words and start thinking in optics.\n\nmanual mode for ai.",
+  "image": "images/36043.jpg",
+  "thumb": "images/thumbs/36043.webp",
+  "likes": 0,
+  "person": false,
+  "seq": 4998
+}

@@ -1,0 +1,14 @@
+{
+  "id": "36237",
+  "title": "波西米亚少女阳台摆拍",
+  "category": "性感写真",
+  "subcategory": "不漏诱惑",
+  "width": 896,
+  "height": 1200,
+  "prompt": "Gemini Nano Banana Pro + Magnific AI\n\nPrompt:\n\n{\n  \"image_description\": {\n    \"subject\": {\n      \"type\": \"Young woman\",\n      \"appearance\": {\n        \"hair\": {\n          \"color\": \"Blonde\",\n          \"style\": \"Wavy, shoulder-length bob\",\n          \"texture\": \"Tousled\"\n        },\n        \"skin\": {\n          \"complexion\": \". light/fair skin tone,\",\n          \"features\": \"Freckles visible on face and chest\"\n        },\n        \"eyes\": {\n          \"color\": \"Blue/Green (light)\",\n          \"makeup\": \"Minimal, slight eyeliner\"\n        },\n        \"pose\": {\n          \"body_orientation\": \"Front-facing\",\n          \"arms\": {\n            \"left_arm\": \"Raised, hand touching hair near ear\",\n            \"right_arm\": \"Hanging down by side\"\n          },\n          \"expression\": \"Neutral, soft gaze\"\n        }\n      },\n      \"clothing\": {\n        \"top\": {\n          \"type\": \"Strapless corset top / Tube top\",\n          \"color\": \"Beige/Nude\",\n          \"pattern\": \"Black cursive script writing throughout\",\n          \"neckline\": \"Plunging V-wire or notched neckline\"\n        },\n        \"bottom\": {\n          \"type\": \"Jeans\",\n          \"color\": \"Dark grey / Faded black denim\",\n          \"style\": \"High-waisted\",\n          \"details\": \"Visible button fly, pockets, belt loops\"\n        },\n        \"accessories\": {\n          \"earrings\": \"Small silver hoop (visible on left ear)\"\n        }\n      }\n    },\n    \"setting\": {\n      \"location\": \"Balcony or rooftop at night\",\n      \"background\": {\n        \"type\": \"Cityscape\",\n        \"elements\": [\n          \"Tall buildings/skyscrapers\",\n          \"City lights (bokeh effect in distance)\",\n          \"Street below with crosswalk and cars\",\n          \"Dark night sky\"\n        ]\n      },\n      \"foreground\": {\n        \"element\": \"Glass railing with grey metal handrail\"\n      }\n    },\n    \"technical_details\": {\n      \"lighting\": {\n        \"source\": \"Flash photography or strong frontal artificial light\",\n        \"effect\": \"Subject is well-lit, background is darker\"\n      },\n      \"angle\": \"Eye-level, medium shot (waist up)\",\n      \"focus\": \"Sharp focus on subject, slightly softer background\"\n    }\n  }\n}",
+  "image": "images/36237.jpg",
+  "thumb": "images/thumbs/36237.webp",
+  "likes": 0,
+  "person": false,
+  "seq": 5631
+}

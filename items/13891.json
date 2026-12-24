@@ -1,0 +1,14 @@
+{
+  "id": "13891",
+  "title": "动漫女孩吹泡泡糖海报设计",
+  "category": "动漫二次元",
+  "subcategory": "其他动漫",
+  "width": 1093,
+  "height": 1200,
+  "prompt": "{\n  \"type\": \"动漫角色平面设计海报\",\n  \"subject\": {\n    \"description\": \"吹着粉色泡泡糖的动漫女孩\",\n    \"hair\": \"{argument name=\\\"hair color\\\" default=\\\"红棕色\\\"}\",\n    \"eyes\": \"蓝色\",\n    \"clothing\": \"蓝色夹克\",\n    \"accessories\": \"脖子上挂着蓝色头戴式耳机，耳机上有白色三角形标志\"\n  },\n  \"style\": \"充满活力的动漫插画，融合了排版设计，蓝白配色方案点缀红色，带有油漆溅射、半调网点图案、散落的蓝色花瓣以及 3 个手绘心形涂鸦\",\n  \"layout\": {\n    \"top_left\": \"左上角为蓝色的大号粗体文字 'MIKU'，下方为红色的 'NAKANO'\",\n    \"mid_left\": \"左侧中部为一个线条画耳机图标，下方为小字 'THE QUINTESSENTIAL QUINTUPLETS' 和一个蓝色大数字 '3'\",\n    \"bottom_left\": \"左下角为一张贴在背景上的白色便签，上面有手写日文 '{argument name=\\\"sticky note text\\\" default=\\\"好きだから頑張るよ♡\\\"}'\",\n    \"top_right\": \"右上角为一条垂直的蓝色横幅，上面有白色日文 '{argument name=\\\"vertical text\\\" default=\\\"中野 三玖\\\"}'\",\n    \"bottom_right\": \"右下角为白色草书签名 '{argument name=\\\"signature text\\\" default=\\\"Miku Nakano ♡\\\"}'，旁边是一个戴着耳机的女孩小涂鸦\"\n  }\n}",
+  "image": "images/13891.jpg",
+  "thumb": "images/thumbs/13891.webp",
+  "likes": 55,
+  "person": false,
+  "seq": 2713
+}

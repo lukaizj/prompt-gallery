@@ -1,0 +1,14 @@
+{
+  "id": "23659",
+  "title": "优等生辣妹风格插画",
+  "category": "动漫二次元",
+  "subcategory": "可爱动漫",
+  "width": 960,
+  "height": 1200,
+  "prompt": "我想看一个像高中女生一样的漂亮人物，她实际上是 {argument name=\"original trait\" default=\"优等生\"}，但追求一种独特的 {argument name=\"style\" default=\"辣妹\"} 风格。你能生成一张 {argument name=\"visual style\" default=\"类似 NijiJourney 的锐利数字插画\"} 吗？",
+  "image": "images/23659.jpg",
+  "thumb": "images/thumbs/23659.webp",
+  "likes": 33,
+  "person": false,
+  "seq": 3249
+}

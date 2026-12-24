@@ -1,0 +1,14 @@
+{
+  "id": "32297",
+  "title": "海报：晨曦湖畔独桨人",
+  "category": "人像写真",
+  "subcategory": "高端男性杂志",
+  "width": 1402,
+  "height": 1122,
+  "prompt": "4:5 vintage outdoor editorial poster:\nweathered paper texture, teal-to-cream sky field;\nmassive ultra-condensed cream headline stacked in 2–3 lines;\none orange calligraphy script word riding straight across the headline (two voices: print + handwriting);\nthree small spaced micro labels at the top;\none person small, lower third, back turned / facing away — no face shown;\nphotoreal golden hour; activity prop in frame; wide landscape; print grain;\nno logos, no UI, no front-facing model portrait.\n\nVariables:\nHEADLINE | SCRIPT WORD | TOP LABELS | PERSON + ACTIVITY | TERRAIN\n\n1) FIND THE STILLNESS. | Breathe | FIRST LIGHT / QUIET WATER / TAKE IT SLOW | man with paddle + canoe, back turned | mountain lake shore\n2) WAIT FOR THE STARS | Tonight | CLEAR SKIES / LAST LIGHT / LOOK UP | man at telescope + star map, face hidden | desert mesa at dusk\n3) FOLLOW THE BREEZE. | Drift | COASTLINE / NO HURRY / KEEP MOVING | cyclist with road bike, back turned | ocean cliff grass\n4) GROW WITH THE SEASON. | Together | MORNING PICK / OPEN AIR / SHARE THE GOOD | man carrying orange crate, not facing camera | orchard + greenhouse doors\n\nRule: big type first; landscape only proves the mood. Script collides with headline on purpose.",
+  "image": "images/32297.png",
+  "thumb": "images/thumbs/32297.webp",
+  "likes": 1,
+  "person": false,
+  "seq": 1667
+}

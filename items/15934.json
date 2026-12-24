@@ -1,0 +1,14 @@
+{
+  "id": "15934",
+  "title": "历史名臣每日一语插画日历",
+  "category": "插画艺术",
+  "subcategory": "中国古代",
+  "width": 800,
+  "height": 1200,
+  "prompt": "生成一份历史 {argument name=\"character category\" default=\"名臣\"} 日历，要求 365 天每天展示一位历史人物及其名言，并配有插画肖像。",
+  "image": "images/15934.jpg",
+  "thumb": "images/thumbs/15934.webp",
+  "likes": 41,
+  "person": false,
+  "seq": 6544
+}

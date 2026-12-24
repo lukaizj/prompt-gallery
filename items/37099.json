@@ -1,0 +1,19 @@
+{
+  "id": "37099",
+  "title": "东亚美女肖像，柔光晨光卧室",
+  "category": "随手拍",
+  "subcategory": "随手拍",
+  "width": 720,
+  "height": 1080,
+  "prompt": "Ultra-realistic portrait of a beautiful young East Asian woman with long, silky straight black hair, soft fair skin, natural dewy makeup, large expressive brown eyes, delicate facial features, wearing a pastel pink ribbed sleeveless tank top. Sitting indoors beside a vintage mirror, resting her face on one hand, calm dreamy expression, soft morning sunlight streaming through the window, glowing rim light on hair, cinematic backlighting, shallow depth of field, cozy bedroom, clean aesthetic, photorealistic skin texture, fine hair strands, soft pastel color grading, high-end DSLR photography, 85mm lens, f/1.4, ultra-detailed, 8K, masterpiece, natural light, Korean aesthetic, minimalistic composition.\n\nNegative Prompt: low quality, blurry, overexposed, watermark, logo, text, signature, bad anatomy, extra fingers, deformed face, duplicate, cartoon, CGI, oversaturated, noise, artifacts",
+  "image": "images/37099.jpg",
+  "thumb": "images/thumbs/37099.webp",
+  "likes": 144,
+  "person": false,
+  "seq": 6451,
+  "extraImages": [
+    "images/extra/37099-1.jpg",
+    "images/extra/37099-2.jpg",
+    "images/extra/37099-3.jpg"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "36926",
+  "title": "封面式极致人像，亚洲女性，眼眸肌肤，光影交融",
+  "category": "海报设计",
+  "subcategory": "艺术女性海报",
+  "width": 1024,
+  "height": 1536,
+  "prompt": "Luxury extreme close-up portrait, magazine cover style, title \"SIGHT\",\n\nfeaturing an elegant asian woman with calm and powerful gaze,\n\nextreme close-up framing, face fills the frame,\nfocus on eyes and skin texture,\nslightly cropped composition for tension,\n\nultra realistic skin texture, visible pores, natural glow,\nsharp eyes with catchlight, subtle glossy lips,\n\ncinematic beauty lighting, soft diffused key light,\ncontrolled highlights, soft shadows,\n\ndark background, black and gold tone, cinematic luxury mood,\n\nminimal styling, clean high-fashion makeup,\n\nelegant serif typography, modern magazine layout,\n\nmacro lens detail, shallow depth of field,\nphotorealistic, ultra high resolution, glossy finish, 8k",
+  "image": "images/36926.jpg",
+  "thumb": "images/thumbs/36926.webp",
+  "likes": 95,
+  "person": false,
+  "seq": 5034,
+  "extraImages": [
+    "images/extra/36926-1.jpg",
+    "images/extra/36926-2.jpg"
+  ]
+}

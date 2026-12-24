@@ -1,0 +1,14 @@
+{
+  "id": "27343",
+  "title": "Idea饮料甜品海报",
+  "category": "海报设计",
+  "subcategory": "饮料甜品海报",
+  "width": 900,
+  "height": 1200,
+  "prompt": "{argument name=\"topic\" default=\"Idea\"} 产品广告 Logo",
+  "image": "images/27343.jpg",
+  "thumb": "images/thumbs/27343.webp",
+  "likes": 14,
+  "person": false,
+  "seq": 4567
+}

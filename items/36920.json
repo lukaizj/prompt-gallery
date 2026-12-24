@@ -1,0 +1,19 @@
+{
+  "id": "36920",
+  "title": "捕捉你眼里的我，简约生活瞬间",
+  "category": "随手拍",
+  "subcategory": "随手拍",
+  "width": 941,
+  "height": 1672,
+  "prompt": "あなたが私のこと、どんな風に見えるのか見たい。シンプルな写真のスナップショットのように見える。あなたが想像する私の写真を生成して\n\nこれまでに私が指示した生成ルールを利用して、それぞれ違う想像上の私を10枚生成",
+  "image": "images/36920.jpg",
+  "thumb": "images/thumbs/36920.webp",
+  "likes": 134,
+  "person": false,
+  "seq": 6420,
+  "extraImages": [
+    "images/extra/36920-1.jpg",
+    "images/extra/36920-2.jpg",
+    "images/extra/36920-3.jpg"
+  ]
+}

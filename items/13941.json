@@ -1,0 +1,17 @@
+{
+  "id": "13941",
+  "title": "偶像组合设定集：五人组合插画与档案",
+  "category": "动漫二次元",
+  "subcategory": "角色板or三视图",
+  "width": 1200,
+  "height": 800,
+  "prompt": "{\n  \"type\": \"偶像组合设定集\",\n  \"unit_details\": {\n    \"name\": \"{argument name=\\\"unit name\\\" default=\\\"Lumière Noir\\\"}\",\n    \"concept\": \"{argument name=\\\"unit style\\\" default=\\\"古典 x 学术 x 单色调\\\"}\",\n    \"catchphrase\": \"{argument name=\\\"catchphrase\\\" default=\\\"白と黒のあわいで、感情は歌になる。\\\"}\",\n    \"uniform\": \"{argument name=\\\"uniform description\\\" default=\\\"白色修身西装外套，黑色丝带领结，黑灰格纹层叠裙\\\"}\"\n  },\n  \"layout\": {\n    \"left_sidebar\": {\n      \"sections\": [\n        \"组合 Logo 与标题\",\n        \"5 人组合插画\",\n        \"组合概念文案\",\n        \"通用视觉规格\",\n        \"组合信息表\",\n        \"包含 1 个五边形网络图的组合关系图\"\n      ]\n    },\n    \"main_content\": {\n      \"title\": \"成员档案\",\n      \"columns\": 5,\n      \"shared_elements_per_column\": [\n        \"成员 ID (M1 至 M5) 与姓名\",\n        \"3 个描述性关键词\",\n        \"代表色与主题元素\",\n        \"2 张全身视图（正面与背面）\",\n        \"2 张头像（正面与侧面）\",\n        \"个人属性表\",\n        \"角色设定文案\",\n        \"舞台定位文案\",\n        \"指导文案\",\n        \"1 张关键词氛围图\"\n      ],\n      \"members\": [\n        { \"id\": \"M1\", \"hair\": \"黑色短发\", \"color\": \"银灰色\" },\n        { \"id\": \"M2\", \"hair\": \"黑色长直发\", \"color\": \"白海军蓝\" },\n        { \"id\": \"M3\", \"hair\": \"黑色短波波头\", \"color\": \"珍珠紫红\" },\n        { \"id\": \"M4\", \"hair\": \"黑色双马尾\", \"color\": \"乳白色\" },\n        { \"id\": \"M5\", \"hair\": \"黑色长卷发\", \"color\": \"烟黑色\" }\n      ]\n    },\n    \"middle_inserts\": {\n      \"visual_key\": \"1 个带有 5 个制服部件标注的全身模型\",\n      \"hair_and_accessory\": \"3 个配饰插图\",\n      \"color_palette\": \"5 个色卡\"\n    },\n    \"bottom_footer\": {\n      \"sections\": [\n        \"适合音乐\",\n        \"宣传标语\",\n        \"包含 3 张小型氛围板照片的组合形象\",\n        \"设计说明\"\n      ]\n    }\n  }\n}",
+  "image": "images/13941.jpg",
+  "thumb": "images/thumbs/13941.webp",
+  "likes": 56,
+  "person": false,
+  "seq": 2722,
+  "extraImages": [
+    "images/extra/13941-1.jpg"
+  ]
+}

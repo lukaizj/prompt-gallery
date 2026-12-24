@@ -1,0 +1,137 @@
+之前在抖音看到一个应该是 cosplay 某个角色，不太确定这个角色叫什么但还挺惊艳的，用下面的指令反推了一下提示词。
+
+反推指令👉将此图片的视觉样式提取为 JSON 结构化数据，包括但不止于：颜色、字体、构图、效果……
+
+没想到出来的效果还挺好看，你是选左边还是选右边呢？😏
+
+提示词跟原图放评论👇 https://t.co/0f9WXiBwXx
+
+{
+
+"visual_style_analysis": {
+
+"art_direction": {
+
+"genre": "Hyper-realistic Portrait / Fantasy Cosplay",
+
+"style_category": "2.5D Semirealism (2.5D 半写实/破壁风格)",
+
+"aesthetic_core": "Douyin/TikTok Glamour (抖音/网红滤镜美学)",
+
+"mood": "Ethereal, Haughty, Romantic, Dreamy",
+
+"texture_quality": "Smooth porcelain skin vs. Sharp metallic details"
+
+},
+
+"color_palette": {
+
+"primary_triad": [
+
+{
+
+"name": "Imperial Red",
+
+"hex": "#B51A25",
+
+"usage": "Lipstick, Eyeshadow, Fabric"
+
+},
+
+{
+
+"name": "Burnished Gold",
+
+"hex": "#D4AF37",
+
+"usage": "Crown, Necklace, Armor accents"
+
+},
+
+{
+
+"name": "Deep Charcoal",
+
+"hex": "#1A1A1A",
+
+"usage": "Hair, Shadows"
+
+}
+
+],
+
+"lighting_colors": {
+
+"highlight": "Warm Sunset Orange (#FFDAB9)",
+
+"shadow": "Soft Cool Grey (#708090)"
+
+}
+
+},
+
+"lighting_and_atmosphere": {
+
+"source": "Natural Golden Hour Sunlight (Side lighting)",
+
+"quality": "Soft but directional, creating distinct highlights on hair and cheekbones",
+
+"effects": [
+
+"Rim Light (Hair Halo)",
+
+"Subsurface Scattering (Simulated on skin)",
+
+"Bloom/Glow (Dreamy soft focus)"
+
+],
+
+"contrast": "Medium-High (emphasizing facial contours)"
+
+},
+
+"character_styling_details": {
+
+"makeup": {
+
+"style": "Asian/Chinese Influence (C-Beauty)",
+
+"eyes": "Heavy reddish-brown eyeshadow, sharp eyeliner, grey contact lenses",
+
+"lips": "Blurry outline, saturated red center (Bitten lip look)",
+
+"skin": "Flawless, airbrushed finish"
+
+},
+
+"hair": "Long black, wet/messy texture, stray strands across face (for realism)",
+
+"accessories": "Intricate gold filigree crown (dragon/phoenix motifs), elf ears (in stylized version)"
+
+},
+
+"composition_and_framing": {
+
+"shot_type": "Close-up / Headshot",
+
+"camera_angle": "Dutch Angle (Slight tilt), Low angle looking up (Chin lift)",
+
+"focal_point": "Eyes and Lips",
+
+"background": "Blurred curtains/indoor setting (Bokeh effect)"
+
+},
+
+"rendering_features": {
+
+"line_work": "None (Painterly/Photographic)",
+
+"sharpness": "High on eyes and jewelry, soft on skin",
+
+"digital_enhancements": "Face smoothing, eye enlargement, saturated colors"
+
+}
+
+}
+
+}

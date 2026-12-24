@@ -1,0 +1,14 @@
+{
+  "id": "16277",
+  "title": "魔导战士侧影，金色绿意 Mucha 风格",
+  "category": "动漫二次元",
+  "subcategory": "动漫or二次元",
+  "width": 569,
+  "height": 1199,
+  "prompt": "要求：使用 {argument name=\"style\" default=\"Mucha style\"}。主题色为金色和绿色。主角为 {argument name=\"character\" default=\"Deedlit, the elf warrior from Record of Lodoss War\"}，侧面轮廓，尽可能还原 90 年代日本动漫艺术风格。",
+  "image": "images/16277.jpg",
+  "thumb": "images/thumbs/16277.webp",
+  "likes": 60,
+  "person": false,
+  "seq": 2846
+}

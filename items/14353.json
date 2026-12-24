@@ -1,0 +1,14 @@
+{
+  "id": "14353",
+  "title": "动漫电影海报生成，虚构画面",
+  "category": "海报设计",
+  "subcategory": "电影封面",
+  "width": 848,
+  "height": 1200,
+  "prompt": "使用 GPT image2 创建一张 {argument name=\"genre\" default=\"虚构\"} 动漫电影海报。",
+  "image": "images/14353.jpg",
+  "thumb": "images/thumbs/14353.webp",
+  "likes": 34,
+  "person": false,
+  "seq": 4029
+}

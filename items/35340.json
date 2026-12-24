@@ -1,0 +1,17 @@
+{
+  "id": "35340",
+  "title": "半扎丸子发型对比分析图",
+  "category": "动漫二次元",
+  "subcategory": "角色板or三视图",
+  "width": 1024,
+  "height": 1536,
+  "prompt": "高双丸子半扎（Half-up Space Buns）\n用这张人像（引用推文图片）制作干净、现代的发型分析图，比较8到12种不同发型，突出哪些发型最适合画中人。以视觉呈现为主，仅添加简短标签，不设段落。采用极简、精品风格：中性背景。",
+  "image": "images/35340.jpg",
+  "thumb": "images/thumbs/35340.webp",
+  "likes": 57,
+  "person": false,
+  "seq": 3805,
+  "extraImages": [
+    "images/extra/35340-1.jpg"
+  ]
+}

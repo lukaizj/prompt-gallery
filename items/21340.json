@@ -1,0 +1,14 @@
+{
+  "id": "21340",
+  "title": "古韵食坊川湘融合火锅",
+  "category": "其他",
+  "subcategory": "表情包",
+  "width": 1200,
+  "height": 1200,
+  "prompt": "请根据用户提供的以下信息，设计一款高质量的“复古中式餐饮徽章 Logo”：[{argument name=\"brand name\" default=\"品牌名称 / 项目名称\"}]，[{argument name=\"product name\" default=\"副标题 / 产品名称\"}]，[类型 / 行业]，[地域风味]，[品牌定位]，[核心关键词]，[核心图形]，[核心食物 / 品类元素]，[情感基调]，[主色调]，[辅色调]，[长宽比]。",
+  "image": "images/21340.jpg",
+  "thumb": "images/thumbs/21340.webp",
+  "likes": 30,
+  "person": false,
+  "seq": 7008
+}

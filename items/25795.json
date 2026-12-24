@@ -1,0 +1,14 @@
+{
+  "id": "25795",
+  "title": "1960年代里维埃拉休息室猫超现实插画",
+  "category": "性感写真",
+  "subcategory": "不漏诱惑",
+  "width": 800,
+  "height": 1200,
+  "prompt": "照片中人物与一只时尚的 {argument name=\"subject\" default=\"猫\"} 在 {argument name=\"setting\" default=\"奢华的 1960 年代里维埃拉休息室\"} 中的超现实主义中世纪社论插画，拉长的比例，夸张的配饰，面无表情，精致的荒诞感，漂浮的物体，{argument name=\"color palette\" default=\"温暖的赤陶色、石油蓝和芥末黄配色\"}，富有表现力的油画质感，当代艺术画廊与法国里维埃拉海报艺术的结合，电影级社论摄影美学，高度细节，奇幻叙事",
+  "image": "images/25795.jpg",
+  "thumb": "images/thumbs/25795.webp",
+  "likes": 35,
+  "person": false,
+  "seq": 5153
+}

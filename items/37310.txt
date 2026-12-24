@@ -1,0 +1,35 @@
+Version 1 — At the pane, 50mm
+
+9:16 vertical, photoreal cinematic still. A small stained-glass workshop at noon, a wide south-facing window, finished panels leaning against a brick wall, a worn wooden worktable scattered with lead came and jewel-toned glass shards in ruby, amber, and cobalt, dust hanging in the air, a little film grain.
+
+A 28-year-old adult woman, clearly adult. Warm golden-olive skin that picks up colored light at the edges. Long espresso-brown hair in loose S-waves, half-caught with a tortoiseshell clip, a few pieces fallen around her face. An oval face, a small beauty mark just off the left corner of her mouth, deep-set amber-brown eyes, a full glossy terracotta mouth, a thin gold cuff on one ear. Slim waist, long legs, a lush, full bust and a curvy figure. Unhurried, a little knowing, more alluring than shy, looking into the glass as if the camera is an afterthought.
+
+She wears a soft champagne shirt, open at the chest, as if it might slip further but doesn't quite. A short warm-brown skirt, the hem high on her thighs. A thin gold chain at her throat. Both hands hold a small stained-glass panel up toward the window, her body turned three-quarters toward the light. Leave room for the look to feel accidental and alive.
+
+Noon sun through stained glass as the key, ruby and amber lozenges wrapping her, a cooler cobalt spill on the floor, soft daylight fill, specular highlights on skin and the edge of the shirt. 50mm, three-quarter figure, intimate lifestyle photograph.
+
+Negative prompt: underage, childlike face, plastic skin, extra fingers, broken anatomy, hard flash, text, watermark, logo, explicit nudity.
+
+Version 2 — From the window, 35mm
+
+9:16 vertical, photoreal cinematic still. Shot from just inside the south-facing window of a small stained-glass workshop at noon, looking back toward the worktable. Noon sun pours through finished panels, throwing ruby, amber, and cobalt lozenges across the worn wood floor, lead came and glass shards on the table, dust in the air, a little film grain.
+
+A 28-year-old adult woman, clearly adult. Warm golden-olive skin that picks up colored light at the edges. Long espresso-brown hair in loose S-waves, half-caught with a tortoiseshell clip, a few pieces fallen around her face. An oval face, a small beauty mark just off the left corner of her mouth, deep-set amber-brown eyes, a full glossy terracotta mouth, a thin gold cuff on one ear. Slim waist, long legs, a lush, full bust and a curvy figure. Unhurried, a little knowing, more alluring than shy, stepping in toward the light with the panel raised, her gaze lowered to the color in the glass.
+
+She wears a soft champagne shirt, open at the chest, as if it might slip further but doesn't quite. A short warm-brown skirt, the hem high on her thighs as she steps in. A thin gold chain at her throat. One hand holds the panel up to the sun, the other loose at her side, her weight on the front foot. Leave room for the look to feel accidental and alive.
+
+Slightly low camera from the window. Noon sun through stained glass as the key, colored lozenges sliding over her and the floor, soft falloff into the workshop behind, specular highlights on skin and the stretched shirt. 35mm, medium-full figure, intimate lifestyle photograph.
+
+Negative prompt: underage, childlike face, plastic skin, extra fingers, broken anatomy, hard flash, text, watermark, logo, explicit nudity.
+
+Version 3 — In the color, 85mm
+
+9:16 vertical, photoreal cinematic still. Tight crop in a small stained-glass workshop at noon. Sun through a held panel throws ruby and amber light across her, the workshop falling softer behind, a little film grain.
+
+A 28-year-old adult woman, clearly adult. Warm golden-olive skin that picks up colored light at the edges. Long espresso-brown hair in loose S-waves, half-caught with a tortoiseshell clip, a few pieces fallen around her face. An oval face, a small beauty mark just off the left corner of her mouth, deep-set amber-brown eyes, a full glossy terracotta mouth, a thin gold cuff on one ear. Slim waist, a lush, full bust and a curvy figure. Unhurried, a little knowing, more alluring than shy, her gaze just past the camera, as if she knows it's there and doesn't mind.
+
+She wears a soft champagne shirt, open at the chest, as if it might slip further but doesn't quite. A thin gold chain at her throat. Tight crop: her face close, colored light wrapping her cheek and collarbones, the open shirt and full bust filling the lower frame, fabric still just covering. Leave room for the look to feel accidental and alive.
+
+Ruby and amber light wrapping her, a faint cobalt edge on her hair, specular highlights on lips, skin, and the edge of the shirt. 85mm, intimate close crop, lifestyle photograph.
+
+Negative prompt: underage, childlike face, plastic skin, extra fingers, broken anatomy, hard flash, text, watermark, logo, explicit nudity.

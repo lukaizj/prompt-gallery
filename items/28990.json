@@ -1,0 +1,14 @@
+{
+  "id": "28990",
+  "title": "手机随意拍自然照，真实人脸比例",
+  "category": "随手拍",
+  "subcategory": "随手拍",
+  "width": 900,
+  "height": 1200,
+  "prompt": "使其看起来像“{argument name=\"photography vibe\" default=\"由朋友用智能手机随意拍摄的自然照片\"}”。“{argument name=\"facial balance\" default=\"优先考虑真实人物的自然面部比例，避免过度缩小脸部或放大眼睛”}”。“{argument name=\"composition\" default=\"不要过度安排构图；将其制作成一张在角度和留白上略有不规则的快照”}”。",
+  "image": "images/28990.jpg",
+  "thumb": "images/thumbs/28990.webp",
+  "likes": 63,
+  "person": false,
+  "seq": 6177
+}

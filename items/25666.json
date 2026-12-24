@@ -1,0 +1,14 @@
+{
+  "id": "25666",
+  "title": "猫耳少女海边插画，极简抽象风格",
+  "category": "插画艺术",
+  "subcategory": "治愈风格",
+  "width": 1200,
+  "height": 955,
+  "prompt": "我想要一张手绘风格的插画，画面中是一位 {argument name=\"character\" default=\"猫耳少女\"}，穿着 {argument name=\"clothing\" default=\"白色连衣裙\"}，背景是 {argument name=\"scenery\" default=\"海边小镇的船只\"}。风格要非常极简，可以看作是一幅抽象画。你能生成一张具有油画质感且风格轻松的 Midjourney 风格数字插画吗？",
+  "image": "images/25666.jpg",
+  "thumb": "images/thumbs/25666.webp",
+  "likes": 30,
+  "person": false,
+  "seq": 6751
+}

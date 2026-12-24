@@ -1,0 +1,14 @@
+{
+  "id": "14765",
+  "title": "车海报",
+  "category": "车辆机械",
+  "subcategory": "汽车拆解",
+  "width": 569,
+  "height": 1199,
+  "prompt": "生成一张带有 {argument name=\"subject\" default=\"赛车海报\"} 及其 {argument name=\"data\" default=\"规格和价格\"} 的图像",
+  "image": "images/14765.jpg",
+  "thumb": "images/thumbs/14765.webp",
+  "likes": 26,
+  "person": false,
+  "seq": 7289
+}

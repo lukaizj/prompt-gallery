@@ -1,0 +1,14 @@
+{
+  "id": "15177",
+  "title": "红牛RB19赛车卡，炫酷特效油画棒插画",
+  "category": "车辆机械",
+  "subcategory": "车",
+  "width": 841,
+  "height": 1200,
+  "prompt": "我想创建一个 {argument name=\"card type\" default=\"棒球卡 / Top Trumps 风格卡片\"}。请为 {argument name=\"subject\" default=\"红牛 RB19\"} 创建一张，并在顶部展示带有炫酷特效以及 {argument name=\"art style\" default=\"油画棒 / 粉笔插画\"} 风格的赛车图像。",
+  "image": "images/15177.jpg",
+  "thumb": "images/thumbs/15177.webp",
+  "likes": 27,
+  "person": false,
+  "seq": 7295
+}

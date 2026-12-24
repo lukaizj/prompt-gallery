@@ -1,0 +1,14 @@
+{
+  "id": "13744",
+  "title": "综合动漫角色三视图参考表",
+  "category": "动漫二次元",
+  "subcategory": "角色板or三视图",
+  "width": 871,
+  "height": 1199,
+  "prompt": "{\n  \"type\": \"综合动漫角色参考表\",\n  \"character\": {\n    \"name\": \"{argument name=\\\"character name\\\" default=\\\"SHIBUYA SHION\\\"}\",\n    \"hair\": \"{argument name=\\\"hair color\\\" default=\\\"黑色波波头，内侧紫色\\\"}\",\n    \"eyes\": \"{argument name=\\\"eye color\\\" default=\\\"紫色\\\"}\",\n    \"style\": \"{argument name=\\\"theme\\\" default=\\\"都市极简街头风\\\"}\"\n  },\n  \"layout\": {\n    \"top_left\": {\n      \"sections\": [\n        \"个人资料 (PROFILE)\",\n        \"概念 (CONCEPT)\",\n        \"关键词 (KEYWORD)\"\n      ]\n    },\n    \"top_center\": {\n      \"title\": \"◆ 三面图 (THREE VIEWS)\",\n      \"count\": 3,\n      \"labels\": [\"正面\", \"侧面\", \"背面\"],\n      \"outfit\": \"{argument name=\\\"main outfit\\\" default=\\\"淡紫色连帽衫、牛仔短裤、黑色双肩包、黑色高帮运动鞋\\\"}\"\n    },\n    \"top_right\": {\n      \"title\": \"◆ 表情 (EXPRESSIONS)\",\n      \"count\": 6,\n      \"labels\": [\"中性\", \"微笑\", \"认真\", \"惊讶\", \"害羞\", \"大笑\"]\n    },\n    \"bottom_left\": {\n      \"title\": \"◆ 细节 (DETAILS)\",\n      \"count\": 6,\n      \"labels\": [\"眼睛 (EYES)\", \"头发 (HAIR)\", \"耳环 (EARRING)\", \"连帽衫 (HOODIE)\", \"双肩包 (BACKPACK)\", \"运动鞋 (SNEAKERS)\"]\n    },\n    \"bottom_right\": {\n      \"title\": \"◆ 服装变体 (OUTFIT VARIATIONS)\",\n      \"count\": 3,\n      \"labels\": [\"日常 (DAILY)\", \"单色 (MONOTONE)\", \"创作者 (CREATOR)\"]\n    },\n    \"footer\": {\n      \"palettes\": [\n        {\n          \"title\": \"◆ 调色板 (COLOR PALETTE)\",\n          \"count\": 6,\n          \"labels\": [\"头发\", \"眼睛\", \"连帽衫\", \"牛仔\", \"鞋子\", \"皮肤\"]\n        },\n        {\n          \"title\": \"◆ 材质与质感 (MATERIALS)\",\n          \"count\": 4,\n          \"labels\": [\"连帽衫面料\", \"牛仔布\", \"双肩包帆布\", \"金属\"]\n        }\n      ],\n      \"notes\": {\n        \"title\": \"◆ 备注 (NOTES)\",\n        \"project_info\": \"项目：SHIBUYA ARTIST，日期：2025 年 12 月\"\n      }\n    }\n  }\n}",
+  "image": "images/13744.jpg",
+  "thumb": "images/thumbs/13744.webp",
+  "likes": 53,
+  "person": false,
+  "seq": 2705
+}

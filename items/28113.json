@@ -1,0 +1,14 @@
+{
+  "id": "28113",
+  "title": "汉服主播抖音直播界面",
+  "category": "其他",
+  "subcategory": "直播画面",
+  "width": 569,
+  "height": 1199,
+  "prompt": "生成一个抖音直播间界面，其中内容为 {argument name=\"live content\" default=\"一位身着传统汉服的美女正在直播\"}",
+  "image": "images/28113.jpg",
+  "thumb": "images/thumbs/28113.webp",
+  "likes": 68,
+  "person": false,
+  "seq": 7050
+}

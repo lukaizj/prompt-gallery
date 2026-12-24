@@ -1,0 +1,19 @@
+{
+  "id": "37165",
+  "title": "都市夜色中女性肖像，暖光映面",
+  "category": "随手拍",
+  "subcategory": "随手拍",
+  "width": 959,
+  "height": 1200,
+  "prompt": "Photorealistic cinematic night portrait of a young woman standing on a city street, softly lit by warm streetlights and subtle red neon spill light across one side of her face. She has a sleek shoulder-length brunette bob, refined natural features, and wears a black leather jacket over a dark top. She looks toward the camera with a calm, approachable, slightly friendly expression, softening the mood without smiling too broadly. Urban night background with softly blurred car lights, glowing bokeh, and elegant city architecture. Warm color grading, rich tones, subtle analog film grain, polished editorial realism, intimate and atmospheric, modern fashion image, cleaner and more premium than a random street snapshot, visually strong and cohesive for a curated fashion grid --ar 4:5 --raw --profile hq8ipax --stylize 45 --weird 4 --hd --preview",
+  "image": "images/37165.jpg",
+  "thumb": "images/thumbs/37165.webp",
+  "likes": 40,
+  "person": false,
+  "seq": 6470,
+  "extraImages": [
+    "images/extra/37165-1.jpg",
+    "images/extra/37165-2.jpg",
+    "images/extra/37165-3.jpg"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "id": "15338",
+  "title": "蓝贝雷帽少女角色设定集",
+  "category": "动漫二次元",
+  "subcategory": "动漫or二次元",
+  "width": 1200,
+  "height": 800,
+  "prompt": "{\n  \"type\": \"动漫角色设定集\",\n  \"style\": \"简洁的奇幻概念艺术，精致的赛璐珞动漫渲染，羊皮纸手稿呈现\",\n  \"character\": {\n    \"name\": \"{argument name=\\\"character name\\\" default=\\\"青ベレーちゃん\\\"}\",\n    \"subtitle\": \"蓝贝雷帽女孩\",\n    \"gender presentation\": \"年轻动漫少女\",\n    \"hair\": {\n      \"color\": \"{argument name=\\\"hair color\\\" default=\\\"金色\\\"}\",\n      \"style\": \"短波波头，直刘海，两侧发丝稍长\"\n    },\n    \"eyes\": {\n      \"color\": \"亮蓝色\",\n      \"style\": \"大大的动漫眼睛\"\n    },\n    \"outfit\": {\n      \"beret\": \"{argument name=\\\"beret color\\\" default=\\\"鲜艳的皇家蓝\\\"} 圆形贝雷帽，带有黑色内圈\",\n      \"outerwear\": \"长款超大号连帽蓝色外套，双排金扣，宽袖，长度及小腿中部\",\n      \"innerwear\": \"黑色修身盔甲式胸甲\",\n      \"skirt\": \"红棕色格子百褶裙\",\n      \"gloves\": \"黑色手套\",\n      \"boots\": \"棕色及膝系带皮靴，带有强化奇幻冒险者设计\"\n    },\n    \"props\": [\n      \"1 把黑色长剑，配有金色十字护手和金色装饰剑尖\",\n      \"1 把银色直剑，配有金色剑柄\",\n      \"1 顶单独展示的蓝色贝雷帽\",\n      \"1 个黑色躯干盔甲展示模型\",\n      \"1 件单独展示的蓝色外套\"\n    ]\n  },\n  \"layout\": {\n    \"background\": \"横向展开的陈旧羊皮纸卷轴，左右两端纸张卷曲，带有装饰性边框花纹，温暖的棕褐色纸张质感\",\n    \"sections\": [\n      {\n        \"title\": \"角色三视图\",\n        \"position\": \"左上\",\n        \"count\": 3,\n        \"labels\": [\"正面\", \"侧面\", \"背面\"],\n        \"details\": \"同一角色的全身站立视图\"\n      },\n      {\n        \"title\": \"名称面板\",\n        \"position\": \"右上\",\n        \"count\": 1,\n        \"labels\": [\"NAME: 青ベレーちゃん（ふろり）\"],\n        \"details\": \"大型装饰性标题文字，上方有小型罗马字母标注 blue beret girl，后接 5 行空白项目描述\"\n      },\n      {\n        \"title\": \"表情\",\n        \"position\": \"左下\",\n        \"count\": 8,\n        \"labels\": [\"中性\", \"柔和微笑\", \"严肃\", \"自信\", \"闭眼开心笑\", \"冷静直视\", \"微嘟嘴\", \"温柔微笑\"],\n        \"details\": \"2 行 4 列的方形肖像面板\"\n      },\n      {\n        \"title\": \"装备与服饰物品\",\n        \"position\": \"右下\",\n        \"count\": 5,\n        \"labels\": [\"黑剑\", \"银剑\", \"蓝色贝雷帽\", \"黑色盔甲躯干\", \"蓝色外套\"],\n        \"details\": \"物品像设计图一样分开排列\"\n      },\n      {\n        \"title\": \"底部标签\",\n        \"position\": \"右下边缘\",\n        \"count\": 5,\n        \"labels\": [\"空白\", \"空白\", \"空白\", \"空白\", \"空白\"],\n        \"details\": \"五个空的华丽说明框\"\n      }\n    ]\n  },\n  \"composition\": {\n    \"aspect ratio\": \"3:2 横向\",\n    \"camera\": \"正投影角色设定图呈现\",\n    \"lighting\": \"柔和的摄影棚灯光，阴影极少\",\n    \"mood\": \"冒险、优雅、经典奇幻文档\"\n  },\n  \"quality\": {\n    \"detail\": \"高度细致的服装褶皱，清晰的线条艺术，易于辨认的配饰轮廓\",\n    \"finish\": \"专业的角色设计项目\"\n  }\n}",
+  "image": "images/15338.jpg",
+  "thumb": "images/thumbs/15338.webp",
+  "likes": 57,
+  "person": false,
+  "seq": 2789
+}

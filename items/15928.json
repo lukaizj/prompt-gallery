@@ -1,0 +1,14 @@
+{
+  "id": "15928",
+  "title": "国风工笔电影票根",
+  "category": "插画艺术",
+  "subcategory": "中国古代",
+  "width": 1200,
+  "height": 800,
+  "prompt": "{argument name=\"movie name\" default=\"荆轲刺秦王\"} 电影票根，带有 {argument name=\"pattern\" default=\"匕首与展开地图的图案\"}，以及文字 “{argument name=\"copywriting\" default=\"图穷而匕首见\"}”",
+  "image": "images/15928.jpg",
+  "thumb": "images/thumbs/15928.webp",
+  "likes": 38,
+  "person": false,
+  "seq": 6541
+}

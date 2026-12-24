@@ -1,0 +1,14 @@
+{
+  "id": "24919",
+  "title": "猫耳少女奔夏插画",
+  "category": "动漫二次元",
+  "subcategory": "可爱动漫",
+  "width": 1200,
+  "height": 960,
+  "prompt": "我想看到 {argument name=\"subject\" default=\"美丽的猫耳少女\"} 奔向夏天。你能生成一张 {argument name=\"style\" default=\"类似于 Niji-journey 的清晰数字插画\"} 吗？",
+  "image": "images/24919.jpg",
+  "thumb": "images/thumbs/24919.webp",
+  "likes": 53,
+  "person": false,
+  "seq": 3318
+}

@@ -1,0 +1,14 @@
+{
+  "id": "15230",
+  "title": "现代都市少女，彩虹背景，趣味拼贴海报",
+  "category": "海报设计",
+  "subcategory": "9宫格",
+  "width": 960,
+  "height": 1200,
+  "prompt": "请将其调整为更现代的 {argument name=\"style\" default=\"Vtuber-style\"} 风格，并加入鲜艳的色彩和趣味十足的流行感。请排列好所有 {argument name=\"count\" default=\"4 images\"}。让构图更加大胆。",
+  "image": "images/15230.jpg",
+  "thumb": "images/thumbs/15230.webp",
+  "likes": 31,
+  "person": false,
+  "seq": 4062
+}

@@ -1,0 +1,43 @@
+Big enough?
+
+Gemini Nano Banana Pro
+
+Prompt:
+
+{
+  "subject": {
+    "type": "Person",
+    "description": "A European woman with fair skin, seated in a velvet chair and taking a mirror selfie. She has large, voluminous breasts and significantly large, prominent glutes, creating an extreme hourglass figure. Her legs are bare, with no tattoos, showing white-painted toenails and a gold ankle chain. Her hands feature long, elaborate nails.",
+    "body": {
+      "proportions": "Extreme hourglass figure, characterized by a very large bust, a slim waist, and excessively voluminous hips and glutes. The legs are toned but the primary focus is on the dramatic curve and mass of the lower body and upper torso.",
+      "shoulders_waist_hip": "Shoulders are relatively narrow compared to the extremely wide hips. The waist-to-hip ratio is very pronounced, with a slender midsection sharply transitioning into substantial, curved hips and large, rounded glutes. The bust is also notably large and full.",
+      "muscle_and_curve_details": "Curves are the dominant feature, with exceptionally full and rounded glutes visible below the short garment, and a large, rounded chest filling the bikini top. Muscles are less prominent due to the pronounced curvature and volume of the figure.",
+      "skin": "Fair, smooth white skin with no tattoos."
+    },
+    "wardrobe": {
+      "top": "Black bikini top with neon green vertical stripes, showing cleavage.",
+      "bottom": "Very short black shorts, sitting high on the hips and emphasizing the glutes.",
+      "accessories": "Silver cross necklace, spiked bracelet, gold ankle chain.",
+      "nails": "Long, sculptured nails with elaborate designs and white-painted toenails."
+    },
+    "pose": "Seated mirror selfie, one leg bent with the foot resting on the chair, the other leg extended towards the mirror. Phone held in one hand."
+  },
+  "camera": {
+    "type": "Mirror Selfie",
+    "lens": "Wide-angle phone camera lens.",
+    "perspective": "Eye-level from the reflection.",
+    "focus": "Sharp focus on the subject and the foreground foot."
+  },
+  "lighting": {
+    "type": "Indoor Ambient",
+    "setup": "Warm, soft overhead and ambient light from the apartment.",
+    "quality": "Soft, slightly directional, creating shadows and highlights on the subject's curves and skin.",
+    "color": "Warm tones."
+  },
+  "scene": {
+    "location": "Modern apartment interior.",
+    "background": "Open-plan living area and kitchen, including grey cabinets, stainless steel refrigerator, and warm wall colors.",
+    "props": "Grey tufted velvet chair, wooden side table, part of a doorframe.",
+    "textures": "Soft velvet of the chair, smooth skin, glossy phone case, metallic appliances."
+  }
+}

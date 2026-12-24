@@ -1,0 +1,14 @@
+{
+  "id": "13930",
+  "title": "甜点师魔法少女花宫小鸟角色图解",
+  "category": "动漫二次元",
+  "subcategory": "角色板or三视图",
+  "width": 1041,
+  "height": 1200,
+  "prompt": "{\n  \"type\": \"综合动漫角色参考图表\",\n  \"character\": {\n    \"name\": \"{argument name=\\\"character name\\\" default=\\\"花宫小鸟\\\"}\",\n    \"theme\": \"{argument name=\\\"character theme\\\" default=\\\"甜点师魔法少女\\\"}\",\n    \"hair\": \"{argument name=\\\"hair color\\\" default=\\\"棕色\\\"} 蓬松发型，配有马卡龙发夹\",\n    \"eyes\": \"{argument name=\\\"eye color\\\" default=\\\"棕色\\\"}，带有星星高光\",\n    \"weapon\": \"{argument name=\\\"weapon type\\\" default=\\\"打蛋器造型魔法棒\\\"}\",\n    \"outfit\": \"荷叶边连衣裙、围裙、靴子\"\n  },\n  \"layout\": {\n    \"sections\": [\n      {\n        \"title\": \"个人资料与故事\",\n        \"position\": \"top-left\",\n        \"description\": \"用于展示个人资料、世界观和故事的文本块。\"\n      },\n      {\n        \"title\": \"三面图 / TURNAROUND\",\n        \"position\": \"top-center\",\n        \"count\": 3,\n        \"labels\": [\"正面 / FRONT\", \"侧面 / SIDE\", \"背面 / BACK\"]\n      },\n      {\n        \"title\": \"表情变化 / EXPRESSIONS\",\n        \"position\": \"top-right\",\n        \"count\": 6,\n        \"labels\": [\"笑容\", \"决心\", \"惊讶\", \"害羞\", \"忧伤\", \"思考中\"]\n      },\n      {\n        \"title\": \"服装与装备细节 / COSTUME & EQUIPMENT DETAILS\",\n        \"position\": \"center\",\n        \"count\": 7,\n        \"labels\": [\"帽子与头饰\", \"上衣\", \"围裙\", \"裙子\", \"靴子\", \"魔法棒 (打蛋器)\", \"挂件形态\"]\n      },\n      {\n        \"title\": \"细节要点 / DETAIL POINT\",\n        \"position\": \"center-right\",\n        \"count\": 4,\n        \"labels\": [\"发梢\", \"瞳孔\", \"脸颊\", \"袖口细节\"]\n      },\n      {\n        \"title\": \"配色方案 / COLOR PALETTE\",\n        \"position\": \"bottom-left\",\n        \"count\": 3,\n        \"labels\": [\"奶油黄\", \"草莓粉\", \"薄荷绿\"],\n        \"additional_swatches_count\": 7\n      },\n      {\n        \"title\": \"姿势展示 / POSE GALLERY\",\n        \"position\": \"bottom-center\",\n        \"count\": 3,\n        \"descriptions\": [\"魔法动作姿势\", \"忧郁的窗边场景\", \"吃东西时眨眼\"]\n      },\n      {\n        \"title\": \"基本信息 / BASIC INFO\",\n        \"position\": \"bottom-right\",\n        \"description\": \"包含角色属性和偏好的文本块。\"\n      }\n    ]\n  }\n}",
+  "image": "images/13930.jpg",
+  "thumb": "images/thumbs/13930.webp",
+  "likes": 42,
+  "person": false,
+  "seq": 2719
+}

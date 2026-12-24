@@ -1,0 +1,17 @@
+{
+  "id": "32241",
+  "title": "GPT描绘心动模样",
+  "category": "其他",
+  "subcategory": "其他/未归类",
+  "width": 1170,
+  "height": 2532,
+  "prompt": "生成GPT眼中的我喜欢的她的模样",
+  "image": "images/32241.jpg",
+  "thumb": "images/thumbs/32241.webp",
+  "likes": 31,
+  "person": false,
+  "seq": 7082,
+  "extraImages": [
+    "images/extra/32241-1.jpg"
+  ]
+}

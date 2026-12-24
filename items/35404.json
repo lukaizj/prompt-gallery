@@ -1,0 +1,19 @@
+{
+  "id": "35404",
+  "title": "NARUTO女性角色海报，水墨画风",
+  "category": "动漫二次元",
+  "subcategory": "日漫艺术创作",
+  "width": 941,
+  "height": 1672,
+  "prompt": "NARUTO girls～\n---\n请使用下面的prompt生成8张独立的图片（注意，不是多张图片collage到一张里，而是8张独立的图片） 比例：9:16 人物：random adult female character from {NARUTO} 主题：人物海报 风格：{国画水墨写意 + 葛饰北斋 + 浮世绘 + 极繁主义 + 宫廷剪纸} 安全约束：请不要出现肢体瑕疵（比如手指脚趾缺失等问题）",
+  "image": "images/35404.jpg",
+  "thumb": "images/thumbs/35404.webp",
+  "likes": 67,
+  "person": false,
+  "seq": 3812,
+  "extraImages": [
+    "images/extra/35404-1.jpg",
+    "images/extra/35404-2.jpg",
+    "images/extra/35404-3.jpg"
+  ]
+}

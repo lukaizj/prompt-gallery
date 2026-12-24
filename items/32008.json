@@ -1,0 +1,23 @@
+{
+  "id": "32008",
+  "title": "夜场女孩啤酒舞光影延时",
+  "category": "人像写真",
+  "subcategory": "真人日漫",
+  "width": 941,
+  "height": 1672,
+  "prompt": "比例：9:16\n主题：{女孩}在夜场中手举啤酒瓶开心的跳舞\n风格：photorealistic 超写实；\n拍摄器材：iPhone16 Pro后置摄像头+人像模式+Live Photo\n构图：莫兰迪色调的纯色色块作为骨架\n镜头：close-up view, lower angle view，快门1s，有明显光影延时效应；\n人物：{女孩} random adult female character from {Sailor Moon} ，东亚审美，韩系Kpop女神范儿，眼睛大而清透，水润唇彩，牛奶肌肤白皙；detailed skin texture with a few moles & clear detailed skin pores；高鼻梁，鹅蛋脸，尖下巴；身材纤细匀称，尤其腿苗条纤细笔直；\n负向约束：不要凸点；不要出现手指/脚趾缺失（或多余）等肢体瑕疵；",
+  "image": "images/32008.jpg",
+  "thumb": "images/thumbs/32008.webp",
+  "likes": 116,
+  "person": false,
+  "seq": 1618,
+  "extraImages": [
+    "images/extra/32008-1.jpg",
+    "images/extra/32008-2.jpg",
+    "images/extra/32008-3.jpg",
+    "images/extra/32008-4.jpg",
+    "images/extra/32008-5.jpg",
+    "images/extra/32008-6.jpg",
+    "images/extra/32008-7.jpg"
+  ]
+}

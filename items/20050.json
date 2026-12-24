@@ -1,0 +1,14 @@
+{
+  "id": "20050",
+  "title": "插画角色精准优化，提升评分至120分",
+  "category": "动漫二次元",
+  "subcategory": "可爱动漫",
+  "width": 805,
+  "height": 1200,
+  "prompt": "请将此模型作为优化工具，将当前评分为 {argument name=\"current score\" default=\"65\"} 分的插画，提升至 {argument name=\"target score\" default=\"120\"} 分的水平。角色应完全符合要求。",
+  "image": "images/20050.jpg",
+  "thumb": "images/thumbs/20050.webp",
+  "likes": 39,
+  "person": false,
+  "seq": 3045
+}

@@ -1,0 +1,14 @@
+{
+  "id": "14384",
+  "title": "数字手绘困惑涂鸦，长发蓝眼动漫角色",
+  "category": "插画艺术",
+  "subcategory": "动漫插画",
+  "width": 1200,
+  "height": 1200,
+  "prompt": "一个数字手绘风格的困惑 {argument name=\"character style\" default=\"动漫角色\"} 涂鸦，拥有 {argument name=\"hair length\" default=\"长\"} 发和 {argument name=\"eye color\" default=\"大大的蓝色\"} 眼睛，无文字，无装饰，平涂柔和色调",
+  "image": "images/14384.jpg",
+  "thumb": "images/thumbs/14384.webp",
+  "likes": 32,
+  "person": false,
+  "seq": 6500
+}

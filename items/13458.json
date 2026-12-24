@@ -1,0 +1,14 @@
+{
+  "id": "13458",
+  "title": "四联广告样机：美食、时尚、旅行、SaaS软件",
+  "category": "海报设计",
+  "subcategory": "9宫格",
+  "width": 1200,
+  "height": 1200,
+  "prompt": "{\n  \"type\": \"四联广告样机\",\n  \"layout\": \"垂直平分为四列\",\n  \"panels\": [\n    {\n      \"position\": \"最左侧\",\n      \"theme\": \"美食广告\",\n      \"subject\": \"一碗热气腾腾的正宗酱油拉面，配有叉烧肉、半颗溏心蛋、笋干和葱花\",\n      \"background\": \"深色、质感光影\",\n      \"typography\": {\n        \"catchphrase\": \"{argument name=\\\"ramen catchphrase\\\" default=\\\"この一杯に、魂を込めて。\\\"}\",\n        \"subtext\": \"极致拉面，尽显食材鲜味\",\n        \"brand_name\": \"麺心\",\n        \"details\": \"正宗酱油拉面 980 日元\",\n        \"footer\": \"东京涩谷地址及营业时间\"\n      }\n    },\n    {\n      \"position\": \"中左侧\",\n      \"theme\": \"时尚画册\",\n      \"subject\": \"一位年轻日本女性回眸，身穿透明感白色长袖上衣\",\n      \"background\": \"浅灰色摄影棚背景\",\n      \"typography\": {\n        \"headline\": \"{argument name=\\\"fashion brand\\\" default=\\\"SHEER\\\"}\",\n        \"subheadline\": \"全新系列\",\n        \"vertical_text\": \"穿出透明感\",\n        \"details\": \"2024 年春夏 3 月 15 日（周五）起\",\n        \"button\": \"查看特设网站 >\"\n      }\n    },\n    {\n      \"position\": \"中右侧\",\n      \"theme\": \"旅行社推广\",\n      \"subject\": \"一位身穿白色夏日连衣裙、戴着草帽的女性走下白色台阶\",\n      \"background\": \"{argument name=\\\"travel destination\\\" default=\\\"希腊圣托里尼\\\"}，背景为标志性的蓝色圆顶教堂、白色建筑和深蓝色的爱琴海\",\n      \"typography\": {\n        \"top_text\": \"前往未曾见过的绝景\",\n        \"main_title\": \"旅行\",\n        \"subtitle\": \"开启一场触动心灵的旅程\",\n        \"badge\": \"夏季旅行特惠，截止至 5 月 31 日（周五）\",\n        \"bottom_nav\": {\n          \"count\": 3,\n          \"labels\": [\"海外旅游\", \"国内旅游\", \"机票+酒店\"]\n        },\n        \"button\": \"立即查看！ >\"\n      }\n    },\n    {\n      \"position\": \"最右侧\",\n      \"theme\": \"B2B SaaS 软件\",\n      \"subject\": \"一台打开的笔记本电脑，显示着数据仪表盘，周围环绕着悬浮的 UI 元素\",\n      \"background\": \"浅紫色与白色渐变\",\n      \"ui_elements\": {\n        \"count\": 3,\n        \"labels\": [\"AI Agent\", \"任务管理\", \"数据分析\"]\n      },\n      \"typography\": {\n        \"logo\": \"{argument name=\\\"tech product name\\\" default=\\\"Aideal\\\"}\",\n        \"headline\": \"{argument name=\\\"tech headline\\\" default=\\\"仕事が、もっとスマートに。\\\"}\",\n        \"subheadline\": \"AI 为你创造时间\",\n        \"badge\": \"超过 10,000 家企业使用\",\n        \"button\": \"免费开始 >\",\n        \"url\": \"www.aideal.jp\"\n      }\n    }\n  ]\n}",
+  "image": "images/13458.jpg",
+  "thumb": "images/thumbs/13458.webp",
+  "likes": 79,
+  "person": false,
+  "seq": 3998
+}

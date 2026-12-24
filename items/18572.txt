@@ -1,0 +1,1 @@
+超大尺寸的 {argument name="product" default="PRODUCT"} 作为雕塑，模特坐在上面，背后是巨大的“{argument name="brand name" default="WORD"}”字样，哑光黑色虚空背景，反光黑色地板，地板上有棱镜散射光。1:1，暗黑奢华编辑风格。

@@ -1,0 +1,14 @@
+{
+  "id": "36950",
+  "title": "伊斯坦布尔旅行，随性女神图集",
+  "category": "海报设计",
+  "subcategory": "9宫格",
+  "width": 1254,
+  "height": 1254,
+  "prompt": "{\n  \"objective\": \"Create a 3x3 Instagram feed grid featuring an attractive, sensual woman traveling in Istanbul, captured in natural smartphone-style photos\",\n\n  \"aspect_ratio\": \"1:1\",\n\n  \"composition\": {\n    \"layout\": \"3x3 grid\",\n    \"style\": \"Instagram travel feed\",\n    \"spacing\": \"thin white borders\",\n    \"consistency\": \"same woman across all images\"\n  },\n\n  \"subject\": {\n    \"type\": \"young adult woman\",\n    \"appearance\": {\n      \"beauty\": \"naturally attractive, soft sensual look\",\n      \"build\": \"slim, feminine\",\n      \"hair\": \"natural, slightly messy from wind\",\n      \"expression\": \"relaxed, confident, candid\"\n    },\n    \"outfits\": [\n      \"light summer dress\",\n      \"linen shirt slightly unbuttoned\",\n      \"flowy skirt or casual shorts\",\n      \"sunglasses in some shots\"\n    ],\n    \"vibe\": \"effortless sensuality, not posed, candid travel moments\"\n  },\n\n  \"locations_and_shots\": [\n    { \"location\": \"Sultanahmet / Hagia Sophia\", \"shot\": \"walking across square, sunlight hitting face\" },\n    { \"location\": \"Blue Mosque courtyard\", \"shot\": \"looking up at architecture\" },\n    { \"location\": \"Galata Tower\", \"shot\": \"leaning on railing, city behind\" },\n    { \"location\": \"Kız Kulesi (Maiden's Tower)\", \"shot\": \"sitting by the water, wind in hair\" },\n    { \"location\": \"Bosphorus waterfront\", \"shot\": \"watching boats, soft candid pose\" },\n    { \"location\": \"Bosphorus Bridge view\", \"shot\": \"golden hour silhouette\" },\n    { \"location\": \"fishermen by the sea (Galata Bridge)\", \"shot\": \"walking past, candid interaction scene\" },\n    { \"location\": \"Istanbul street café\", \"shot\": \"sitting with coffee, relaxed\" },\n    { \"location\": \"narrow historic street\", \"shot\": \"leaning on wall, soft eye contact\" }\n  ],\n\n  \"style\": {\n    \"camera\": \"smartphone photo\",\n    \"quality\": \"slightly grainy, natural\",\n    \"lighting\": \"natural daylight and golden hour\",\n    \"skin\": \"no gloss, realistic texture\",\n    \"color\": \"slightly warm travel tones\"\n  },\n\n  \"mood\": \"romantic travel, candid, lifestyle influencer aesthetic\",\n\n  \"negative_constraints\": [\n    \"no studio lighting\",\n    \"no over-editing\",\n    \"no unrealistic beauty filters\",\n    \"no explicit content\",\n    \"no artificial poses\"\n  ]\n}",
+  "image": "images/36950.jpg",
+  "thumb": "images/thumbs/36950.webp",
+  "likes": 509,
+  "person": false,
+  "seq": 5046
+}

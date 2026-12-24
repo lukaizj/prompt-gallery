@@ -1,0 +1,14 @@
+{
+  "id": "24309",
+  "title": "数学家操作几何碎片化渲染",
+  "category": "海报设计",
+  "subcategory": "9宫格",
+  "width": 1199,
+  "height": 675,
+  "prompt": "16:9, 为 4 位著名数学家执行此操作 -> Render_Geometric_Explosion ({argument name=\"mathematician\" default=\"数学家\"}) Anchor:[碎片化的 {argument name=\"mathematician\" default=\"数学家\"}] :: [多面体网格]::5 形态:{argument name=\"mathematician\" default=\"数学家\"} 溶解为一团几何实体（二十面体、立方体），连接顶点的数学方程式，定格在动态运动中::4 材质物理: 白色哑光陶瓷，抛光铬合金边缘，线框叠加，简洁的建筑模型美学::3 光照: 高调摄影棚灯光，清晰分明的阴影，物体遮挡::2 渲染堆栈: 折纸，3D 线框建模，构成主义雕塑::1 负面提示:[有机曲线，随机噪点，低分辨率，纹理，污垢]::-1",
+  "image": "images/24309.jpg",
+  "thumb": "images/thumbs/24309.webp",
+  "likes": 28,
+  "person": false,
+  "seq": 4427
+}

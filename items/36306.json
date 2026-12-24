@@ -1,0 +1,14 @@
+{
+  "id": "36306",
+  "title": "异域少女自拍照，波西米亚风装饰",
+  "category": "性感写真",
+  "subcategory": "大凶美女",
+  "width": 3058,
+  "height": 4096,
+  "prompt": "Gemini Nano Banana Pro \n\nPrompt:\n{\n  \"prompt_construction\": {\n    \"subject\": {\n      \"description\": \"Young woman with alternative aesthetic\",\n      \"hair\": \"long , chin-length bob, vibrant blue color, messy/tousled texture, bangs framing the face\",\n      \"face\": \"Pale complexion, soft makeup with eyeliner and rose-colored lips\",\n      \"body_art\": [\n        \"Abstract blackwork tattoo on sternum/chest featuring spiky, organic lines\",\n        \"Detailed illustrative tattoos on left and right arm and shoulder featuring floral and nature motifs\"\n      ]\n    },\n    \"attire\": {\n      \"top\": \"Cream/off-white bustier or corset top\",\n      \"details\": \"Lace trim, low-cut neckline showing cleavage, spaghetti straps, structured bodice\",\n      \"style\": \"Vintage lingerie aesthetic\"\n    },\n    \"accessories\": {\n      \"eyewear\": \"Round, thin metal-rimmed glasses\",\n      \"jewelry\": [\n        \"Layered necklaces with beads and silver pendants\",\n        \"Silver septum piercing\",\n        \"Vertical labret lip piercing\",\n        \"Multiple silver ear piercings including helix and lobe\"\n      ]\n    },\n    \"pose_and_action\": {\n      \"type\": \"Selfie angle\",\n      \"arm_position\": \"Right arm extended holding camera\",\n      \"hand_action\": \"Left hand resting on the side of the corset near the underarm\",\n      \"gaze\": \"Direct eye contact with the camera, mouth slightly open\"\n    },\n    \"environment\": {\n      \"location\": \"Indoor loft or attic space\",\n      \"architecture\": \"Slanted wooden panel ceiling, dark wood balustrade/railing in background\",\n      \"furniture\": \"Vintage floral patterned sofa (green and yellow tones)\",\n      \"lighting\": \"Warm indoor lighting, sconce or lamp visible in background\",\n      \"atmosphere\": \"Cozy, eclectic, wood-toned interior\"\n    },\n    \"technical_specs\": {\n      \"angle\": \"High-angle selfie\",\n      \"focal_length\": \"Wide angle (typical smartphone front camera)\",\n      \"lighting_quality\": \"Soft, diffused natural light mixed with warm ambient interior light\"\n    }\n  }\n}",
+  "image": "images/36306.jpg",
+  "thumb": "images/thumbs/36306.webp",
+  "likes": 0,
+  "person": false,
+  "seq": 5634
+}

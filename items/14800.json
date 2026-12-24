@@ -1,0 +1,14 @@
+{
+  "id": "14800",
+  "title": "战场6游戏内截图，视觉对决",
+  "category": "游戏",
+  "subcategory": "游戏",
+  "width": 1200,
+  "height": 800,
+  "prompt": "游戏内截图 {argument name=\"game title\" default=\"battlefield 6\"}",
+  "image": "images/14800.jpg",
+  "thumb": "images/thumbs/14800.webp",
+  "likes": 17,
+  "person": false,
+  "seq": 7389
+}

@@ -1,0 +1,14 @@
+{
+  "id": "27572",
+  "title": "输出：角色表：深发尖耳战士形象",
+  "category": "动漫二次元",
+  "subcategory": "角色板or三视图",
+  "width": 1200,
+  "height": 899,
+  "prompt": "为 {argument name=\"character name\" default=\"Lyra Shadowmelt\"} 创建一份角色表，角色设定为 {argument name=\"race and class\" default=\"半精灵游侠\"}。深色凌乱的头发，尖耳朵，饱经风霜的皮甲，连帽斗篷，弓箭。{argument name=\"art style\" default=\"粗犷、写实的暗黑奇幻风格\"}。",
+  "image": "images/27572.jpg",
+  "thumb": "images/thumbs/27572.webp",
+  "likes": 30,
+  "person": false,
+  "seq": 3430
+}

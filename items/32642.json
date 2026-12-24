@@ -1,0 +1,14 @@
+{
+  "id": "32642",
+  "title": "前卫白礼服模特，手触镜头，Vogue风格封面",
+  "category": "人像写真",
+  "subcategory": "纯人物摄影",
+  "width": 1086,
+  "height": 1448,
+  "prompt": "Ultra-realistic fashion editorial portrait of a confident woman in avant-garde white couture with dramatic structured shoulders, hands reaching toward camera (perspective distortion), intense gaze, long wind-blown messy hair, studio soft lighting, grey textured background, high contrast, Vogue-style.\r\nAdd overlays: face detection box centered on face, thin white frame with corner handles, subtle grid, UI markers, cursor, tracking points, experimental tech overlay, magazine layout with bold text “AVANT MODE”, barcode. Ultra-sharp, cinematic lighting, 8K, professional fashion photography, --ar 3:4 --v 6 --style raw",
+  "image": "images/32642.png",
+  "thumb": "images/thumbs/32642.webp",
+  "likes": 5,
+  "person": false,
+  "seq": 1697
+}

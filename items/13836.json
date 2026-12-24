@@ -1,0 +1,14 @@
+{
+  "id": "13836",
+  "title": "电商直播界面：活力运动季POLO衫套装",
+  "category": "其他",
+  "subcategory": "直播画面",
+  "width": 675,
+  "height": 1199,
+  "prompt": "{\n  \"type\": \"电商直播界面模型\",\n  \"subject\": {\n    \"description\": \"年轻亚裔女性，留着波浪长卷发，皮肤透亮带有微汗，身穿白色短袖 Polo 衫和白色百褶网球裙，右肩扛着一支白色网球拍，直视镜头。\",\n    \"background\": \"纯白色\"\n  },\n  \"ui_layout\": {\n    \"top_bar\": {\n      \"left\": {\n        \"profile_name\": \"{argument name=\\\"host name\\\" default=\\\"小鹿运动优选\\\"}\",\n        \"stats\": \"12.8 万本场点赞\",\n        \"button\": \"关注\",\n        \"badge\": \"带货榜第 3 名\"\n      },\n      \"right\": {\n        \"viewer_avatars_count\": 3,\n        \"viewer_count\": \"1.2 万\",\n        \"close_button\": \"X\"\n      }\n    },\n    \"left_panel\": {\n      \"campaign\": {\n        \"title\": \"{argument name=\\\"campaign title\\\" default=\\\"夏日运动季\\\"} 🎾\",\n        \"subtitle\": \"{argument name=\\\"campaign subtitle\\\" default=\\\"活力开场\\\"}\",\n        \"bullet_points_count\": 3,\n        \"bullet_points\": [\n          \"透气速干\",\n          \"弹力舒适\",\n          \"运动百搭\"\n        ]\n      }\n    },\n    \"right_panel\": {\n      \"coupon\": {\n        \"text\": \"直播间专属券 ¥20 满 199 可用\",\n        \"button\": \"领取\"\n      },\n      \"product_cards_count\": 2,\n      \"product_cards\": [\n        {\n          \"status\": \"正在讲解\",\n          \"image\": \"白色 Polo 衫和百褶裙\",\n          \"title\": \"{argument name=\\\"product name\\\" default=\\\"运动 POLO 衫套装\\\"}\",\n          \"details\": \"白色·M 码\",\n          \"price\": \"¥{argument name=\\\"product price\\\" default=\\\"129\\\"}\",\n          \"button\": \"去抢购\"\n        },\n        {\n          \"status\": \"热卖 x 156\",\n          \"tags\": [\n            \"品牌\",\n            \"夏季新款\"\n          ],\n          \"image\": \"主播缩略图\",\n          \"title\": \"运动 POLO 衫套装女 透气速干 显瘦百搭\",\n          \"features\": [\n            \"7 天无理由退货\",\n            \"运费险\"\n          ],\n          \"price\": \"¥{argument name=\\\"product price\\\" default=\\\"129\\\"}\",\n          \"button\": \"抢\"\n        }\n      ]\n    },\n    \"bottom_panel\": {\n      \"chat_messages_count\": 5,\n      \"chat_messages\": [\n        \"小鹿姐姐: 欢迎新朋友们来到直播间~\",\n        \"运动达人: 这套好看！\",\n        \"卡卡西: 布料透气吗？\",\n        \"主播 小鹿运动优选: 我们这个面料是冰丝速干的，运动出汗也不闷热哦~\",\n        \"用户_6789: 已拍！\"\n      ],\n      \"purchase_notification\": \"用户_6789 等 3 人 正在去购买\",\n      \"input_bar\": {\n        \"placeholder\": \"说点什么...\",\n        \"icons_count\": 5,\n        \"icons\": [\n          \"表情\",\n          \"购物车\",\n          \"爱心\",\n          \"礼物\",\n          \"更多选项\"\n        ]\n      }\n    }\n  }\n}",
+  "image": "images/13836.jpg",
+  "thumb": "images/thumbs/13836.webp",
+  "likes": 45,
+  "person": false,
+  "seq": 6952
+}

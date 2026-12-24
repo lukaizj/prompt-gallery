@@ -1,0 +1,14 @@
+{
+  "id": "22147",
+  "title": "菜单映衬下，逼真餐厅环境，电影级摄影效果",
+  "category": "建筑空间",
+  "subcategory": "建筑or空间",
+  "width": 1200,
+  "height": 800,
+  "prompt": "根据此菜单设计一个逼真的餐厅室内环境：{argument name=\"menu\" default=\"[menu]\"}，需匹配菜系、价格水平、氛围和目标受众，呈现电影级的室内摄影效果。",
+  "image": "images/22147.jpg",
+  "thumb": "images/thumbs/22147.webp",
+  "likes": 36,
+  "person": false,
+  "seq": 7491
+}

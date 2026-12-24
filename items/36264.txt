@@ -1,0 +1,24 @@
+Create a Newspaper Editorial with Google Gemini Nano Banana pro 3.0
+
+Prompt
+
+Use the same face from the reference image without changing facial features 
+{
+  "subject": {
+    "description": "Young woman with soft, youthful features and long, wavy honey-blonde hair.",
+    "pose": "Frontal view, hands raised to the sides of her head running through her hair, looking directly at the camera with a neutral expression.",
+    "clothing": "A strapless, form-fitting dress constructed entirely from overlapping strips of newspaper with visible black text and headlines."
+  },
+  "environment": {
+    "background": "A wall completely covered in layers of old newspaper pages, creating a monochromatic, text-heavy backdrop.",
+    "atmosphere": "Studio-style fashion photography, editorial aesthetic."
+  },
+  "lighting_and_color": {
+    "lighting": "Soft, diffused front lighting; even illumination with minimal harsh shadows, highlighting the texture of the paper and the smoothness of the skin.",
+    "color_palette": "Muted and monochromatic tones of beige, cream, and grey from the newsprint, contrasted with warm, natural skin tones and blonde hair."
+  },
+  "technical_details": {
+    "camera_settings": "Shot on 85mm lens, f/2.8, sharp focus on the eyes, shallow depth of field slightly softening the background texture.",
+    "quality": "High resolution, 8k, photorealistic, cinematic texture, detailed paper grain."
+  }
+}

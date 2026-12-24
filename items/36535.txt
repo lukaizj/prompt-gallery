@@ -1,0 +1,22 @@
+────宝石より、あなたの視線が欲しい。
+More than jewels, I want your gaze.
+
+※良ければ4Kで御覧ください！
+👇 プロンプトは「さらに表示」👇
+Prompt / Spell Nijijourney 7
+※素材感が強く出る異なるsrefをつけました。
+Quality: 8K. Digital illustration.
+Highly detailed drawing. Sparkling jewels.
+Angle: Top view.
+Theme: A beautiful young queen wearing a Victorian dress made of precious stones.
+Outfit: A Victorian dress woven from all kinds of sparkling gems, large and small. A jeweled tiara, and diamond shoes.
+Pose: Her hands are filled with rubies, sapphires, diamonds, turquoise, onyx, and other sparkling gems.
+Person: Pale skin.
+Eyes: Large eyes, gold and blue gradient, white highlights.
+Makeup: Moist lips. Red nails.
+Hair: Light blue hair, styled with bangs, pink inner color, short hair.
+Location: A luxurious reception room.
+--no text, blackface, tan, dark skin, facial piercings, sunglasses, blood
+--stylize 700
+--chaos 2.5
+--sref 1598114678::5 3817959930::5 3759806542::3

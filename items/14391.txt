@@ -1,0 +1,1 @@
+在 {argument name="location" default="sf"} 的砖墙上制作一个海报布置场景，展示来自 {argument name="subject" default="various AI labs"} 的海报

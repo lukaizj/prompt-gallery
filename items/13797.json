@@ -1,0 +1,14 @@
+{
+  "id": "13797",
+  "title": "月乃咲夜角色设计文档",
+  "category": "动漫二次元",
+  "subcategory": "角色板or三视图",
+  "width": 800,
+  "height": 1200,
+  "prompt": "{\n  \"type\": \"综合动漫角色设计文档\",\n  \"character\": {\n    \"name\": \"{argument name=\\\"character name\\\" default=\\\"月乃 咲夜\\\"}\",\n    \"hair\": \"{argument name=\\\"hair color\\\" default=\\\"银色\\\"}\",\n    \"eyes\": \"{argument name=\\\"eye color\\\" default=\\\"紫色\\\"}\",\n    \"outfit\": \"{argument name=\\\"outfit style\\\" default=\\\"深蓝色与白色哥特萝莉裙，配有束腰和丝带\\\"}\",\n    \"motif\": \"{argument name=\\\"main motif\\\" default=\\\"月亮与星星\\\"}\"\n  },\n  \"layout\": {\n    \"header\": {\n      \"title\": \"月乃 咲夜\",\n      \"subtitle\": \"Tsukino Sakuya\",\n      \"quote\": \"「夜に咲く花も、きっと誰かの光になれると信じてる。」\"\n    },\n    \"main_visual\": \"左上角的大型半身肖像\",\n    \"sections\": [\n      {\n        \"title\": \"基本信息\",\n        \"type\": \"项目符号列表\",\n        \"content\": \"姓名、年龄 (17 岁)、生日、身高 (158 cm)、血型、所属、代词、武器、印象色、主题\"\n      },\n      {\n        \"title\": \"性格\",\n        \"type\": \"段落文本\",\n        \"content\": \"性格描述\"\n      },\n      {\n        \"title\": \"喜好与厌恶\",\n        \"type\": \"两个项目符号列表\",\n        \"content\": \"喜好与厌恶\"\n      },\n      {\n        \"title\": \"表情集\",\n        \"type\": \"头像网格\",\n        \"count\": 6,\n        \"labels\": [\"通常\", \"微笑\", \"认真\", \"悲伤\", \"惊讶\", \"害羞\"]\n      },\n      {\n        \"title\": \"三面图\",\n        \"type\": \"全身三面图\",\n        \"count\": 3,\n        \"labels\": [\"正面\", \"侧面\", \"背面\"],\n        \"details\": \"包含 158 cm 身高标尺\"\n      },\n      {\n        \"title\": \"个人资料 / 背景\",\n        \"type\": \"段落文本\",\n        \"content\": \"角色背景与个人资料\"\n      },\n      {\n        \"title\": \"校园定位\",\n        \"type\": \"项目符号列表\",\n        \"content\": \"在学校中的角色与定位\"\n      },\n      {\n        \"title\": \"随身物品・武器\",\n        \"type\": \"插画物品列表\",\n        \"count\": 3,\n        \"items\": [\n          {\"name\": \"短剑\", \"description\": \"装饰精美的短剑\"},\n          {\"name\": \"怀表\", \"description\": \"华丽的怀表\"},\n          {\"name\": \"文库本\", \"description\": \"带有花卉图案的蓝色诗集\"}\n        ]\n      },\n      {\n        \"title\": \"其他设定\",\n        \"type\": \"项目符号列表\",\n        \"content\": \"其他角色设定与冷知识\"\n      },\n      {\n        \"title\": \"关键词\",\n        \"type\": \"胶囊标签\",\n        \"count\": 8,\n        \"labels\": [\"#银发\", \"#紫瞳\", \"#月亮\", \"#夜樱\", \"#宁静\", \"#完美主义\", \"#幕后支持者\", \"#温柔\"]\n      }\n    ]\n  }\n}",
+  "image": "images/13797.jpg",
+  "thumb": "images/thumbs/13797.webp",
+  "likes": 34,
+  "person": false,
+  "seq": 2706
+}

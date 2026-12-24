@@ -1,0 +1,1 @@
+背景具有 {argument name="background color" default="浅纯米色"} 磨砂玻璃质感，呈现极简风格。

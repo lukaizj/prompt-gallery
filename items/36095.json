@@ -1,0 +1,14 @@
+{
+  "id": "36095",
+  "title": "健身女神镜自拍，黑背心短裙，金饰iPhone",
+  "category": "随手拍",
+  "subcategory": "随手拍",
+  "width": 757,
+  "height": 1200,
+  "prompt": "Gemini Nano Banana Pro\n\nPrompt:\n\n{\n\n\"subject_id\": \"fit_female_01\",\n\n\"biometrics\": {\n\n\"physique\": \"Athletic, voluptuous, slim waist, prominent glutes, visible back muscle\",\n\n\"skin\": \"Fair, natural texture, realistic pores\",\n\n\"hair\": \"Dark brown, messy high bun, wispy bangs\"\n\n},\n\n\"attire\": {\n\n\"top\": \"Black racerback sports bra\",\n\n\"bottom\": \"Tight black booty shorts, orange jack-o'-lantern & purple star pattern\",\n\n\"accessories\": [\"Gold ring\", \"Small earrings\", \"Gold iPhone with puffer case\"]\n\n},\n\n\"composition\": {\n\n\"shot_type\": \"Mirror selfie, medium shot (knees up), vertical 9:16\",\n\n\"pose\": \"Back to mirror, torso twisted left, head turned over shoulder\",\n\n\"focal_length\": \"26mm smartphone lens\",\n\n\"depth\": \"Deep focus, clear subject-background separation\"\n\n},\n\n\"environment\": {\n\n\"interior\": \"Modern apartment, living room background, white door frame\",\n\n\"exterior_view\": \"Floor-to-ceiling window, city skyline, blue sky\",\n\n\"lighting\": {\n\n\"primary\": \"Strong natural daylight from left\",\n\n\"effects\": \"Directional highlights, high-contrast side lighting\"\n\n}\n\n},\n\n\"style_profile\": {\n\n\"aesthetic\": \"Raw social media snapshot, influencer lifestyle\",\n\n\"quality\": \"8k photorealistic, digital sensor noise, no filters\",\n\n\"mood\": \"Confident, casual, sultry\"\n\n},\n\n\"control_params\": {\n\n\"dw_pose\": \"Weight 1.0 (lock spine/hips/limbs)\",\n\n\"zoe_depth\": \"Weight 0.8 (preserve glute volume/depth)\"\n\n},\n\n\"negatives\": \"airbrushed, plastic skin, flattened curves, anatomy normalization, slimmed torso, low-res\"\n\n}",
+  "image": "images/36095.jpg",
+  "thumb": "images/thumbs/36095.webp",
+  "likes": 0,
+  "person": false,
+  "seq": 6398
+}

@@ -1,0 +1,14 @@
+{
+  "id": "29104",
+  "title": "女剑客分镜线稿页，16:9单色，拍摄怪物",
+  "category": "海报设计",
+  "subcategory": "艺术女性海报",
+  "width": 800,
+  "height": 1200,
+  "prompt": "创建一个 16:9 的单色分镜线稿页，内容为 {argument name=\"subject\" default=\"女剑客\"} 正在拍摄 {argument name=\"target\" default=\"怪物\"}；保持固定画幅且不要进行渲染",
+  "image": "images/29104.jpg",
+  "thumb": "images/thumbs/29104.webp",
+  "likes": 28,
+  "person": false,
+  "seq": 4636
+}

@@ -1,0 +1,14 @@
+{
+  "id": "17346",
+  "title": "韩女泳池望镜，初恋iPhone感",
+  "category": "随手拍",
+  "subcategory": "随手拍",
+  "width": 675,
+  "height": 1199,
+  "prompt": "绘制一张 {argument name=\"subject\" default=\"美丽的韩国女孩\"} 正在游泳的照片，她正看向镜头，具有 {argument name=\"photography style\" default=\"iPhone 拍摄质感\"} 以及初恋般的氛围。",
+  "image": "images/17346.jpg",
+  "thumb": "images/thumbs/17346.webp",
+  "likes": 43,
+  "person": false,
+  "seq": 5955
+}

@@ -1,0 +1,14 @@
+{
+  "id": "20840",
+  "title": "高尔夫球手奢华坐姿，日落光影广告",
+  "category": "人像写真",
+  "subcategory": "高端女性杂志",
+  "width": 1200,
+  "height": 1200,
+  "prompt": "在优质高尔夫球场黄金时刻的奢华 {argument name=\"theme\" default=\"高尔夫时尚企划\"}，身着优雅米色单色运动装的运动型 {argument name=\"subject\" default=\"女性高尔夫球手\"} 自信地坐在一个带有黑色对勾标志的超大高尔夫球上，电影级日落光影，湿润草地上的光泽反射，背景中写有“{argument name=\"text\" default=\"PRECISION\"}”的巨大醒目排版，极简奢华运动品牌风格，温暖的金色调，杂志编辑构图，戏剧性阴影，超写实皮肤纹理，高端运动美学，高级时尚运动广告，浅景深，简洁构图，超精细写实，8k 画质",
+  "image": "images/20840.jpg",
+  "thumb": "images/thumbs/20840.webp",
+  "likes": 76,
+  "person": false,
+  "seq": 987
+}

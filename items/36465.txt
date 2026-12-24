@@ -1,0 +1,97 @@
+Try with @Grok Imagine 
+
+{
+  "prompt": {
+    "type": "photorealistic_portrait",
+    "quality": "ultra_high_resolution",
+    "realism_level": "hyper_realistic",
+    "subject": {
+      "gender": "female",
+      "age_range": "young adult (early to mid 20s)",
+      "body_type": "curvy, soft yet toned physique",
+      "skin_tone": "light to medium warm skin tone with a natural glow",
+      "skin_texture": "realistic skin texture, smooth with subtle pores, glossy highlights on shoulders, chest, arms, and thighs as if lightly oiled or dewy",
+      "face": {
+        "shape": "soft oval face with gentle contours",
+        "complexion": "even, luminous, healthy glow",
+        "eyes": {
+          "color": "dark brown",
+          "shape": "large, expressive eyes",
+          "lashes": "long, voluminous eyelashes",
+          "expression": "calm, dreamy, slightly upward gaze"
+        },
+        "eyebrows": "well-shaped, natural thickness, softly arched",
+        "nose": "small to medium size, straight and delicate",
+        "lips": {
+          "shape": "full and well-defined",
+          "finish": "glossy nude-pink lipstick",
+          "texture": "hydrated, reflective sheen"
+        },
+        "makeup": {
+          "style": "soft glam",
+          "foundation": "light coverage with dewy finish",
+          "blush": "subtle peach-pink blush on cheeks",
+          "highlight": "soft highlighter on cheekbones and nose bridge",
+          "eye_makeup": "neutral eyeshadow tones with emphasis on lashes"
+        }
+      },
+      "hair": {
+        "color": "medium brown with warm highlights",
+        "length": "long, reaching below shoulders",
+        "style": "loose, softly tousled waves",
+        "parting": "deep side part",
+        "accessories": "decorative hair clip with small crystal or floral detail on one side"
+      },
+      "outfit": {
+        "type": "denim outfit",
+        "material": "blue denim",
+        "design": "deep plunging neckline, sleeveless, open-front style",
+        "fit": "form-fitting, accentuating curves",
+        "details": "visible seams, buttons, and zipper details typical of denim fashion"
+      },
+      "pose": {
+        "position": "seated at a table",
+        "posture": "slightly leaning forward",
+        "arms": "arms resting naturally, close to the body",
+        "head": "tilted slightly upward and turned to the side",
+        "mood": "confident, sensual, contemplative"
+      }
+    },
+    "environment": {
+      "setting": "modern indoor café or restaurant",
+      "background": {
+        "elements": [
+          "wooden table surface",
+          "chairs and seating",
+          "soft indoor lighting",
+          "large green leaf wall art or mural"
+        ],
+        "blur": "slight background blur for depth of field"
+      },
+      "lighting": {
+        "type": "soft artificial lighting with mild flash",
+        "direction": "front and slightly above",
+        "effect": "enhanced skin highlights and facial clarity",
+        "shadows": "soft, natural shadows with no harsh contrast"
+      }
+    },
+    "camera": {
+      "angle": "slightly low angle, chest-up framing",
+      "lens": "portrait lens (approximately 50mm–85mm)",
+      "depth_of_field": "shallow depth of field",
+      "focus": "sharp focus on face and upper body"
+    },
+    "style": {
+      "vibe": "modern, glamorous, social-media-ready",
+      "aesthetic": "natural beauty with sensual elegance",
+      "color_grading": "warm tones with realistic contrast"
+    },
+    "constraints": {
+      "no_face_distortion": true,
+      "no_anatomical_errors": true,
+      "no_extra_limbs": true,
+      "no_over_smoothing": true,
+      "maintain_realistic_proportions": true
+    }
+  }
+}

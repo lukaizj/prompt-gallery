@@ -1,0 +1,1 @@
+{argument name="subject" default="有着共同命运的两位女孩"}, {argument name="style" default="动漫插画"}

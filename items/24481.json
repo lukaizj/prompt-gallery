@@ -1,0 +1,14 @@
+{
+  "id": "24481",
+  "title": "时尚编辑拼贴海报，黑白模特重复，撕裂杂志碎片",
+  "category": "海报设计",
+  "subcategory": "9宫格",
+  "width": 1200,
+  "height": 900,
+  "prompt": "创作一张大胆的女性时尚编辑拼贴海报，画面中一位女性模特以多个黑白肖像的形式重复出现，配以撕裂的纸条、装订的杂志碎片、彩色点缀块、超大号压缩字体，呈现奢华的黑色风格，{argument name=\"outfit style\" default=\"[OUTFIT STYLE]\"}，{argument name=\"collage shapes\" default=\"[COLLAGE SHAPE SYSTEM]\"}，高对比度编辑排版，比例 4:3。",
+  "image": "images/24481.jpg",
+  "thumb": "images/thumbs/24481.webp",
+  "likes": 41,
+  "person": false,
+  "seq": 4438
+}

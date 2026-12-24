@@ -1,0 +1,157 @@
+I prefer black 🖤
+
+Thank you for amazing prompt @NameIsSudee
+
+{
+
+"meta": {
+
+"analysis_timestamp": "2026-01-02T07:17:04+05:30",
+
+"target_tool": "Nano Banana Pro",
+
+"image_dna": {
+
+"type": "Photo",
+
+"orientation_lock": "LOCKED: Orientation preserved 1:1",
+
+"sensor_emulation": "iPhone 14/15 Pro Main Camera"
+
+}
+
+},
+
+"spatial_orientation_engine": {
+
+"subject_facing_direction": "CAMERA (Front) - Mirror Reflection",
+
+"body_rotation": "Torso facing forward, slight rotation to viewer's left; Head tilted slightly to viewer's left",
+
+"camera_position_relative": "Camera is positioned in front, held by subject's left hand (reflected on image right)"
+
+},
+
+"camera_optics_and_geometry": {
+
+"lens_profile": {
+
+"focal_length": "24mm (Wide Smartphone Lens)",
+
+"aperture": "f/1.7 (Smartphone Standard)",
+
+"lens_character": "Digital Sharpness with Smart HDR"
+
+},
+
+"optical_flaws": [
+
+"Digital Noise (Low Light Areas)",
+
+"Slight Perspective Distortion (Mirror Selfie)"
+
+]
+
+},
+
+"environment_and_physics": {
+
+"lighting_engine": {
+
+"primary_source": "Diffused Window Light (Left)",
+
+"radiosity_color_bleed": "White light reflecting off bed linens onto right arm/shoulder",
+
+"shadow_structure": "Soft ambient shadows on the right side of the torso and face",
+
+"volumetrics": "Clear Indoor Air"
+
+},
+
+"surface_physics": {
+
+"weather_impact": "None (Indoor)",
+
+"material_response": "Skin specular highlights on chest and shoulder / Matte fabric of bikini / Soft diffusion of bed sheets"
+
+}
+
+},
+
+"scene_text_ocr": {
+
+"detected": false,
+
+"content": []
+
+},
+
+"objects_and_actors": [
+
+{
+
+"id": "MAIN_SUBJECT",
+
+"role": "Identity Swap Target",
+
+"pose_engineering": {
+
+"skeletal_rig": "Kneeling position on floor. Spine upright, slight forward lean. Left arm raised holding phone to mirror. Right arm bent, hand grasping bikini string at center chest.",
+
+"gaze_vector": "Eyes directed towards phone screen/mirror reflection.",
+
+"interaction_physics": "Fingertips tension on bikini string / Knees compressing carpet pile"
+
+},
+
+"physiological_state": {
+
+"body_temp_visuals": "Normal / Slight blush on nose and cheeks",
+
+"skin_light_interaction": "Soft highlights on collarbones and forehead"
+
+},
+
+"clothing_simulation": {
+
+"garment_stack": "Black String Bikini (Top & Bottom), Black Choker Necklace, Silver Pendant Necklace",
+
+"fabric_mechanics": "Elastic tension on bikini straps, fabric conforms tightly to skin.",
+
+"texture_and_wear": "Matte synthetic swim fabric, smooth texture."
+
+},
+
+"identity_placeholders": {
+
+"skin_tone": "[[USE_REFERENCE_SKIN]]",
+
+"face_structure": "[[USE_REFERENCE_FACE]]",
+
+"hair_style": "[[USE_REFERENCE_HAIR]]"
+
+}
+
+}
+
+],
+
+"off_screen_context": {
+
+"reflections": "Subject reflected in mirror (Primary View)",
+
+"implied_elements": "Mirror surface, Wall behind the mirror"
+
+},
+
+"generation_keywords": {
+
+"positive": "Photorealistic, Mirror selfie, Bedroom interior, Kneeling pose, Soft daylight, Window blinds, White bedding, High detail texture, 8k, iPhone photography",
+
+"aspect_ratio":"5:6"
+
+"negative": "Distorted hands, extra fingers, blurry, oversaturated, cartoon, wrong anatomy"
+
+}
+
+}

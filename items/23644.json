@@ -1,0 +1,14 @@
+{
+  "id": "23644",
+  "title": "哥特萝莉女孩动漫封面",
+  "category": "动漫二次元",
+  "subcategory": "可爱动漫",
+  "width": 1200,
+  "height": 1200,
+  "prompt": "{argument name=\"subject\" default=\"一个活泼的哥特萝莉女孩\"}",
+  "image": "images/23644.jpg",
+  "thumb": "images/thumbs/23644.webp",
+  "likes": 39,
+  "person": false,
+  "seq": 3246
+}

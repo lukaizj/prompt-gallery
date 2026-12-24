@@ -1,0 +1,17 @@
+{
+  "id": "32114",
+  "title": "校园蓝裙自拍，自然手机镜头",
+  "category": "人像写真",
+  "subcategory": "纯人物摄影",
+  "width": 1122,
+  "height": 1402,
+  "prompt": "young Japanese girl with long black hair tied in a low ponytail, soft wispy bangs, fair skin, natural glossy lips, and subtle everyday makeup. Wearing a light blue short-sleeve school blouse with a gray plaid tie and matching plaid skirt, taking a casual selfie with one arm extended toward the phone camera. Head slightly tilted, relaxed expression, looking naturally into the lens. Cozy indoor room with warm ambient lighting and a simple neutral background. Captured as an authentic handheld smartphone selfie, natural phone-camera perspective, slight wide-angle distortion from the front camera, realistic skin texture, true-to-life colors, soft mobile HDR processing, unedited everyday snapshot, authentic iPhone camera quality, natural indoor lighting, candid social-media aesthetic, no professional posing, no studio lighting, no cinematic color grading, photorealistic, high-quality mobile photography.\",\n\"style\": \"Natural Smartphone Selfie\",\n\"aspect_ratio\": \"4:5\",\n\"camera\": \"Handheld smartphone front camera\",\n\"lighting\": \"Warm indoor ambient lighting\",\n\"quality\": \"Photorealistic, high detail, authentic mobile camera look\",\n\"mood\": \"Casual, natural, youthful, everyday\",\n\"negative_prompt\": \"DSLR look, studio lighting, cinematic grading, beauty filter, anime, cartoon, CGI, illustration, plastic skin, overprocessed HDR, unrealistic colors, heavy bokeh, watermark, logo, text, blur, low quality\"",
+  "image": "images/32114.jpg",
+  "thumb": "images/thumbs/32114.webp",
+  "likes": 57,
+  "person": false,
+  "seq": 1650,
+  "extraImages": [
+    "images/extra/32114-1.jpg"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "id": "15955",
+  "title": "眼镜女温柔写真集",
+  "category": "动漫二次元",
+  "subcategory": "动漫",
+  "width": 675,
+  "height": 1199,
+  "prompt": "一张 {argument name=\"style\" default=\"写真集风格的肖像\"}，主角是 {argument name=\"character\" default=\"一位戴眼镜的温柔女性\"}",
+  "image": "images/15955.jpg",
+  "thumb": "images/thumbs/15955.webp",
+  "likes": 40,
+  "person": false,
+  "seq": 2819
+}

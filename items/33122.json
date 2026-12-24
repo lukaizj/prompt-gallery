@@ -1,0 +1,14 @@
+{
+  "id": "33122",
+  "title": "我的照片变奢华电影街头时尚海报",
+  "category": "人像写真",
+  "subcategory": "高端男性杂志",
+  "width": 1024,
+  "height": 1536,
+  "prompt": "Transform my photo into a high-end cinematic streetwear editorial poster. Keep my face, body, pose, outfit, and original background recognizable, but enhance everything into a luxury fashion campaign aesthetic. Add 4 realistic duplicate versions of me across the frame placed naturally like motion-captured walk sequences. Keep the main/front version largest, sharpest, and most detailed, while side clones are slightly faded or motion blurred. Use dramatic overhead lighting with a subtle glow, deep shadows, long floor shadows, cool-toned cinematic color grading, strong contrast, glossy highlights, and soft film grain. Make the outfit textures crisp and premium. Add bold oversized magazine-style typography in the top corner with one powerful word ''NATION'' . Include smaller minimal text such as collection year, slogan, barcode, or campaign details.",
+  "image": "images/33122.png",
+  "thumb": "images/thumbs/33122.webp",
+  "likes": 3,
+  "person": false,
+  "seq": 1737
+}

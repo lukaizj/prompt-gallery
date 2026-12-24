@@ -1,0 +1,14 @@
+{
+  "id": "25686",
+  "title": "古风仙子肖像，东亚佳人绘",
+  "category": "性感写真",
+  "subcategory": "不漏诱惑",
+  "width": 675,
+  "height": 1199,
+  "prompt": "生成一张 {argument name=\"composition\" default=\"9:16 竖屏\"}、高精度的中国古风奇幻风格精致女性肖像。主体为一名 {argument name=\"age\" default=\"20–28\"} 岁左右的年轻东亚女性。",
+  "image": "images/25686.jpg",
+  "thumb": "images/thumbs/25686.webp",
+  "likes": 57,
+  "person": false,
+  "seq": 5151
+}

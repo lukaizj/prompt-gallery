@@ -1,0 +1,2 @@
+美丽的年轻 {argument name="subject" default="东亚女性"}，
+留着 {argument name="hair style" default="长款波浪状深棕色头发"}。

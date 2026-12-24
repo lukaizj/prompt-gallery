@@ -1,0 +1,19 @@
+{
+  "id": "36961",
+  "title": "微观人像拼贴，鸟瞰视角",
+  "category": "海报设计",
+  "subcategory": "文字+人物海报",
+  "width": 1024,
+  "height": 1536,
+  "prompt": "Create a portrait of [person] constructed from thousands of tiny human figures seen from a bird's-eye aerial view. The miniature people are arranged at varying densities to form the subject's facial features, shadows, and contours — densely packed in dark areas like hair and deep shadows, sparsely scattered across lighter skin tones and the white background. Each tiny figure casts a small realistic shadow and wears distinct clothing visible up close. The overall portrait reads clearly from a distance while individual people remain distinguishable at full resolution. Photorealistic, hyperdetailed, soft warm lighting, white or off-white background.",
+  "image": "images/36961.jpg",
+  "thumb": "images/thumbs/36961.webp",
+  "likes": 69,
+  "person": false,
+  "seq": 5048,
+  "extraImages": [
+    "images/extra/36961-1.jpg",
+    "images/extra/36961-2.jpg",
+    "images/extra/36961-3.jpg"
+  ]
+}

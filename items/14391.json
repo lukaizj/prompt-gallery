@@ -1,0 +1,14 @@
+{
+  "id": "14391",
+  "title": "AI实验室海报布置场景",
+  "category": "海报设计",
+  "subcategory": "城市海报",
+  "width": 1199,
+  "height": 675,
+  "prompt": "在 {argument name=\"location\" default=\"sf\"} 的砖墙上制作一个海报布置场景，展示来自 {argument name=\"subject\" default=\"various AI labs\"} 的海报",
+  "image": "images/14391.jpg",
+  "thumb": "images/thumbs/14391.webp",
+  "likes": 26,
+  "person": false,
+  "seq": 4032
+}

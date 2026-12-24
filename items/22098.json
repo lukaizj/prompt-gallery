@@ -1,0 +1,14 @@
+{
+  "id": "22098",
+  "title": "2026时尚编辑人像，饮品互动展示",
+  "category": "人像写真",
+  "subcategory": "高端男性杂志",
+  "width": 675,
+  "height": 1199,
+  "prompt": "使用我输入的参考照片中的面部，不要改变主体面部特征，写实人像，极高角度，动态构图，{argument name=\"drink\" default=\"饮品 🧃/🧋/🥤\"}，服装：{argument name=\"outfit\" default=\"廓形 T 恤 + 宽松牛仔裤 + 复古运动鞋\"}，前景主体手臂 {argument name=\"gesture\" default=\"👊🏻/👋🏻/✌🏻/✋🏻/🫰🏻/🤏🏻/👌🏻/🖕🏻/🫰🏻\"}，2026 年时尚编辑风格，美学，使用白色记号笔的手写字，你可以看到左下角的品牌 Logo、服装图片、二维码和条形码。 --ar 9:16, -- 8K, --RAW",
+  "image": "images/22098.jpg",
+  "thumb": "images/thumbs/22098.webp",
+  "likes": 62,
+  "person": false,
+  "seq": 1029
+}

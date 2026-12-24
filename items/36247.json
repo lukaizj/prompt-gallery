@@ -1,0 +1,14 @@
+{
+  "id": "36247",
+  "title": "动漫少女镜自拍，游戏卧室，像素风格",
+  "category": "性感写真",
+  "subcategory": "媚眼诱惑",
+  "width": 1374,
+  "height": 2048,
+  "prompt": "Nano Banana Pro 3.0\n\nDo you like cosplay?\n\nPrompt: \n{\n  \"meta\": {\n    \"project\": \"Kawaii_Gamer_Public_Demo\",\n    \"target_engine\": \"Flux.1 [dev]\",\n    \"version\": \"4.2.0\",\n    \"created_at\": \"2025-12-16\"\n  },\n  \"engine_configuration\": {\n    \"model\": {\n      \"base\": \"flux1-dev.safetensors\",\n      \"quantization\": \"fp8\",\n      \"vae\": \"default\"\n    },\n    \"sampling\": {\n      \"sampler_name\": \"euler\",\n      \"scheduler\": \"simple\",\n      \"steps\": 28,\n      \"guidance_scale\": 2.5\n    },\n    \"dimensions\": {\n      \"width\": 1024,\n      \"height\": 1536,\n      \"aspect_ratio\": \"2:3\"\n    },\n    \"seed\": -1\n  },\n  \"prompt_construction\": {\n    \"narrative_layer\": {\n      \"style\": \"Gamer Cosplay Aesthetic\",\n      \"instruction\": \"Capture a mirror selfie.\",\n      \"subject_flow\": \"A pale young woman with black hair and cow ears taking a mirror selfie in a gamer bedroom.\"\n    },\n    \"texture_layer\": {\n      \"skin_physics\": \"pale skin, soft makeup\",\n      \"fabric_physics\": \"cow-print top, black skirt, white socks\",\n      \"environment_physics\": \"gaming setup, rgb lights\"\n    },\n    \"camera_physics\": {\n      \"lens_style\": \"Phone Camera\",\n      \"focus\": \"Focus on subject\",\n      \"settings\": \"Mixed Lighting, Auto Settings\"\n    },\n    \"color_grading\": {\n      \"white_balance\": \"Cool White\",\n      \"shadows\": \"Soft shadows\",\n      \"highlights\": \"RGB glow\"\n    }\n  },\n  \"final_prompt_string\": \"A mirror selfie photograph shot on Smartphone. A young woman with pale porcelain skin and long black hair with bangs wearing cute cow ears. She sits on a bed wearing a cow-print crop top, a black skirt, and white thigh-high socks. She holds a purple phone case. Background of gaming setup with pink chair, PC with RGB lights (blue/purple), and shelves. Mixed natural window light and neon RGB glow. Kawaii gamer aesthetic.\",\n  \"negative_prompt_string\": \"\",\n  \"note_on_negative\": \"Flux ignores explicit negative prompts.\",\n  \"post_processing\": {\n    \"upscale\": {\n      \"enabled\": true,\n      \"method\": \"Latent\",\n      \"strength\": 0.5\n    },\n    \"face_restoration\": {\n      \"enabled\": false\n    }\n  }\n}\n#AIart #AIgirl #egirl #kawaii",
+  "image": "images/36247.jpg",
+  "thumb": "images/thumbs/36247.webp",
+  "likes": 0,
+  "person": false,
+  "seq": 5632
+}

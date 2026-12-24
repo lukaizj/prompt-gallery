@@ -1,0 +1,14 @@
+{
+  "id": "25947",
+  "title": "小提琴女演奏者插画，极简深靛蓝弧线图",
+  "category": "插画艺术",
+  "subcategory": "极简女生插画",
+  "width": 960,
+  "height": 1200,
+  "prompt": "主体：一位成年东亚女性演奏小提琴的插画。\n主体氛围：{argument name=\"vibe\" default=\"优雅、灵动、空灵、精致\"}\n应用：极简主义角色插画\n主色调：{argument name=\"main colors\" default=\"深靛蓝、冷白色、紫罗兰色\"}\n点缀色：{argument name=\"accent color\" default=\"金色\"}\n几何元素强度：极弱\n几何元素类型：弧线\n宽高比：4:5",
+  "image": "images/25947.jpg",
+  "thumb": "images/thumbs/25947.webp",
+  "likes": 80,
+  "person": false,
+  "seq": 6757
+}

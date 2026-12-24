@@ -1,0 +1,14 @@
+{
+  "id": "18151",
+  "title": "日式白线绘图，简约办公场景，淡雅水彩渲染",
+  "category": "插画艺术",
+  "subcategory": "极简女生插画",
+  "width": 1200,
+  "height": 1200,
+  "prompt": "Using the provided reference image as the base, regenerate the same composition, pose, outfit, hair placement, and office setting, but transform it into a delicate Japanese-inspired white-line drawing with light pale watercolor washes. Keep the face anonymized with the same plain square mask. Use very fine graphite/ink contour lines, minimal shading, airy negative space, soft off-white paper texture, and restrained muted color only on key areas such as the navy dress, white blouse, skin, and hair. Simplify the background into faint line art while retaining the desk, monitor, window-side office feeling, and lamp silhouette. Overall style: {argument name=\"art style\" default=\"white-line drawing with light pale watercolor\"}; color mood: {argument name=\"color mood\" default=\"soft muted blue-gray and warm ivory\"}; background detail level: {argument name=\"background detail level\" default=\"minimal faint office line art\"}.",
+  "image": "images/18151.jpg",
+  "thumb": "images/thumbs/18151.webp",
+  "likes": 38,
+  "person": false,
+  "seq": 6581
+}

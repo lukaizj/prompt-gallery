@@ -1,0 +1,14 @@
+{
+  "id": "21042",
+  "title": "斐波那契构图饮品海报，奢华角色爆炸表现",
+  "category": "海报设计",
+  "subcategory": "饮料甜品海报",
+  "width": 800,
+  "height": 1200,
+  "prompt": "为 {argument name=\"beverage name\" default=\"mountain dew\"} 饮品生成一张令人惊叹的奢华海报，需运用专业的斐波那契数列构图法（无需显示线条），并采用完美的角色与爆炸表现手法。请使用专业平面设计师常用的字体，发挥创意，打造一件独一无二的杰作。",
+  "image": "images/21042.jpg",
+  "thumb": "images/thumbs/21042.webp",
+  "likes": 32,
+  "person": false,
+  "seq": 4276
+}

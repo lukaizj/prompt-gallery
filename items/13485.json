@@ -1,0 +1,14 @@
+{
+  "id": "13485",
+  "title": "抖音美女直播界面",
+  "category": "其他",
+  "subcategory": "直播画面",
+  "width": 675,
+  "height": 1199,
+  "prompt": "生成一个抖音直播界面，展示一位 {argument name=\"subject\" default=\"美女\"} 正在进行 {argument name=\"activity\" default=\"直播\"}",
+  "image": "images/13485.jpg",
+  "thumb": "images/thumbs/13485.webp",
+  "likes": 30,
+  "person": false,
+  "seq": 6937
+}

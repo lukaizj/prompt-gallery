@@ -1,0 +1,14 @@
+{
+  "id": "13723",
+  "title": "女性仿生人角色变太空战斗载具设计图，韩语",
+  "category": "动漫二次元",
+  "subcategory": "角色板or三视图",
+  "width": 1147,
+  "height": 1200,
+  "prompt": "一份关于 {argument name=\"gender\" default=\"女性\"} {argument name=\"character type\" default=\"仿生人\"} 角色的角色设计图，该角色可变身为流线型 {argument name=\"vehicle type\" default=\"太空战斗载具\"}。语言为韩语。",
+  "image": "images/13723.jpg",
+  "thumb": "images/thumbs/13723.webp",
+  "likes": 47,
+  "person": false,
+  "seq": 2702
+}

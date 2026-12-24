@@ -1,0 +1,59 @@
+{
+  "type": "image_prompt",
+  "aspect_ratio": "4:5",
+  "style": [
+    "ultra realistic luxury beach lifestyle photography",
+    "authentic vacation content",
+    "natural smartphone photography",
+    "premium influencer aesthetic",
+    "photorealistic 8K",
+    "everything in sharp focus"
+  ],
+  "subject": {
+    "identity": "Sydney Sweeney",
+    "appearance": {
+      "body": "petite feminine proportions, soft natural curves, toned physique",
+      "skin": "fair warm skin, visible pores, subtle freckles, sun-kissed complexion, very shiny and sweaty skin with realistic highlights",
+      "hair": "long golden blonde beach waves, face-framing layers, natural movement, sunlit highlights",
+      "face": "bright blue eyes, soft glam makeup, defined lashes, warm blush, glossy nude-pink lips, direct eye contact, relaxed confident expression"
+    },
+    "nails": {
+      "hands": "glossy white manicure",
+      "feet": "glossy white pedicure"
+    }
+  },
+  "wardrobe": {
+    "swimsuit": "luxury black one-piece swimsuit, deep V neckline, twisted knot bust detail, large midriff cutout with visible navel, high-cut silhouette"
+  },
+  "pose": {
+    "position": "lying on soft white sand near shoreline",
+    "body": "resting on side, one arm supporting head, other hand on thigh, legs extended elegantly",
+    "expression": "soft gaze, relaxed confidence"
+  },
+  "environment": {
+    "location": "secluded tropical beach at midday",
+    "background": "crystal-clear turquoise ocean, transparent shallow water, empty beach, blue sky, distant coastline, no people"
+  },
+  "lighting": {
+    "source": "bright natural midday sunlight",
+    "effects": "clean daylight, sparkling water reflections, realistic shadows, warm tropical atmosphere"
+  },
+  "camera": {
+    "device": "iPhone 17 Pro",
+    "lens": "26mm",
+    "angle": "natural eye-level lifestyle perspective",
+    "framing": "full body visible, ocean behind subject",
+    "focus": "everything sharp",
+    "depth_of_field": "deep focus, no blur, no bokeh"
+  },
+  "color_grading": {
+    "style": "natural tropical colors, bright turquoise water, warm skin tones, luxury travel aesthetic"
+  },
+  "quality": {
+    "resolution": "8K",
+    "details": "photorealistic skin, individual hair strands, detailed sand texture, crystal-clear water, authentic lifestyle realism"
+  },
+  "negative_prompt": [
+    "anime", "cartoon", "CGI", "plastic skin", "beauty filter", "cinematic lighting", "background blur", "bokeh", "motion blur", "low resolution", "watermark", "text", "crowded beach", "other people"
+  ]
+}

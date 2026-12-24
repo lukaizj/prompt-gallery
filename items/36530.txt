@@ -1,0 +1,96 @@
+Gemini Nano Banana Ai 
+
+Prompt:
+
+{
+  "prompt_type": "ultra_detailed_photorealistic_editorial_portrait",
+  "style": {
+    "primary_style": "high-end boudoir fashion photography",
+    "aesthetic": "minimalist, soft luxury, natural sensuality",
+    "mood": "confident, intimate, calm, subtly seductive",
+    "inspiration": "luxury lifestyle magazine editorial",
+    "finish": "clean, bright, soft matte tones"
+  },
+  "subject": {
+    "gender": "female",
+    "age_range": "mid-20s",
+    "ethnicity": "South Asian",
+    "body_type": "curvy, natural proportions",
+    "skin_tone": "warm medium complexion",
+    "facial_features": {
+      "eyes": "deep brown, softly defined with natural eye makeup",
+      "eyebrows": "well-shaped and full",
+      "lips": "natural pink nude tone, soft matte finish",
+      "expression": "calm, confident, slightly parted lips, direct gaze toward camera"
+    },
+    "hair": {
+      "color": "dark brown",
+      "length": "long",
+      "style": "loose, voluminous waves flowing over shoulders",
+      "texture": "smooth with natural shine"
+    }
+  },
+  "pose_and_composition": {
+    "pose": "reclining comfortably on a white couch with one arm resting along the armrest and the other relaxed at her side",
+    "leg_position": "one leg crossed naturally over the other, creating elegant body lines",
+    "camera_angle": "eye-level slightly below chin for subtle dominance effect",
+    "framing": "medium full-body portrait",
+    "focus": "sharp focus on face and upper body with gentle falloff toward legs",
+    "depth_of_field": "moderate, background softly blurred"
+  },
+  "wardrobe": {
+    "main_garment": "plush white bathrobe",
+    "fabric_texture": "soft terry cloth, thick and cozy",
+    "fit": "loosely draped and slightly open at the front",
+    "styling": "natural, effortless, relaxed luxury aesthetic"
+  },
+  "environment": {
+    "location": "minimalist white interior room",
+    "furniture": "white modern sofa with plush cushions",
+    "background": "clean white wall with subtle panel detailing",
+    "color_palette": "white, cream, warm skin tones"
+  },
+  "lighting": {
+    "type": "natural daylight",
+    "source": "soft window light coming from the side",
+    "quality": "diffused, gentle highlights, smooth shadows",
+    "effect_on_skin": "soft glow with natural highlights and realistic texture",
+    "shadow_style": "subtle contouring along collarbones and legs"
+  },
+  "camera_settings": {
+    "camera_type": "full-frame DSLR",
+    "lens": "85mm prime lens",
+    "aperture": "f/2.0",
+    "shutter_speed": "1/200",
+    "iso": "100",
+    "resolution": "8k ultra high resolution",
+    "detail_level": "extremely sharp, high dynamic range"
+  },
+  "render_quality_tags": [
+    "masterpiece",
+    "best quality",
+    "ultra realistic",
+    "high detail skin texture",
+    "soft natural shadows",
+    "professional color grading",
+    "clean whites",
+    "luxury editorial aesthetic"
+  ],
+  "post_processing": {
+    "skin_retouching": "minimal, natural texture preserved",
+    "color_grading": "warm highlights, neutral whites, soft contrast",
+    "clarity": "moderate clarity with smooth tonal transitions",
+    "grain": "very subtle fine film grain"
+  },
+  "negative_prompt": [
+    "overexposed highlights",
+    "harsh shadows",
+    "overly airbrushed skin",
+    "distorted anatomy",
+    "extra limbs",
+    "low resolution",
+    "blurry face",
+    "oversaturated colors",
+    "unrealistic proportions"
+  ]
+}

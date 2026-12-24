@@ -1,0 +1,193 @@
+Everyone is their own superhero
+
+{
+
+"subject": {
+
+"description": "A real young adult standing outdoors in daylight, partially overwritten by a comic-book superhero from another dimension: a Spider-Man-like masked head with glowing eyes and a navy suit chest overlay, fused seamlessly onto a real gray hoodie body.",
+
+"age": "young adult",
+
+"expression": {
+
+"eyes": {
+
+"look": "large glowing mask eyes",
+
+"energy": "intense, alert",
+
+"direction": "toward camera"
+
+},
+
+"mouth": {
+
+"position": "not visible (masked)",
+
+"energy": "neutral"
+
+},
+
+"overall": "mysterious, heroic, identity-shift vibe"
+
+},
+
+"face": {
+
+"preserve_original": true,
+
+"makeup": "none, face is covered by a superhero mask overlay"
+
+},
+
+"hair": {
+
+"color": "not visible",
+
+"style": "not visible",
+
+"effect": "fully covered / cropped out by the mask overlay"
+
+},
+
+"body": {
+
+"frame": "average build",
+
+"waist": "not emphasized",
+
+"chest": "partially covered by a navy suit overlay with a red spider emblem",
+
+"legs": "not visible or cropped",
+
+"skin": {
+
+"visible_areas": "none",
+
+"tone": "not visible",
+
+"texture": "not visible",
+
+"lighting_effect": "daylight on the real clothing, neon-like glow on the superhero eyes"
+
+}
+
+},
+
+"pose": {
+
+"position": "standing, torso facing forward",
+
+"base": "relaxed stance, arms resting down",
+
+"overall": "casual real-life posture contrasted with a heroic masked presence"
+
+},
+
+"clothing": {
+
+"top": {
+
+"type": "gray pullover hoodie",
+
+"color": "medium gray with darker side panels",
+
+"details": "drawstrings hanging down
+
+"effect": "real fabric texture, slightly wrinkled; superhero suit overlay slices across the upper torso"
+
+},
+
+"bottom": {
+
+"type": "not visible",
+
+"color": "not visible",
+
+"details": "cropped out"
+
+}
+
+}
+
+},
+
+"accessories": {},
+
+"photography": {
+
+"camera_style": "high-contrast social media poster composite (real photo + comic overlay), crisp edges, clean design",
+
+"angle": "eye-level, straight-on character framing",
+
+"shot_type": "mid-shot / waist-up feel (upper body dominant), centered subject",
+
+"aspect_ratio": "9:16 vertical",
+
+"texture": "sharp digital composite, smooth white negative space, comic-style jagged cutout edges",
+
+"lighting": "daylight for the real scene; cool night city lighting inside the portal; neon glow on mask eyes",
+
+"depth_of_field": "moderate, background readable but not the main focus"
+
+},
+
+"background": {
+
+"setting": "minimal white/very light backdrop with bold title text; a jagged triangular portal reveals a night city skyline; outside the portal is a daytime roadside scene",
+
+"wall_color": "clean off-white / very light gray",
+
+"elements": [
+
+"big stylized title text at the top: 'ANOTHER DIMENSION' in black and red brush lettering",
+
+"a large diagonal jagged triangular cutout/portal with red outline accents",
+
+"inside the portal: dark blue city skyline at night with lit windows",
+
+"outside the portal (lower area): highway guardrail, road shoulder, distant trees under pale sky",
+
+],
+
+"atmosphere": "multiverse collision, reality interrupted by comic energy",
+
+"lighting": "bright neutral around the title area; dramatic darker blue tones within the portal"
+
+},
+
+"the_vibe": {
+
+"energy": "punchy, graphic, dimensional rupture",
+
+"mood": "heroic yet uncanny, like your ordinary day got rewritten",
+
+"aesthetic": "modern comic-poster mashup, clean negative space + sharp jagged framing",
+
+"authenticity": "real-life street photo base with an intentional, designed superhero takeover",
+
+"intimacy": "the subject feels close and personal, like a social post, but mythic at the same time",
+
+"story": "a person caught mid-transition—half in daylight reality, half in a neon city dimension, identity snapping into a hero form",
+
+"caption_energy": "short, bold, multiverse tagline energy"
+
+},
+
+"constraints": {
+
+"must_keep": [
+
+"jagged triangular portal shape with red edge accents",
+
+"overlap/fusion of real person and superhero mask/suit overlay",
+
+"glowing large mask eyes as the focal point",
+
+"night city skyline inside the portal and daylight roadside outside",
+
+"top title text exactly: 'ANOTHER DIMENSION'",
+
+"clean white negative space dominating the upper background",
+
+],

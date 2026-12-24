@@ -1,0 +1,14 @@
+{
+  "id": "19669",
+  "title": "角色设定集：自然头身比7.5-8.0",
+  "category": "动漫二次元",
+  "subcategory": "角色板or三视图",
+  "width": 1200,
+  "height": 900,
+  "prompt": "仅为该角色创建一份角色设定集。使角色的外观保持自然，头身比为 {argument name=\"head to body ratio\" default=\"7.5-8.0\"}。",
+  "image": "images/19669.jpg",
+  "thumb": "images/thumbs/19669.webp",
+  "likes": 49,
+  "person": false,
+  "seq": 3018
+}

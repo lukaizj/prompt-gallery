@@ -1,0 +1,14 @@
+{
+  "id": "23997",
+  "title": "Jiel街头市场焦点草图",
+  "category": "插画艺术",
+  "subcategory": "油画or水彩",
+  "width": 1199,
+  "height": 675,
+  "prompt": "创建一个 16:9 的电影感环境及人群场景，以 {argument name=\"character name\" default=\"Jiel\"}（一名年轻窃贼）作为清晰的焦点角色，置身于拥挤且繁华的街头市场中。\n\n风格：{argument name=\"style\" default=\"粗略草图\"}",
+  "image": "images/23997.jpg",
+  "thumb": "images/thumbs/23997.webp",
+  "likes": 47,
+  "person": false,
+  "seq": 6731
+}

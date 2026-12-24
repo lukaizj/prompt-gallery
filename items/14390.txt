@@ -1,0 +1,1 @@
+创作一张 {argument name="genre" default="科幻"} 电影海报

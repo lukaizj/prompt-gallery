@@ -1,0 +1,14 @@
+{
+  "id": "20237",
+  "title": "我的OC卷帘门涂鸦艺术",
+  "category": "动漫二次元",
+  "subcategory": "可爱动漫",
+  "width": 960,
+  "height": 1200,
+  "prompt": "将 {argument name=\"character\" default=\"我的 OC\"} 转化为 \"{argument name=\"art\" default=\"仅在闭店后显现的卷帘门涂鸦艺术\"}。\"",
+  "image": "images/20237.jpg",
+  "thumb": "images/thumbs/20237.webp",
+  "likes": 44,
+  "person": false,
+  "seq": 3057
+}

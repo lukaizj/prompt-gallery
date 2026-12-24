@@ -1,0 +1,14 @@
+{
+  "id": "19665",
+  "title": "70年代国家杂志封面，复古建筑风格",
+  "category": "海报设计",
+  "subcategory": "城市海报",
+  "width": 800,
+  "height": 1200,
+  "prompt": "复古 {argument name=\"magazine name\" default=\"[杂志名称]\"} 封面，20 世纪 70 年代 {argument name=\"country\" default=\"[国家]\"} 设计风格。主图：{argument name=\"architecture\" default=\"[建筑]\"}。柯达克罗姆 64 胶片颗粒感，暖色调。刊头采用粗体压缩衬线字体。标题及副标题叠加在下三分之一处。光面纸质感，带有折角效果。比例 2:3。",
+  "image": "images/19665.jpg",
+  "thumb": "images/thumbs/19665.webp",
+  "likes": 53,
+  "person": false,
+  "seq": 4218
+}

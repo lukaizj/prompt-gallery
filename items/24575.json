@@ -1,0 +1,14 @@
+{
+  "id": "24575",
+  "title": "未来科技对比图，流线设计海报",
+  "category": "海报设计",
+  "subcategory": "9宫格",
+  "width": 1200,
+  "height": 800,
+  "prompt": "此提示词可生成高度风格化、极简主义的 {argument name=\"subject\" default=\"未来感主题\"} 表现形式，侧重于强烈的对比和流线型设计。整体风格强调简洁性与震撼的视觉冲击力\n{argument name=\"color palette\" default=\"可自定义调色板\"}。\n高冲击力视觉效果。\n概念艺术\n书籍与电影封面\n品牌宣传物料",
+  "image": "images/24575.jpg",
+  "thumb": "images/thumbs/24575.webp",
+  "likes": 29,
+  "person": false,
+  "seq": 4439
+}

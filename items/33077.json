@@ -1,0 +1,14 @@
+{
+  "id": "33077",
+  "title": "《零境之域杂志封面，官方艺术风格动漫插画》",
+  "category": "动漫二次元",
+  "subcategory": "动漫个人海报",
+  "width": 1024,
+  "height": 1536,
+  "prompt": "Vertical magazine cover in exact Zenless Zone Zero official art style, highly detailed anime illustration, vibrant colors, glossy rendering, professional character design, dynamic composition, masterpiece, best quality, ultra detailed.\r\n\r\nCentral character is [CHARACTER_NAME]: [Detailed visual description of the character, including age, overall appearance, hair, eyes, expression, body type, and aura]. She stands in a confident full-body dynamic pose that fits her personality, striking a dynamic and charismatic pose. Strong, elegant, and charismatic presence.\r\n\r\nOutfit: [Stylized high-fashion magazine version of her signature outfit, for example: tight white sleeveless crop top with black suspenders, black short pleated mini skirt, black gloves, black heeled boots. Maintain strong character recognition while elevating the fashion sense].\r\n\r\nBackground: clean light gray with subtle geometric patterns, strong diagonal shadow cast to the lower right.\r\n\r\nMagazine cover layout with precise text placement (keep exactly as is):\r\n- Top left red stylized logo\r\n- Large semi-transparent bold red title behind the character\r\n- Top right Promptsref branding\r\n- Left gold star badge\r\n- Left elegant text box with large gold [CHARACTER_NAME] in serif font + Vietnamese interview text below + “INTERVIEW” label\r\n- Right side “2026 Year.”\r\n- Bottom right red/white welcome box “WELCOME TO NEW ERIDU” + Vietnamese text\r\n- Bottom left barcode + “ASTRA” text\r\n- Bottom black bar\r\n\r\nExact same composition, lighting, shadow, and typography style as a professional Zenless Zone Zero magazine cover. Sharp focus, cinematic lighting, 8k.\r\n\r\nThe character is Tifa Lockhart",
+  "image": "images/33077.png",
+  "thumb": "images/thumbs/33077.webp",
+  "likes": 3,
+  "person": false,
+  "seq": 3707
+}

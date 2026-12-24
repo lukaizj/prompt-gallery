@@ -1,0 +1,17 @@
+{
+  "id": "37153",
+  "title": "复古照片修复与色彩还原",
+  "category": "随手拍",
+  "subcategory": "随手拍",
+  "width": 960,
+  "height": 1200,
+  "prompt": "Restore and enhance an old damaged photo. Remove scratches, stains, and noise. Reconstruct faded or torn areas while preserving original details. Slightly sharpen the image for better clarity, but keep it realistic. Apply natural and era-appropriate colors to skin, hair, and clothing. Use a soft, balanced background color without being too striking. The final result should look like an old photo that has been realistically restored and colorized, while respecting its original appearance.",
+  "image": "images/37153.jpg",
+  "thumb": "images/thumbs/37153.webp",
+  "likes": 36,
+  "person": false,
+  "seq": 6467,
+  "extraImages": [
+    "images/extra/37153-1.jpg"
+  ]
+}

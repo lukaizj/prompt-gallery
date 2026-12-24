@@ -1,0 +1,19 @@
+{
+  "id": "36012",
+  "title": "四季流转数字插画，无缝融合",
+  "category": "海报设计",
+  "subcategory": "文字+人物海报",
+  "width": 2400,
+  "height": 1792,
+  "prompt": "🍌 nano banana prompt\n\nCreate a mesmerizing passage of time with this prompt, seamlessly blending all four seasons—from Winter’s snow to Autumn’s gold—into a single, unified masterpiece. ❄️🌸☀️🍁\n\n---- Prompt ----\n\nHyper-realistic digital illustration of {Scene}, presented as a single continuous composition showcasing the cycle of seasons. The scene flows seamlessly from left to right in a natural progression: Winter, Spring, Summer, and Autumn.\n\nThe left side features cold snowy winter elements, gradually thawing into the fresh green buds and blooms of spring, then morphing into the lush vibrant vegetation and bright sunlight of summer, and finally transitioning into the golden, orange, and red hues of autumn on the far right.\n\nThere are no visible dividing lines between seasons; the weather, lighting, and vegetation blend smoothly to create a unified and harmonious panorama. Rich in detail, symbolic of the passage of time, cinematic lighting, 8k resolution, highly detailed textures. --ar 4:3\n\n----\n\nScene：the historic Shanghai Bund waterfront looking across the Huangpu River to the futuristic Lujiazui district",
+  "image": "images/36012.jpg",
+  "thumb": "images/thumbs/36012.webp",
+  "likes": 0,
+  "person": false,
+  "seq": 4989,
+  "extraImages": [
+    "images/extra/36012-1.jpg",
+    "images/extra/36012-2.jpg",
+    "images/extra/36012-3.jpg"
+  ]
+}

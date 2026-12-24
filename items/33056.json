@@ -1,0 +1,14 @@
+{
+  "id": "33056",
+  "title": "现代主义网格设计",
+  "category": "建筑空间",
+  "subcategory": "建筑or空间",
+  "width": 1024,
+  "height": 1536,
+  "prompt": "Design Style:\nName: \"Neo Mondrian\"\n\nConcept: >\nモンドリアンとデ・ステイル運動から\nインスピレーションを得た\nモダニストプレゼンテーションデザイン。\n\n太いブラックグリッド、\n幾何学図形、\n原色アクセントを用いて\n情報を構造的に整理する。\n\nアート、教育、\n戦略資料、研究発表、\nデザイン提案書、\nAI・テクノロジー資料に適する。\n\nCanvas:\nRatio: \"16:9\"\n\nMood:\n- Modernist\n- Structured\n- Rational\n- Geometric\n- Academic\n- Bold\n- Minimal\n- Editorial\n\nColor Palette:\n\nBackground:\nPrimary: \"#ECECEC\"\n\nText:\nPrimary: \"#111111\"\n\nAccent:\nRed: \"#E53935\"\nBlue: \"#1565C0\"\nYellow: \"#F4C20D\"\n\nLines:\nBlack: \"#000000\"\n\nTypography:\n\nHeadings:\nStyle: Condensed Sans\nWeight: 800\n\nBody:\nStyle: Geometric Sans\nWeight: 400\n\nLayout:\n\nStructure:\n- Strong grid system\n- Modular composition\n- Rectangular content zones\n- Asymmetrical balance\n\nGrid:\n\nStroke:\nThickness: Heavy\n\nBehavior:\n- Visible framework\n- Structural element\n- Content alignment guide\n\nIllustration:\n\nStyle:\nMinimal Line Art\n\nSubjects:\n- Classical sculptures\n- Architecture\n- Abstract objects\n- Educational diagrams\n- Icons\n\nRendering:\nMonoline\nBlack outline only\n\nComponents:\n\nCover:\n- Large title block\n- Mondrian composition\n\nSection Divider:\n- Large section number\n- Color block emphasis\n\nContent:\n- Grid aligned cards\n- Diagram based layouts\n- Structured comparison blocks\n\nConclusion:\n- Strong geometric closure\n\nShapes:\n\nAllowed:\n- Rectangle\n- Square\n- Circle\n\nForbidden:\n- Organic shapes\n- Gradients\n- Soft shadows\n\nEffects:\n\nShadows:\nNone\n\nGradients:\nNone\n\nTexture:\nNone\n\nRules:\n- Use only primary colors\n- Maintain strict grid alignment\n- Use thick black dividers\n- Favor geometry over decoration\n- Prioritize structure and clarity\n- Keep illustrations simple\n- Avoid visual noise\n- Create architectural balance",
+  "image": "images/33056.png",
+  "thumb": "images/thumbs/33056.webp",
+  "likes": 3,
+  "person": false,
+  "seq": 7511
+}

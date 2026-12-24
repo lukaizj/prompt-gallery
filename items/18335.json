@@ -1,0 +1,14 @@
+{
+  "id": "18335",
+  "title": "ALLURE杂志封面：红裙美少女，手捧玫瑰",
+  "category": "人像写真",
+  "subcategory": "高端女性杂志",
+  "width": 743,
+  "height": 1200,
+  "prompt": "{\n  \"style\": \"高端时尚编辑风格，奢华杂志封面\",\n  \"subject\": {\n    \"type\": \"年轻美国女性\",\n    \"appearance\": {\n      \"hair\": \"{argument name=\"hair\" default=\"黑色长发，柔和波浪卷\"}\",\n      \"skin\": \"光滑、透亮，自然光泽\",\n      \"expression\": \"俏皮嘟嘴，视线微侧\",\n      \"makeup\": \"极简精致妆容，水光感唇妆，淡雅腮红\"\n    },\n    \"outfit\": \"{argument name=\"outfit\" default=\"红色缎面露肩短款上衣，搭配同色系高腰裙\"}\",\n    \"accessories\": \"小型金色圆环耳饰，精致项链配红色心形吊坠\"\n  },\n  \"composition\": {\n    \"framing\": \"半身肖像，居中构图\",\n    \"pose\": \"站姿，双手持物\",\n    \"left_hand\": \"贴有“Cherry Sparkling Soda”标签的红色液体玻璃瓶\",\n    \"right_hand\": \"用牛皮纸和丝带包裹的鲜红玫瑰花束\",\n    \"background\": \"干净的白色摄影棚背景\",\n    \"layout\": \"杂志封面排版，留有充足的负空间用于文字排版\"\n  },\n  \"typography\": {\n    \"masthead\": \"{argument name=\"magazine name\" default=\"ALLURE\"}\",\n    \"masthead_style\": \"大型衬线字体，粗体，红色，顶部居中\",\n    \"subtext\": [\n      \"时尚与生活方式杂志\",\n      \"2024 年夏季刊\"\n    ],\n    \"cover_lines\": [\n      \"全新视角\",\n      \"美好即将来临\",\n      \"自信是你最好的配饰\",\n      \"甜蜜时光\",\n      \"100% 好心情\"\n    ],\n    \"style\": \"简洁的编辑排版，所有文字均为红色，现代时尚杂志布局\"\n  },\n  \"lighting\": {\n    \"type\": \"摄影棚灯光\",\n    \"quality\": \"柔和漫射光\",\n    \"direction\": \"正面补光，带有轻微侧面高光\",\n    \"effect\": \"均匀的肤色，细腻的阴影，丝滑面料的高光质感\"\n  },\n  \"color_palette\": {\n    \"primary\": [\"红色\", \"白色\"],\n    \"accents\": [\"金色\", \"绿色\"],\n    \"mood\": \"大胆、清新、自信、浪漫\"\n  },\n  \"details\": {\n    \"props\": \"带标签的玻璃瓶，写实的玫瑰花束\",\n    \"textures\": \"丝绸质感，玻璃反光，自然的皮肤细节\",\n    \"finish\": \"超写实，焦点清晰，高分辨率\"\n  },\n  \"camera\": {\n    \"type\": \"单反相机\",\n    \"lens\": \"85mm 人像镜头\",\n    \"aperture\": \"f/2.8\",\n    \"depth_of_field\": \"浅景深\",\n    \"focus\": \"面部与产品焦点清晰\"\n  },\n  \"aspect_ratio\": \"2:3\",\n  \"quality\": \"8k，超精细，专业编辑级质感\"\n}",
+  "image": "images/18335.jpg",
+  "thumb": "images/thumbs/18335.webp",
+  "likes": 44,
+  "person": false,
+  "seq": 934
+}

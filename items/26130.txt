@@ -1,0 +1,1 @@
+{argument name="outfit" default="黑色礼服"}, {argument name="weapon" default="长剑"}, {argument name="makeup" default="红唇"}, 蕾丝

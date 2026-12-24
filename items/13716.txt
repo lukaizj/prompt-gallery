@@ -1,0 +1,1 @@
+生成一张 {argument name="person" default="美女"} 在 {argument name="platform" default="抖音"} 上进行直播的移动端截图

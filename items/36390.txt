@@ -1,0 +1,29 @@
+Panoramic Character Concept Sheet: 17-Year-Old Japanese JK
+
+Create With Gemini Nano Banana Pro
+
+Prompt:
+
+{
+  "Objective": "Create a panoramic character concept decomposition sheet for a Japanese high school student. Center: Full-body illustration of female student in JK uniform. Surrounding: Layered clothing showing school uniform layers and casual wear, Expression sheet with cheerful smile, studious concentration, surprised excitement, and shy embarrassment, Texture zoom on uniform fabric and school accessories",
+  "FaceReference": {
+    "Mode": "Strict face preservation",
+    "Instruction": "Use uploaded reference image for exact facial features, bone structure, and proportions",
+    "Consistency": "Face must remain identical across all frames"
+  },
+  "CharacterDetails": {
+    "Subject": { "Type": "Japanese high school student", "Age": "17" },
+    "ClothingLayers": [
+      "School blazer with emblem",
+      "White button-down shirt",
+      "Pleated skirt",
+      "Casual underwear set",
+      "Loafers and socks"
+    ]
+  },
+  "RelatedItems": {
+    "Bag": "School satchel with textbooks, notebooks, pencil case, lunch box",
+    "SchoolTools": "Student ID card, club activity items, study materials",
+    "Personal": "Smartphone, headphones, cute accessories, manga, snacks"
+  }
+}

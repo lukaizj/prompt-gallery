@@ -1,0 +1,17 @@
+{
+  "id": "36070",
+  "title": "白衣黑猫，镜中自拍，简约卧室",
+  "category": "性感写真",
+  "subcategory": "大凶美女",
+  "width": 725,
+  "height": 1200,
+  "prompt": "White clothes, black cat 🐈‍⬛\n\nNano Banana Pro via Gemini:\n\n{\n\n\"subject\": {\n\n\"person\": \"A young Japanese woman with platinum blonde hair and a slim hourglass figure, sitting cross-legged on a white floor\",\n\n\"pose\": \"Mirror selfie, holding a smartphone, slight smile, relaxed posture\",\n\n\"clothing\": [\n\n\"White latex bodysuit\",\n\n\"White lace tights\"\n\n],\n\n\"animal\": \"A sleek black cat with green eyes sitting closely next to the woman\"\n\n},\n\n\"environment\": {\n\n\"setting\": \"Minimalist, bright white bedroom\",\n\n\"background_elements\": [\n\n\"White dresser\",\n\n\"White bed frame with white linens\",\n\n\"Sheer white curtains with soft natural light diffusing through\"\n\n],\n\n\"flooring\": \"Light-colored wood or white laminate floor planks\"\n\n},\n\n\"aesthetic_and_style\": {\n\n\"color_palette\": [\"Monochromatic white\", \"High-contrast black accent (cat)\"],\n\n\"lighting\": \"Soft, diffused natural daylight, bright and airy, minimal shadows\",\n\n\"composition\": \"Full-body mirror selfie, vertical orientation, centered subject\",\n\n\"mood\": \"Cozy, clean girl aesthetic, serene, minimalist, hygge\"\n\n},\n\n\"technical_details\": {\n\n\"camera_angle\": \"Eye-level mirror reflection\",\n\n\"focus\": \"Sharp focus on the subject and cat\",\n\n\"texture_details\": \"Visible glossy latex texture on the bodysuit, intricate lace patterns on the tights, smooth fur on the cat\"\n\n}\n\n}",
+  "image": "images/36070.jpg",
+  "thumb": "images/thumbs/36070.webp",
+  "likes": 0,
+  "person": false,
+  "seq": 5615,
+  "extraImages": [
+    "images/extra/36070-1.jpg"
+  ]
+}

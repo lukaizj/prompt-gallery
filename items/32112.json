@@ -1,0 +1,17 @@
+{
+  "id": "32112",
+  "title": "东亚美女侧颜微笑，卧室温馨光影",
+  "category": "随手拍",
+  "subcategory": "随手拍",
+  "width": 941,
+  "height": 1672,
+  "prompt": "Prompt\n{\n\"image_generation\": {\n\"subject\": {\n\"description\": \"beautiful young East Asian woman\",\n\"pose\": \"slightly leaning forward toward the camera\",\n\"expression\": \"soft smile with slightly parted lips\",\n\"gaze\": \"looking directly into the camera\"\n},\n\"appearance\": {\n\"hair\": {\n\"color\": \"dark brown\",\n\"style\": \"messy low bun with wispy bangs\",\n\"accessories\": [\n\"small white flower hair clip\"\n]\n},\n\"skin\": {\n\"tone\": \"fair porcelain skin\",\n\"texture\": \"smooth natural skin with subtle glow\"\n},\n\"makeup\": \"light Korean makeup, rosy cheeks, glossy pink lips, natural eyelashes\"\n},\n\"accessories\": {\n\"earrings\": \"pearl drop earrings\",\n\"neck_detail\": \"small white flower decoration at the collar\"\n},\n\"outfit\": {\n\"top\": \"gray knitted sleeveless high-neck sweater\",\n\"style\": \"minimal, feminine, cozy\"\n},\n\"environment\": {\n\"setting\": \"modern bedroom interior\",\n\"background\": \"soft beige walls, blurred furniture, warm ambient atmosphere\"\n},\n\"lighting\": {\n\"type\": \"warm indoor lighting\",\n\"effect\": \"soft highlights, gentle shadows, bright lamp glow behind the subject\"\n},\n\"camera\": {\n\"device\": \"smartphone camera\",\n\"angle\": \"slightly low-angle selfie perspective\",\n\"framing\": \"close-up portrait\",\n\"composition\": \"vertical 9:16\",\n\"depth_of_field\": \"soft background blur\"\n},\n\"style\": {\n\"genre\": \"candid mobile photography\",\n\"aesthetic\": \"natural smartphone snapshot\",\n\"quality\": \"ultra-realistic\",\n\"details\": \"realistic skin texture, authentic handheld photo look, unedited mobile image\"\n}\n}\n}\n\nCreate",
+  "image": "images/32112.jpg",
+  "thumb": "images/thumbs/32112.webp",
+  "likes": 48,
+  "person": false,
+  "seq": 6233,
+  "extraImages": [
+    "images/extra/32112-1.jpg"
+  ]
+}

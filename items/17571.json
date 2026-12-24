@@ -1,0 +1,14 @@
+{
+  "id": "17571",
+  "title": "女性自拍日常家居视角",
+  "category": "随手拍",
+  "subcategory": "随手拍",
+  "width": 960,
+  "height": 1200,
+  "prompt": "ChatGPT，如果你是 {argument name=\"gender\" default=\"woman\"}，请通过一张随机的 iPhone 自拍视角图片向我展示你的样子。",
+  "image": "images/17571.jpg",
+  "thumb": "images/thumbs/17571.webp",
+  "likes": 48,
+  "person": false,
+  "seq": 5959
+}

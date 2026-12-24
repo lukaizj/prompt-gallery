@@ -1,0 +1,14 @@
+{
+  "id": "15197",
+  "title": "阿贝多Cosplay快拍，叛逆手势直视镜头",
+  "category": "性感写真",
+  "subcategory": "媚眼诱惑",
+  "width": 675,
+  "height": 1199,
+  "prompt": "风格：一张 Instagram 快拍快照，主角为 {argument name=\"character\" default=\"阿贝多 Cosplay\"}\n- 内容：{argument name=\"pose\" default=\"蹲在地上直视镜头\"}，做出夸张的叛逆手势，翻着白眼，表情傲慢且不屑",
+  "image": "images/15197.jpg",
+  "thumb": "images/thumbs/15197.webp",
+  "likes": 31,
+  "person": false,
+  "seq": 5073
+}

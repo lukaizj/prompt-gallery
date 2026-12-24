@@ -1,0 +1,14 @@
+{
+  "id": "25648",
+  "title": "宋徽宗画风花鸟图",
+  "category": "插画艺术",
+  "subcategory": "中国古代",
+  "width": 900,
+  "height": 1200,
+  "prompt": "绘制一幅 {argument name=\"subject\" default=\"花鸟画中的鸟儿\"}，风格采用 {argument name=\"artist style\" default=\"宋徽宗《芙蓉锦鸡图》的画风\"}。",
+  "image": "images/25648.jpg",
+  "thumb": "images/thumbs/25648.webp",
+  "likes": 10,
+  "person": false,
+  "seq": 6750
+}
