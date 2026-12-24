@@ -109,3 +109,13 @@ node scripts/verify.js
 | **扫码入群（过期请加主理人微信备注 <code>开源</code> 拉群）** | **觉得省时，请作者喝杯冰美式** |
 
 </details>
+
+## Star History
+
+<a href="https://www.star-history.com/#lukaizj/prompt-gallery&Date">
+ <picture>
+   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=lukaizj/prompt-gallery&type=Date&theme=dark" />
+   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=lukaizj/prompt-gallery&type=Date" />
+   <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=lukaizj/prompt-gallery&type=Date" />
+ </picture>
+</a>
