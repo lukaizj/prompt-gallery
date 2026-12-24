@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/singularity-logo.svg" alt="奇点造物所 Prompt Gallery" width="420">
+  <img src="assets/singularity-logo.png" alt="奇点造物所 Prompt Gallery" width="300">
   <h1>Prompt Gallery</h1>
   <p>AI 图片与提示词合集 · 7,531 条</p>
   <p>
@@ -95,7 +95,8 @@ node scripts/build-site.js
 ```text
 prompt-gallery/
 ├── README.md
-├── assets/singularity-logo.svg   品牌标识
+├── assets/singularity-logo.png   品牌主标识
+├── assets/singularity-mark.png   品牌图形标识
 ├── docs/preview.webp             README 视觉预览
 ├── data/
 │   ├── works.json                7,531 条全量记录（含 prompt）
