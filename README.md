@@ -70,11 +70,29 @@ node scripts/verify.js
 
 项目用于学习、研究和灵感参考。仓库包含“性感写真”分类，使用前请确认场景适合。图片、提示词和元数据来自个人整理，使用或再发布前请自行核验相关权利。
 
-## 相关文件
+---
 
-- 全量数据：[data/works.json](data/works.json)
-- 分类数据：[data/categories.json](data/categories.json)
-- 作品目录：[data/index.md](data/index.md)
-- 品牌标识：[assets/singularity-logo.png](assets/singularity-logo.png)
+## 交流支持 (Contact)
 
-个人整理合集，仅供学习与研究使用。
+欢迎 [Issue](https://github.com/lukaizj/prompt-gallery/issues) / PR 或 [Star](https://github.com/lukaizj/prompt-gallery) 支持。
+
+<table>
+  <tr>
+    <th align="center" width="50%">公众号：奇点造物所</th>
+    <th align="center" width="50%">主理人微信（备注 <code>开源</code> 或 <code>交流</code>）</th>
+  </tr>
+  <tr>
+    <td align="center"><img src="assets/mp-qidian-card.png" width="260" alt="微信搜一搜：奇点造物所" /></td>
+    <td align="center"><img src="assets/wechat-card.png" width="260" alt="微信搜一搜：lukai391424" /></td>
+  </tr>
+</table>
+
+<details open>
+<summary><strong>微信交流群与赞赏支持</strong></summary>
+
+| AI 好用工具交流群 | 赞赏支持 |
+| :---: | :---: |
+| <img src="assets/wechat-group-1230.jpg" width="160" alt="奇点造物所 AI 好用工具交流群" style="border-radius: 8px;" /> | <img src="assets/sponsor.png" width="160" alt="微信赞赏支持" style="border-radius: 8px;" /> |
+| **扫码入群（过期请加主理人微信备注 <code>开源</code> 拉群）** | **觉得省时，请作者喝杯冰美式** |
+
+</details>
