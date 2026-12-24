@@ -37,16 +37,46 @@ const slim = works.map((w) => {
   }
   return o;
 });
-const prompts = {};
-for (const w of works) if (w.prompt) prompts[w.id] = w.prompt;
+const CAT_SLUG = {
+  '人像写真':'portrait', '动漫二次元':'anime', '海报设计':'poster', '性感写真':'sexy', '随手拍':'snapshot',
+  '插画艺术':'illustration', '其他':'other', '产品电商':'product', '车辆机械':'vehicle', '游戏':'game', '建筑空间':'architecture'
+};
+const SHARD_MAX = 800;
+const promptsDir = path.join(ROOT, 'site', 'prompts');
+fs.rmSync(promptsDir, { recursive: true, force: true });
+fs.mkdirSync(promptsDir, { recursive: true });
+const shards = [];
+for (const c of cats.categories) {
+  const items = works.filter((w) => w.category === c.name && w.prompt && w.prompt.trim());
+  const parts = Math.max(1, Math.ceil(items.length / SHARD_MAX));
+  for (let i = 0; i < parts; i++) {
+    const part = items.slice(i * SHARD_MAX, (i + 1) * SHARD_MAX);
+    const slug = parts > 1 ? CAT_SLUG[c.name] + '-' + (i + 1) : CAT_SLUG[c.name];
+    const map = {};
+    for (const w of part) map[w.id] = w.prompt;
+    fs.writeFileSync(path.join(promptsDir, slug + '.js'), 'Object.assign(window.PG_PROMPTS = window.PG_PROMPTS || {}, ' + JSON.stringify(map) + ');\n');
+    shards.push({ slug, cat: c.name, count: part.length });
+  }
+}
+const oldPrompts = path.join(ROOT, 'site', 'prompts.js');
+if (fs.existsSync(oldPrompts)) fs.unlinkSync(oldPrompts);
+
+// 按分类拆分的完整数据（方便只要某一类，比如 海报设计 / 产品电商）
+const byCatDir = path.join(ROOT, 'data', 'by-category');
+fs.rmSync(byCatDir, { recursive: true, force: true });
+fs.mkdirSync(byCatDir, { recursive: true });
+const catIndex = [];
+for (const c of cats.categories) {
+  const list = works.filter((w) => w.category === c.name);
+  const slug = CAT_SLUG[c.name];
+  fs.writeFileSync(path.join(byCatDir, slug + '.json'), JSON.stringify(list) + '\n');
+  catIndex.push({ name: c.name, slug, count: list.length, file: slug + '.json' });
+}
+fs.writeFileSync(path.join(byCatDir, 'index.json'), JSON.stringify(catIndex, null, 1) + '\n');
 
 fs.writeFileSync(
   path.join(ROOT, 'site', 'works.js'),
-  'window.PG_WORKS = ' + JSON.stringify(slim) + ';\nwindow.PG_CATEGORIES = ' + JSON.stringify(cats.categories) + ';\n'
-);
-fs.writeFileSync(
-  path.join(ROOT, 'site', 'prompts.js'),
-  'window.PG_PROMPTS = ' + JSON.stringify(prompts) + ';\n'
+  'window.PG_WORKS = ' + JSON.stringify(slim) + ';\nwindow.PG_CATEGORIES = ' + JSON.stringify(cats.categories) + ';\nwindow.PG_PROMPT_SHARDS = ' + JSON.stringify(shards) + ';\n'
 );
 
 let html = String.raw`<!doctype html>
@@ -453,8 +483,11 @@ var W = Array.isArray(window.PG_WORKS) ? window.PG_WORKS : [];
 var CATS = Array.isArray(window.PG_CATEGORIES) ? window.PG_CATEGORIES : [];
 var promptCache = new Map();
 var promptPromises = new Map();
-var promptIndexState = 'idle';
-var promptIndexLastTry = 0;
+var PROMPT_SHARDS = Array.isArray(window.PG_PROMPT_SHARDS) ? window.PG_PROMPT_SHARDS : [];
+var loadedShards = new Set();
+var failedShards = new Set();
+var promptQueue = [];
+var promptLoading = false;
 var PAGE_SIZE = 60;
 var SEXY_CATEGORY = '性感写真';
 var FACETS = __PG_FACETS__;
@@ -687,23 +720,57 @@ function legacyCopy(text){
 }
 function updateListNote(){
   if (!noteEl) return;
-  if (state.q.trim() && promptIndexState === 'loading') noteEl.textContent = '正在加载提示词索引…';
-  else if (state.q.trim() && promptIndexState === 'error') noteEl.textContent = '提示词索引加载失败，仅匹配标题/分类';
-  else noteEl.textContent = '按收录顺序 / BY SEQ';
+  if (!state.q.trim()) { noteEl.textContent = '按收录顺序 / BY SEQ'; return; }
+  if (promptLoading) { noteEl.textContent = '正在加载提示词索引…'; return; }
+  var needed = neededPromptShards();
+  for (var i = 0; i < needed.length; i++) if (failedShards.has(needed[i].slug)) { noteEl.textContent = '部分提示词索引加载失败，仅匹配已加载内容'; return; }
+  noteEl.textContent = '按收录顺序 / BY SEQ';
 }
-function loadPromptIndex(){
-  if (promptIndexState === 'loading' || promptIndexState === 'ready') return;
-  if (promptIndexState === 'error' && Date.now() - promptIndexLastTry < 8000) return;
-  promptIndexState = 'loading'; promptIndexLastTry = Date.now(); updateListNote();
-  var script = document.createElement('script');
-  script.src = 'prompts.js'; script.async = true;
-  script.onload = function(){
-    if (!window.PG_PROMPTS) { promptIndexState = 'error'; updateListNote(); return; }
-    promptIndexState = 'ready'; searchCache = new WeakMap(); updateListNote();
-    if (state.q.trim()) applyFilters();
-  };
-  script.onerror = function(){ promptIndexState = 'error'; updateListNote(); };
-  document.head.appendChild(script);
+function neededPromptShards(){
+  return PROMPT_SHARDS.filter(function(s){ return !state.cat || s.cat === state.cat; });
+}
+function loadShard(shard){
+  return new Promise(function(resolve, reject){
+    var script = document.createElement('script');
+    script.src = 'prompts/' + shard.slug + '.js';
+    script.async = true;
+    script.onload = function(){ resolve(); };
+    script.onerror = function(){ reject(new Error('shard ' + shard.slug)); };
+    document.head.appendChild(script);
+  });
+}
+function queuePromptSearch(){
+  if (!state.q.trim()) { updateListNote(); return; }
+  var needed = neededPromptShards();
+  for (var i = 0; i < needed.length; i++) {
+    var slug = needed[i].slug;
+    if (loadedShards.has(slug) || failedShards.has(slug) || promptQueue.indexOf(slug) >= 0) continue;
+    promptQueue.push(slug);
+  }
+  if (!promptLoading) processPromptQueue();
+  else updateListNote();
+}
+function processPromptQueue(){
+  if (promptLoading) return;
+  if (!state.q.trim()) { promptQueue = []; promptLoading = false; updateListNote(); return; }
+  var slug = promptQueue.shift();
+  if (!slug) { promptLoading = false; updateListNote(); applyFilters(); return; }
+  if (loadedShards.has(slug)) { processPromptQueue(); return; }
+  var shard = null;
+  for (var i = 0; i < PROMPT_SHARDS.length; i++) if (PROMPT_SHARDS[i].slug === slug) shard = PROMPT_SHARDS[i];
+  if (!shard || failedShards.has(slug)) { processPromptQueue(); return; }
+  promptLoading = true;
+  updateListNote();
+  loadShard(shard).then(function(){
+    promptLoading = false;
+    loadedShards.add(slug);
+    searchCache = new WeakMap();
+    processPromptQueue();
+  }).catch(function(){
+    promptLoading = false;
+    failedShards.add(slug);
+    processPromptQueue();
+  });
 }
 function quickCopy(work, button){
   if (!work.hasPrompt || button.dataset.busy === '1') return;
@@ -938,7 +1005,7 @@ qclearEl.hidden = !state.q;
 renderCategories();
 fillSubs();
 applyFilters();
-if (state.q.trim()) loadPromptIndex();
+if (state.q.trim()) queuePromptSearch();
 
 catsEl.addEventListener('click', function(event){
   var button = event.target.closest('button[data-cat]');
@@ -946,6 +1013,7 @@ catsEl.addEventListener('click', function(event){
   state.cat = button.dataset.cat || '';
   state.sub = ''; state.tags.clear();
   renderCategories(); fillSubs(); syncUrl(); applyFilters();
+  if (state.q.trim()) queuePromptSearch();
 });
 subEl.addEventListener('change', function(event){ state.sub = event.target.value; syncUrl(); applyFilters(); });
 facetPanel.addEventListener('click', function(event){
@@ -956,12 +1024,11 @@ facetPanel.addEventListener('click', function(event){
   if (state.tags.has(key)) state.tags.delete(key); else state.tags.add(key);
   syncUrl(); applyFilters();
 });
-qEl.addEventListener('focus', function(){ loadPromptIndex(); });
 qEl.addEventListener('input', function(){
   state.q = qEl.value;
   qclearEl.hidden = !qEl.value;
   syncUrl();
-  loadPromptIndex();
+  queuePromptSearch();
   updateListNote();
   window.clearTimeout(searchTimer);
   searchTimer = window.setTimeout(applyFilters, 120);
@@ -1005,4 +1072,4 @@ document.addEventListener('keydown', function(event){
 `;
 html = html.replace('__PG_FACETS__', JSON.stringify(facets));
 fs.writeFileSync(path.join(ROOT, 'site', 'index.html'), html);
-console.log('site rebuilt:', works.length, 'works,', cats.categories.length, 'categories');
+console.log('site rebuilt:', works.length, 'works,', cats.categories.length, 'categories,', shards.length, 'prompt shards');

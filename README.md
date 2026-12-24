@@ -56,6 +56,8 @@
   </tr>
 </table>
 
+<p align="center"><sub>按分类拆分的完整数据见 <a href="data/by-category/">data/by-category/</a>（如 <code>poster.json</code> 海报设计、<code>product.json</code> 产品电商），可只取其中一类使用。</sub></p>
+
 ## 开始使用
 
 在线浏览 [Prompt Gallery](https://lukaizj.github.io/prompt-gallery/)。
