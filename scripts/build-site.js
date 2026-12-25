@@ -658,11 +658,13 @@ var currentImageIndex = 0;
 var lastTrigger = null;
 var rollSession = 0;
 var rollTimer = 0;
+var rollWaveTimer = 0;
 var landTimer = 0;
 var isRolling = false;
 var rollHistory = [];
 var rollImgRefs = [];
 var loadedThumbIds = new Set();
+var lastRollIds = new Set();
 var isComposing = false;
 var searchTimer = 0;
 var shardRefreshTimer = 0;
@@ -1196,6 +1198,7 @@ function cancelRoll(){
   rollSession++;
   isRolling = false;
   window.clearTimeout(rollTimer); rollTimer = 0;
+  window.clearTimeout(rollWaveTimer); rollWaveTimer = 0;
   window.clearTimeout(landTimer); landTimer = 0;
   rollImgRefs = [];
   dlg.classList.remove('is-rolling', 'is-winner');
@@ -1288,12 +1291,19 @@ function createRollingMetaSlots(){
 function pickFreshRandoms(pool, excludeSet, count){
   var out = [];
   var guard = 0;
-  while (out.length < count && excludeSet.size < pool.length && guard < 180) {
+  while (out.length < count && excludeSet.size < pool.length && guard < count * 12) {
     guard++;
     var cand = pool[Math.floor(Math.random() * pool.length)];
     if (!excludeSet.has(cand.id)) { excludeSet.add(cand.id); out.push(cand); }
   }
   return out;
+}
+function shuffleArray(arr){
+  for (var i = arr.length - 1; i > 0; i--) {
+    var j = Math.floor(Math.random() * (i + 1));
+    var tmp = arr[i]; arr[i] = arr[j]; arr[j] = tmp;
+  }
+  return arr;
 }
 function preloadDecodedThumb(src, highPriority){
   return new Promise(function(resolve){
@@ -1336,28 +1346,34 @@ function rollRandom(trigger){
     return;
   }
 
-  // 选定最终中奖作品，并立即高优先级预加载中奖图 + 完整提示词，确保 3 秒落定时秒开无“加载中”
+  // 选定最终中奖作品，并立即高优先级预加载中奖图 + 完整提示词
   var targetPool = (pool.length > 1 && prevWork) ? pool.filter(function(w){ return w !== prevWork; }) : pool;
   var targetWork = targetPool[Math.floor(Math.random() * targetPool.length)];
-  var usedIds = new Set([targetWork.id]);
-  if (prevWork) usedIds.add(prevWork.id);
 
-  // 1) 优先收集当前筛选池里已经真正下载解码完成的缩略图 -> 0ms 零卡顿立即可播
-  var liveReady = [];
-  for (var i = 0; i < pool.length && liveReady.length < 24; i++) {
+  // 1) 从全池所有已加载缓存里随机打乱抽取兜底池（不再从下标 0 拿前 12 张导致每次重复！）
+  var allCachedInPool = [];
+  for (var i = 0; i < pool.length; i++) {
     var pw = pool[i];
-    if (loadedThumbIds.has(pw.id) && !usedIds.has(pw.id)) {
-      usedIds.add(pw.id);
-      liveReady.push(pw);
+    if (loadedThumbIds.has(pw.id) && pw.id !== targetWork.id && (!prevWork || pw.id !== prevWork.id)) {
+      allCachedInPool.push(pw);
     }
   }
-  // 打乱已就绪顺序，避免每次都按 #001 #002 顺序开头
-  for (var s = liveReady.length - 1; s > 0; s--) {
-    var j = Math.floor(Math.random() * (s + 1));
-    var tmp = liveReady[s]; liveReady[s] = liveReady[j]; liveReady[j] = tmp;
+  shuffleArray(allCachedInPool);
+  // 把上一轮刚闪过的放到后面，优先展示没见过的新缓存
+  var cachedFreshFirst = [];
+  var cachedOlder = [];
+  for (var ci = 0; ci < allCachedInPool.length; ci++) {
+    if (lastRollIds.has(allCachedInPool[ci].id)) cachedOlder.push(allCachedInPool[ci]);
+    else cachedFreshFirst.push(allCachedInPool[ci]);
   }
-  // 2) 只额外并发拉取 14 张新鲜随机图（避免 29 路并发挤占带宽），边到达边 decode 后动态注入 liveReady
-  var freshPicks = pickFreshRandoms(pool, usedIds, 14);
+  var cachedPool = cachedFreshFirst.concat(cachedOlder).slice(0, 24);
+
+  // 2) 分两波从全池均匀随机采样 34 张全新作品（避开上一轮与中奖图），确保 36 帧几乎张张不重复！
+  var freshExclude = new Set([targetWork.id]);
+  if (prevWork) freshExclude.add(prevWork.id);
+  lastRollIds.forEach(function(id){ if (pool.length > 80) freshExclude.add(id); });
+  var wave1 = pickFreshRandoms(pool, freshExclude, 16);
+  var wave2 = pickFreshRandoms(pool, freshExclude, 18);
 
   var session = ++rollSession;
   isRolling = true;
@@ -1374,22 +1390,31 @@ function rollRandom(trigger){
   });
   if (targetWork.hasPrompt) ensurePrompt(targetWork).catch(function(){});
 
-  // 后台边播边把新鲜随机图解码注入 liveReady，同时保活 Image 引用防止位图被 GC 回收
-  var freshReadyCount = 0;
+  // 优先队列：全新解码完成的作品进 freshQueue，nextReadyItem 永远优先消耗没展示过的新图
+  var freshQueue = [];
+  var shownInRoll = new Set();
   var firstFreshResolve = null;
   var firstFreshPromise = new Promise(function(resolve){ firstFreshResolve = resolve; });
-  for (var f = 0; f < freshPicks.length; f++) {
-    (function(fw){
-      preloadDecodedThumb(assetPath(fw.thumb), false).then(function(im){
-        if (!im || session !== rollSession) return;
-        rollImgRefs.push(im);
-        loadedThumbIds.add(fw.id);
-        liveReady.push(fw);
-        freshReadyCount++;
-        if (freshReadyCount >= 3 && firstFreshResolve) { firstFreshResolve(); firstFreshResolve = null; }
-      });
-    })(freshPicks[f]);
+
+  function enqueueWave(list){
+    for (var f = 0; f < list.length; f++) {
+      (function(fw){
+        preloadDecodedThumb(assetPath(fw.thumb), false).then(function(im){
+          if (!im || session !== rollSession) return;
+          rollImgRefs.push(im);
+          loadedThumbIds.add(fw.id);
+          if (!shownInRoll.has(fw.id)) freshQueue.push(fw);
+          if (freshQueue.length >= 3 && firstFreshResolve) { firstFreshResolve(); firstFreshResolve = null; }
+        });
+      })(list[f]);
+    }
   }
+  enqueueWave(wave1);
+  // 420ms 后发起第二波 18 张随机图，既不抢第一波和中奖图带宽，又能把后半程 + 急刹全填满不重样
+  rollWaveTimer = window.setTimeout(function(){
+    rollWaveTimer = 0;
+    if (session === rollSession && isRolling) enqueueWave(wave2);
+  }, 420);
 
   // 严格对标参考站 3.1s 节奏曲线：前 2.0s 恒定 66ms 巡航 -> 最后 ~1.0s 急刹 -> 停前最后一变定格
   var delays = [
@@ -1421,6 +1446,7 @@ function rollRandom(trigger){
   // 滚动期间复用固定 4 格 meta DOM，0 DOM 重建开销
   var metaNodes = createRollingMetaSlots();
   var lastShownId = prevWork ? prevWork.id : '';
+  var nextRollRecord = new Set();
 
   function showInterim(w, updateAmbient){
     var thumbSrc = assetPath(w.thumb);
@@ -1440,34 +1466,58 @@ function rollRandom(trigger){
     vchars.textContent = w.promptLen ? w.promptLen + ' 字' : '';
     vprompt.textContent = w.excerpt ? (w.excerpt + '…') : '正在从 ' + formatCount(pool.length) + ' 条作品中随机翻牌…';
     lastShownId = w.id;
+    shownInRoll.add(w.id);
+    nextRollRecord.add(w.id);
   }
 
   if (!dlg.open) dlg.showModal();
 
-  // 如果当前池子里已有 >= 4 张缓存图，0ms 立刻开摇；仅在切换新分类且缓存不足时最多暖等 180ms
-  var startGate = liveReady.length >= 4
-    ? Promise.resolve()
-    : Promise.race([firstFreshPromise, targetImgDone, new Promise(function(resolve){ window.setTimeout(resolve, 180); })]);
+  // 优先等一小会儿（最多 220ms）让第一波全新随机图至少就绪 3 张，避免开局全闪首页那几张老图
+  var startGate = Promise.race([
+    firstFreshPromise,
+    new Promise(function(resolve){ window.setTimeout(resolve, cachedPool.length >= 4 ? 160 : 260); })
+  ]);
 
   startGate.then(function(){
     if (session !== rollSession || !dlg.open) return;
-    var cursor = 0;
+    var cachedCursor = 0;
+    var fallbackList = [];
 
     function nextReadyItem(){
-      if (!liveReady.length) return freshPicks.length ? freshPicks[cursor++ % freshPicks.length] : targetWork;
-      var len = liveReady.length;
-      for (var tries = 0; tries < len; tries++) {
-        var cand = liveReady[cursor % len];
-        cursor++;
-        if (cand.id !== lastShownId && cand.id !== targetWork.id) return cand;
+      // 1) 永远优先取本轮全新解码未展示过的作品
+      while (freshQueue.length) {
+        var fw = freshQueue.shift();
+        if (!shownInRoll.has(fw.id) && fw.id !== targetWork.id) {
+          fallbackList.push(fw);
+          return fw;
+        }
       }
-      return liveReady[0];
+      // 2) 其次取缓存里本轮尚未展示过的作品
+      while (cachedCursor < cachedPool.length) {
+        var cw = cachedPool[cachedCursor++];
+        if (!shownInRoll.has(cw.id) && cw.id !== targetWork.id) {
+          fallbackList.push(cw);
+          return cw;
+        }
+      }
+      // 3) 仅在极慢网络下所有已就绪图都用完时，才从已加载池里随机兜底循环（且不连着重复同一张）
+      var recycle = fallbackList.length ? fallbackList : cachedPool;
+      if (recycle.length > 1) {
+        for (var t = 0; t < 6; t++) {
+          var pick = recycle[Math.floor(Math.random() * recycle.length)];
+          if (pick.id !== lastShownId && pick.id !== targetWork.id) return pick;
+        }
+      }
+      return recycle[0] || wave1[0] || targetWork;
     }
 
     function finishLock(){
+      window.clearTimeout(rollWaveTimer); rollWaveTimer = 0;
       if (session !== rollSession || !dlg.open) return;
       isRolling = false;
       rollTimer = 0;
+      lastRollIds = nextRollRecord;
+      lastRollIds.add(targetWork.id);
       rollHistory.push(targetWork);
       if (rollHistory.length > 30) rollHistory.shift();
       dlg.classList.remove('is-rolling');
@@ -1493,13 +1543,11 @@ function rollRandom(trigger){
       if (idx < delays.length) {
         var item = nextReadyItem();
         var isSlow = idx >= delays.length - 6;
-        // 高速巡航期每 3 帧更新一次氛围光晕，急刹期逐帧同步，保证线上丝滑 60fps
         showInterim(item, isSlow || (idx % 3 === 0));
         if (idx === delays.length - 4) vrollText.textContent = '即将锁定…';
         rollTimer = window.setTimeout(function(){ step(idx + 1); }, delays[idx]);
         return;
       }
-      // 停前最后一变：若弱网下目标图还在最后几十毫秒传输中，最多再兜底等 350ms 保证落定绝不闪白
       if (loadedThumbIds.has(targetWork.id)) {
         finishLock();
       } else {
@@ -1558,6 +1606,16 @@ renderCategories();
 fillSubs();
 applyFilters();
 if (state.q.trim()) queuePromptSearch();
+
+// 页面空闲 1.5s 后静默预热 8 张全库随机缩略图，让首次点「随机翻牌」开局就有跨分类新画面
+window.setTimeout(function(){
+  var warmSample = pickFreshRandoms(W, new Set(loadedThumbIds), 8);
+  for (var wi = 0; wi < warmSample.length; wi++) {
+    (function(w){
+      preloadDecodedThumb(assetPath(w.thumb), false).then(function(im){ if (im) loadedThumbIds.add(w.id); });
+    })(warmSample[wi]);
+  }
+}, 1500);
 
 if (typeof ResizeObserver === 'function') {
   new ResizeObserver(function(){
