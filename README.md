@@ -89,6 +89,8 @@ node scripts/verify.js
 
 欢迎 [Issue](https://github.com/lukaizj/prompt-gallery/issues) / PR 或 [Star](https://github.com/lukaizj/prompt-gallery) 支持。
 
+特别感谢 [linux.sb](https://linux.sb) 社区兄弟们的支持！
+
 <table>
   <tr>
     <th align="center" width="50%">公众号：奇点造物所</th>
