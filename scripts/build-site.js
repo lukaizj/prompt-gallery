@@ -332,7 +332,7 @@ dialog[open]{animation:dialogIn .22s var(--ease)}
 @keyframes dialogIn{from{opacity:0;transform:translateY(8px) scale(.985)}to{opacity:1;transform:none}}
 .viewer{display:grid;grid-template-columns:minmax(0,1fr) 400px;height:min(88vh,920px);min-height:0}
 .stage{position:relative;display:flex;align-items:center;justify-content:center;min-width:0;min-height:0;overflow:hidden;background:#070706}
-.stage-ambient{position:absolute;inset:-16%;width:132%;height:132%;object-fit:cover;filter:blur(58px) saturate(210%) brightness(.52);opacity:.58;transform:scale(1.06);pointer-events:none;z-index:0;transition:opacity .22s ease}
+.stage-ambient{position:absolute;left:50%;top:50%;width:220px;height:220px;margin:-110px 0 0 -110px;object-fit:cover;filter:blur(16px) saturate(210%) brightness(.55);opacity:.62;transform:scale(6.2);pointer-events:none;z-index:0;will-change:opacity;transition:opacity .22s ease}
 .stage.is-rolling .stage-ambient{opacity:.66}
 .stage.is-winner .stage-ambient{opacity:.82}
 .stage::after{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:radial-gradient(ellipse 75% 75% at 50% 50%,transparent 32%,rgba(5,5,5,.65) 100%)}
@@ -661,6 +661,8 @@ var rollTimer = 0;
 var landTimer = 0;
 var isRolling = false;
 var rollHistory = [];
+var rollImgRefs = [];
+var loadedThumbIds = new Set();
 var isComposing = false;
 var searchTimer = 0;
 var shardRefreshTimer = 0;
@@ -1004,9 +1006,9 @@ function cardFor(work, idx){
     peek.textContent = work.excerpt;
     media.appendChild(peek);
   }
-  img.addEventListener('load', function(){ media.classList.add('is-loaded'); }, {once:true});
+  img.addEventListener('load', function(){ media.classList.add('is-loaded'); loadedThumbIds.add(work.id); }, {once:true});
   img.addEventListener('error', function(){ media.classList.add('is-loaded'); img.alt = '缩略图暂不可用'; }, {once:true});
-  if (img.complete && img.naturalWidth) media.classList.add('is-loaded');
+  if (img.complete && img.naturalWidth) { media.classList.add('is-loaded'); loadedThumbIds.add(work.id); }
   openBtn.appendChild(media);
   var caption = document.createElement('span'); caption.className = 'caption';
   var title = document.createElement('span'); title.className = 'c-title'; title.textContent = work.title || '未命名作品';
@@ -1195,6 +1197,7 @@ function cancelRoll(){
   isRolling = false;
   window.clearTimeout(rollTimer); rollTimer = 0;
   window.clearTimeout(landTimer); landTimer = 0;
+  rollImgRefs = [];
   dlg.classList.remove('is-rolling', 'is-winner');
   vstage.classList.remove('is-rolling', 'is-winner');
   vpanel.classList.remove('is-rolling');
@@ -1215,17 +1218,6 @@ function syncRerollState(){
   vreroll.disabled = isRolling || pool.length < 2;
   vreroll.title = pool.length < 2 ? '当前筛选仅 1 条作品' : '从当前筛选结果再随机摇一张 (快捷键 R)';
   syncRollHistoryBtn();
-}
-function renderQuickMeta(work){
-  vmeta.replaceChildren();
-  addMeta('分类', work.category);
-  addMeta('小类', work.subcategory);
-  addMeta('画幅', work.width && work.height ? work.width + ' × ' + work.height : '');
-  addMeta('编号', '#' + work.seq);
-  if (work.model) addMeta('模型', work.model);
-  if (work.date) addMeta('日期', work.date);
-  if (work.likes !== undefined) addMeta('热度', '♥ ' + formatCount(work.likes));
-  addMeta('图数', (1 + (Array.isArray(work.extraImages) ? work.extraImages.length : 0)) + ' 张');
 }
 function populateViewer(work){
   currentWork = work;
@@ -1279,43 +1271,45 @@ function openViewer(work, trigger){
   populateViewer(work);
   if (!dlg.open) { dlg.showModal(); vclose.focus(); }
 }
-function pickSpotlightPool(pool, excludeWork, count){
-  var targetPool = (pool.length > 1 && excludeWork) ? pool.filter(function(w){ return w !== excludeWork; }) : pool;
-  var target = targetPool[Math.floor(Math.random() * targetPool.length)];
-  var used = new Set([target.id]);
-  if (excludeWork) used.add(excludeWork.id);
-  var picks = [];
-  // 优先混入当前已加载缓存的缩略图，开摇首帧 0 延迟展示
-  var warm = [];
-  for (var r = 0; r < renderedCards.length && warm.length < 40; r++) {
-    var rw = renderedCards[r].work;
-    if (!used.has(rw.id)) warm.push(rw);
+function createRollingMetaSlots(){
+  vmeta.replaceChildren();
+  var labels = ['分类', '小类', '画幅', '编号'];
+  var nodes = new Array(labels.length);
+  for (var i = 0; i < labels.length; i++) {
+    var wrap = document.createElement('div');
+    var dt = document.createElement('dt'); dt.textContent = labels[i];
+    var dd = document.createElement('dd');
+    wrap.append(dt, dd);
+    vmeta.appendChild(wrap);
+    nodes[i] = dd;
   }
-  var warmCount = Math.min(8, warm.length, count);
-  for (var i = 0; i < warmCount; i++) {
-    var wi = Math.floor(Math.random() * warm.length);
-    var p = warm.splice(wi, 1)[0];
-    used.add(p.id);
-    picks.push(p);
-  }
+  return nodes;
+}
+function pickFreshRandoms(pool, excludeSet, count){
+  var out = [];
   var guard = 0;
-  while (picks.length < count && used.size < pool.length && guard < 160) {
+  while (out.length < count && excludeSet.size < pool.length && guard < 180) {
     guard++;
     var cand = pool[Math.floor(Math.random() * pool.length)];
-    if (!used.has(cand.id)) { used.add(cand.id); picks.push(cand); }
+    if (!excludeSet.has(cand.id)) { excludeSet.add(cand.id); out.push(cand); }
   }
-  return {picks: picks, target: target};
+  return out;
 }
-function preloadThumb(src){
+function preloadDecodedThumb(src, highPriority){
   return new Promise(function(resolve){
     var im = new Image();
     im.decoding = 'async';
+    if (highPriority) im.fetchPriority = 'high';
     var settled = false;
-    var done = function(ok){ if (settled) return; settled = true; resolve(ok); };
-    im.onload = function(){ done(true); };
+    var done = function(ok){ if (settled) return; settled = true; resolve(ok ? im : null); };
+    var finishDecode = function(){
+      if (typeof im.decode === 'function') im.decode().then(function(){ done(true); }, function(){ done(true); });
+      else done(true);
+    };
+    im.onload = finishDecode;
     im.onerror = function(){ done(false); };
     im.src = src;
-    if (im.complete && im.naturalWidth) done(true);
+    if (im.complete && im.naturalWidth) finishDecode();
   });
 }
 function rollRandom(trigger){
@@ -1342,23 +1336,69 @@ function rollRandom(trigger){
     return;
   }
 
-  // 严格对标参考站实测 3.1s 节奏曲线：
-  // 1) 前 2.0s 恒定高频巡航（30 帧 × 66ms，不提前泄气，强节奏感）
-  // 2) 最后 ~1.1s 急刹减速（82 -> 98 -> 122 -> 158 -> 215 -> 335ms）-> 停前最后一刻干脆翻到最终目标！
+  // 选定最终中奖作品，并立即高优先级预加载中奖图 + 完整提示词，确保 3 秒落定时秒开无“加载中”
+  var targetPool = (pool.length > 1 && prevWork) ? pool.filter(function(w){ return w !== prevWork; }) : pool;
+  var targetWork = targetPool[Math.floor(Math.random() * targetPool.length)];
+  var usedIds = new Set([targetWork.id]);
+  if (prevWork) usedIds.add(prevWork.id);
+
+  // 1) 优先收集当前筛选池里已经真正下载解码完成的缩略图 -> 0ms 零卡顿立即可播
+  var liveReady = [];
+  for (var i = 0; i < pool.length && liveReady.length < 24; i++) {
+    var pw = pool[i];
+    if (loadedThumbIds.has(pw.id) && !usedIds.has(pw.id)) {
+      usedIds.add(pw.id);
+      liveReady.push(pw);
+    }
+  }
+  // 打乱已就绪顺序，避免每次都按 #001 #002 顺序开头
+  for (var s = liveReady.length - 1; s > 0; s--) {
+    var j = Math.floor(Math.random() * (s + 1));
+    var tmp = liveReady[s]; liveReady[s] = liveReady[j]; liveReady[j] = tmp;
+  }
+  // 2) 只额外并发拉取 14 张新鲜随机图（避免 29 路并发挤占带宽），边到达边 decode 后动态注入 liveReady
+  var freshPicks = pickFreshRandoms(pool, usedIds, 14);
+
+  var session = ++rollSession;
+  isRolling = true;
+  currentWork = null;
+  currentImages = [];
+  rollImgRefs = [];
+
+  var targetImgDone = preloadDecodedThumb(assetPath(targetWork.thumb), true).then(function(im){
+    if (im && session === rollSession) {
+      rollImgRefs.push(im);
+      loadedThumbIds.add(targetWork.id);
+    }
+    return !!im;
+  });
+  if (targetWork.hasPrompt) ensurePrompt(targetWork).catch(function(){});
+
+  // 后台边播边把新鲜随机图解码注入 liveReady，同时保活 Image 引用防止位图被 GC 回收
+  var freshReadyCount = 0;
+  var firstFreshResolve = null;
+  var firstFreshPromise = new Promise(function(resolve){ firstFreshResolve = resolve; });
+  for (var f = 0; f < freshPicks.length; f++) {
+    (function(fw){
+      preloadDecodedThumb(assetPath(fw.thumb), false).then(function(im){
+        if (!im || session !== rollSession) return;
+        rollImgRefs.push(im);
+        loadedThumbIds.add(fw.id);
+        liveReady.push(fw);
+        freshReadyCount++;
+        if (freshReadyCount >= 3 && firstFreshResolve) { firstFreshResolve(); firstFreshResolve = null; }
+      });
+    })(freshPicks[f]);
+  }
+
+  // 严格对标参考站 3.1s 节奏曲线：前 2.0s 恒定 66ms 巡航 -> 最后 ~1.0s 急刹 -> 停前最后一变定格
   var delays = [
     66, 66, 66, 66, 66, 66, 66, 66, 66, 66,
     66, 66, 66, 66, 66, 66, 66, 66, 66, 66,
     66, 66, 66, 66, 66, 66, 66, 66, 66, 66,
     82, 98, 122, 158, 215, 335
   ];
-  var picked = pickSpotlightPool(pool, prevWork, 28);
-  var targetWork = picked.target;
-  var allPreload = picked.picks.concat([targetWork]);
 
-  var session = ++rollSession;
-  isRolling = true;
-  currentWork = null;
-  currentImages = [];
   dlg.classList.remove('is-winner');
   dlg.classList.add('is-rolling');
   vstage.classList.remove('is-winner');
@@ -1378,66 +1418,57 @@ function rollRandom(trigger){
   vcopy.textContent = '抽选中…';
   vchars.textContent = '';
 
-  function showInterim(w){
+  // 滚动期间复用固定 4 格 meta DOM，0 DOM 重建开销
+  var metaNodes = createRollingMetaSlots();
+  var lastShownId = prevWork ? prevWork.id : '';
+
+  function showInterim(w, updateAmbient){
     var thumbSrc = assetPath(w.thumb);
     vimg.onload = null;
     vimg.onerror = null;
     vimg.classList.remove('is-loading', 'is-landed');
     vimg.alt = w.title || '随机切换中';
     vimg.src = thumbSrc;
-    vambient.src = thumbSrc;
+    if (updateAmbient) vambient.src = thumbSrc;
     vno.textContent = 'No. ' + String(w.seq).padStart(3, '0');
     vcat.textContent = [w.category, w.subcategory].filter(Boolean).join(' / ');
     vtitle.textContent = w.title || '未命名作品';
-    renderQuickMeta(w);
+    metaNodes[0].textContent = w.category || '';
+    metaNodes[1].textContent = w.subcategory || '';
+    metaNodes[2].textContent = (w.width && w.height) ? (w.width + ' × ' + w.height) : '';
+    metaNodes[3].textContent = '#' + w.seq;
     vchars.textContent = w.promptLen ? w.promptLen + ' 字' : '';
     vprompt.textContent = w.excerpt ? (w.excerpt + '…') : '正在从 ' + formatCount(pool.length) + ' 条作品中随机翻牌…';
+    lastShownId = w.id;
   }
 
-  // 开摇瞬间立即展示首张已缓存作品，杜绝空白帧
-  var firstShow = prevWork || picked.picks[0] || targetWork;
-  if (!wasOpen && firstShow) showInterim(firstShow);
   if (!dlg.open) dlg.showModal();
 
-  // 并行预加载本轮途经缩略图 + 目标图（最多等 280ms），确保切帧全是有图实拍不闪烁
-  var readyMap = Object.create(null);
-  var preloadAll = allPreload.map(function(w){
-    return preloadThumb(assetPath(w.thumb)).then(function(ok){ if (ok) readyMap[w.id] = true; });
-  });
-  var warmWait = Promise.race([
-    Promise.all(preloadAll),
-    new Promise(function(resolve){ window.setTimeout(resolve, 280); })
-  ]);
+  // 如果当前池子里已有 >= 4 张缓存图，0ms 立刻开摇；仅在切换新分类且缓存不足时最多暖等 180ms
+  var startGate = liveReady.length >= 4
+    ? Promise.resolve()
+    : Promise.race([firstFreshPromise, targetImgDone, new Promise(function(resolve){ window.setTimeout(resolve, 180); })]);
 
-  warmWait.then(function(){
+  startGate.then(function(){
     if (session !== rollSession || !dlg.open) return;
-    var readyPool = [];
-    for (var i = 0; i < picked.picks.length; i++) {
-      if (readyMap[picked.picks[i].id]) readyPool.push(picked.picks[i]);
-    }
-    if (!readyPool.length) readyPool = picked.picks.length ? picked.picks : [targetWork];
-    var trail = [];
-    for (var k = 0; k < delays.length; k++) trail.push(readyPool[k % readyPool.length]);
-    // 保证倒数第二张（停前悬念帧）绝不等于最终目标，确保“停之前最后再变一次”
-    if (trail.length && trail[trail.length - 1].id === targetWork.id && readyPool.length > 1) {
-      trail[trail.length - 1] = readyPool[0].id === targetWork.id ? readyPool[1] : readyPool[0];
-    }
-    trail.push(targetWork);
+    var cursor = 0;
 
-    function step(idx){
-      if (session !== rollSession || !dlg.open) return;
-      var item = trail[idx];
-      var isLast = idx >= trail.length - 1;
-      if (!isLast) {
-        showInterim(item);
-        if (idx >= trail.length - 4) vrollText.textContent = '即将锁定…';
-        rollTimer = window.setTimeout(function(){ step(idx + 1); }, delays[idx] || 180);
-        return;
+    function nextReadyItem(){
+      if (!liveReady.length) return freshPicks.length ? freshPicks[cursor++ % freshPicks.length] : targetWork;
+      var len = liveReady.length;
+      for (var tries = 0; tries < len; tries++) {
+        var cand = liveReady[cursor % len];
+        cursor++;
+        if (cand.id !== lastShownId && cand.id !== targetWork.id) return cand;
       }
-      // 停前最后一变 -> 干脆锁定最终作品，点亮古铜金边框 + 双层外发光光晕
+      return liveReady[0];
+    }
+
+    function finishLock(){
+      if (session !== rollSession || !dlg.open) return;
       isRolling = false;
       rollTimer = 0;
-      rollHistory.push(item);
+      rollHistory.push(targetWork);
       if (rollHistory.length > 30) rollHistory.shift();
       dlg.classList.remove('is-rolling');
       dlg.classList.add('is-winner');
@@ -1445,15 +1476,35 @@ function rollRandom(trigger){
       vstage.classList.add('is-winner');
       vpanel.classList.remove('is-rolling');
       vreroll.classList.remove('is-spin');
-      populateViewer(item);
+      populateViewer(targetWork);
       vroll.classList.add('is-done');
       vrollText.textContent = 'LOCKED · 已选中';
       if (document.activeElement !== vreroll) vreroll.focus();
       landTimer = window.setTimeout(function(){
         if (session !== rollSession) return;
+        rollImgRefs = [];
         vroll.hidden = true;
         vroll.classList.remove('is-done');
       }, 1100);
+    }
+
+    function step(idx){
+      if (session !== rollSession || !dlg.open) return;
+      if (idx < delays.length) {
+        var item = nextReadyItem();
+        var isSlow = idx >= delays.length - 6;
+        // 高速巡航期每 3 帧更新一次氛围光晕，急刹期逐帧同步，保证线上丝滑 60fps
+        showInterim(item, isSlow || (idx % 3 === 0));
+        if (idx === delays.length - 4) vrollText.textContent = '即将锁定…';
+        rollTimer = window.setTimeout(function(){ step(idx + 1); }, delays[idx]);
+        return;
+      }
+      // 停前最后一变：若弱网下目标图还在最后几十毫秒传输中，最多再兜底等 350ms 保证落定绝不闪白
+      if (loadedThumbIds.has(targetWork.id)) {
+        finishLock();
+      } else {
+        Promise.race([targetImgDone, new Promise(function(resolve){ window.setTimeout(resolve, 350); })]).then(finishLock);
+      }
     }
     step(0);
   });
