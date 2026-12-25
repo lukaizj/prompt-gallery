@@ -182,13 +182,13 @@ dialog[open]{animation:dialogIn .22s var(--ease)}
 @keyframes dialogIn{from{opacity:0;transform:translateY(8px) scale(.985)}to{opacity:1;transform:none}}
 .viewer{display:grid;grid-template-columns:minmax(0,1fr) 400px;height:min(88vh,920px);min-height:0}
 .stage{position:relative;display:flex;align-items:center;justify-content:center;min-width:0;min-height:0;overflow:hidden;background:#070706}
-.stage-ambient{position:absolute;left:50%;top:50%;width:220px;height:220px;margin:-110px 0 0 -110px;object-fit:cover;filter:blur(16px) saturate(210%) brightness(.55);opacity:.62;transform:scale(6.2);pointer-events:none;z-index:0;will-change:opacity;transition:opacity .22s ease}
+.stage-ambient{position:absolute;left:50%;top:50%;width:220px;height:220px;margin:-110px 0 0 -110px;filter:blur(16px) saturate(210%) brightness(.55);opacity:.62;transform:scale(6.2);pointer-events:none;z-index:0;will-change:opacity;transition:opacity .22s ease}
 .stage.is-rolling .stage-ambient{opacity:.66}
 .stage.is-winner .stage-ambient{opacity:.82}
 .stage::after{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:radial-gradient(ellipse 75% 75% at 50% 50%,transparent 32%,rgba(5,5,5,.65) 100%)}
 .stage-img{position:absolute;inset:0;z-index:2;display:flex;align-items:center;justify-content:center;padding:46px 54px 78px}
 .stage-img img{max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain;border-radius:6px;box-shadow:0 16px 48px rgba(0,0,0,.55);transition:opacity .16s var(--ease)}
-.stage.is-rolling .stage-img img{transition:none}
+.stage-img canvas.stage-canvas{display:block;max-width:100%;max-height:100%;pointer-events:none}
 .stage-img img.is-loading{opacity:.25}
 .stage-top{position:absolute;left:16px;right:16px;top:14px;z-index:6;display:flex;justify-content:space-between;align-items:center;gap:10px;pointer-events:none}
 .stage-top .mono{font:10.5px/1 var(--mono);letter-spacing:.1em;color:rgba(255,255,255,.84);text-shadow:0 1px 8px rgba(0,0,0,.7)}
@@ -390,13 +390,14 @@ dialog[open]{animation:dialogIn .22s var(--ease)}
 <dialog id="dlg" aria-labelledby="vtitle" aria-modal="true">
   <div class="viewer">
     <div class="stage" id="vstage">
-      <img class="stage-ambient" id="vambient" alt="" aria-hidden="true">
+      <canvas class="stage-ambient" id="vambient" width="64" height="64" aria-hidden="true"></canvas>
       <div class="stage-top">
         <span class="mono" id="vno"></span>
         <span class="roll-pill" id="vroll" hidden aria-live="polite"><span class="rdot" aria-hidden="true"></span><span id="vrollText">SHUFFLING</span></span>
         <button class="iconbtn" id="vclose" type="button" aria-label="关闭详情">×</button>
       </div>
       <div class="stage-img" id="vstageImg">
+        <canvas class="stage-canvas" id="vcanvas" hidden aria-hidden="true"></canvas>
         <img id="vimg" alt="">
       </div>
       <button class="nav prev" id="vprev" type="button" aria-label="上一张">‹</button>
@@ -459,7 +460,9 @@ var byId = function(id){ return document.getElementById(id); };
 var grid = byId('grid'), catsEl = byId('cats'), subEl = byId('sub'), qEl = byId('q'), qclearEl = byId('qclear');
 var facetPanel = byId('facetPanel'), resultsEl = byId('results'), emptyEl = byId('empty'), moreEl = byId('more');
 var randomEl = byId('random'), resetEl = byId('reset'), toastEl = byId('toast');
-var dlg = byId('dlg'), vstage = byId('vstage'), vambient = byId('vambient'), vpanel = byId('vpanel'), vroll = byId('vroll'), vrollText = byId('vrollText');
+var dlg = byId('dlg'), vstage = byId('vstage'), vstageImg = byId('vstageImg'), vambient = byId('vambient'), vcanvas = byId('vcanvas'), vpanel = byId('vpanel'), vroll = byId('vroll'), vrollText = byId('vrollText');
+var vctx = vcanvas && vcanvas.getContext ? vcanvas.getContext('2d') : null;
+var vambientCtx = vambient && vambient.getContext ? vambient.getContext('2d') : null;
 var vimg = byId('vimg'), vtitle = byId('vtitle'), vmeta = byId('vmeta'), vprompt = byId('vprompt');
 var vopen = byId('vopen'), vcopy = byId('vcopy'), vreroll = byId('vreroll'), vback = byId('vback'), vbackText = byId('vbackText'), vclose = byId('vclose'), vcloseSide = byId('vcloseSide');
 var vprev = byId('vprev'), vnext = byId('vnext'), vcount = byId('vcount'), vfilm = byId('vfilm');
@@ -513,8 +516,63 @@ var landTimer = 0;
 var isRolling = false;
 var rollHistory = [];
 var rollImgRefs = [];
-var loadedThumbIds = new Set();
+var loadedThumbMap = new Map();
 var lastRollIds = new Set();
+function cacheThumbImg(id, im){
+  if (!im || !im.naturalWidth) return;
+  if (loadedThumbMap.has(id)) loadedThumbMap.delete(id);
+  loadedThumbMap.set(id, im);
+  if (loadedThumbMap.size > 240) {
+    var oldest = loadedThumbMap.keys().next().value;
+    if (oldest !== undefined) loadedThumbMap.delete(oldest);
+  }
+}
+function drawAmbient(im){
+  if (!vambientCtx || !im || !im.naturalWidth) return;
+  try {
+    vambientCtx.clearRect(0, 0, 64, 64);
+    vambientCtx.drawImage(im, 0, 0, 64, 64);
+  } catch (e) {}
+}
+function sizeRollCanvas(){
+  if (!vcanvas || !vctx || !vstageImg) return 1;
+  var cs = window.getComputedStyle(vstageImg);
+  var pw = (parseFloat(cs.paddingLeft) || 0) + (parseFloat(cs.paddingRight) || 0);
+  var ph = (parseFloat(cs.paddingTop) || 0) + (parseFloat(cs.paddingBottom) || 0);
+  var boxW = Math.max(120, Math.round(vstageImg.clientWidth - pw));
+  var boxH = Math.max(120, Math.round(vstageImg.clientHeight - ph));
+  var dpr = Math.min(window.devicePixelRatio || 1, 2);
+  vcanvas.width = Math.round(boxW * dpr);
+  vcanvas.height = Math.round(boxH * dpr);
+  vcanvas.style.width = boxW + 'px';
+  vcanvas.style.height = boxH + 'px';
+  return dpr;
+}
+function drawRollCanvas(im, dpr){
+  if (!vctx || !vcanvas || !im || !im.naturalWidth) return false;
+  var nw = im.naturalWidth, nh = im.naturalHeight;
+  var cw = vcanvas.width, ch = vcanvas.height;
+  if (!cw || !ch) return false;
+  var scale = Math.min(cw / nw, ch / nh);
+  var dw = Math.round(nw * scale), dh = Math.round(nh * scale);
+  var dx = Math.round((cw - dw) / 2), dy = Math.round((ch - dh) / 2);
+  var rad = Math.round(6 * (dpr || 1));
+  try {
+    vctx.clearRect(0, 0, cw, ch);
+    vctx.save();
+    vctx.beginPath();
+    vctx.moveTo(dx + rad, dy);
+    vctx.arcTo(dx + dw, dy, dx + dw, dy + dh, rad);
+    vctx.arcTo(dx + dw, dy + dh, dx, dy + dh, rad);
+    vctx.arcTo(dx, dy + dh, dx, dy, rad);
+    vctx.arcTo(dx, dy, dx + dw, dy, rad);
+    vctx.closePath();
+    vctx.clip();
+    vctx.drawImage(im, dx, dy, dw, dh);
+    vctx.restore();
+    return true;
+  } catch (e) { return false; }
+}
 var isComposing = false;
 var searchTimer = 0;
 var shardRefreshTimer = 0;
@@ -858,9 +916,9 @@ function cardFor(work, idx){
     peek.textContent = work.excerpt;
     media.appendChild(peek);
   }
-  img.addEventListener('load', function(){ media.classList.add('is-loaded'); loadedThumbIds.add(work.id); }, {once:true});
+  img.addEventListener('load', function(){ media.classList.add('is-loaded'); cacheThumbImg(work.id, img); }, {once:true});
   img.addEventListener('error', function(){ media.classList.add('is-loaded'); img.alt = '缩略图暂不可用'; }, {once:true});
-  if (img.complete && img.naturalWidth) { media.classList.add('is-loaded'); loadedThumbIds.add(work.id); }
+  if (img.complete && img.naturalWidth) { media.classList.add('is-loaded'); cacheThumbImg(work.id, img); }
   openBtn.appendChild(media);
   var caption = document.createElement('span'); caption.className = 'caption';
   var title = document.createElement('span'); title.className = 'c-title'; title.textContent = work.title || '未命名作品';
@@ -1004,10 +1062,16 @@ function setViewerImage(index){
   vimg.alt = label;
   vimg.dataset.fallback = primarySrc === entry.thumb ? '1' : '0';
   vimg.classList.add('is-loading');
-  vimg.onload = function(){ vimg.classList.remove('is-loading'); };
+  var revealFinal = function(){
+    vimg.classList.remove('is-loading');
+    if (vcanvas && !isRolling) { vcanvas.hidden = true; vimg.hidden = false; }
+    drawAmbient(vimg);
+  };
+  vimg.onload = revealFinal;
   vimg.onerror = function(){
     if (vimg.dataset.fallback === '1') {
       vimg.classList.remove('is-loading');
+      if (vcanvas && !isRolling) { vcanvas.hidden = true; vimg.hidden = false; }
       vimg.alt = label + '（图片暂不可用）';
       return;
     }
@@ -1017,8 +1081,11 @@ function setViewerImage(index){
     vimg.src = entry.thumb;
   };
   vimg.src = primarySrc;
-  if (vimg.complete && vimg.naturalWidth) vimg.classList.remove('is-loading');
-  vambient.src = entry.thumb;
+  if (vimg.complete && vimg.naturalWidth) revealFinal();
+  else {
+    var cachedThumb = currentWork ? loadedThumbMap.get(currentWork.id) : null;
+    if (cachedThumb) drawAmbient(cachedThumb);
+  }
   vopen.href = primarySrc;
   vcount.hidden = currentImages.length < 2;
   vcount.textContent = currentImages.length > 1 ? (currentImageIndex + 1) + ' / ' + currentImages.length : '';
@@ -1051,6 +1118,8 @@ function cancelRoll(){
   window.clearTimeout(rollWaveTimer); rollWaveTimer = 0;
   window.clearTimeout(landTimer); landTimer = 0;
   rollImgRefs = [];
+  if (vcanvas) vcanvas.hidden = true;
+  vimg.hidden = false;
   dlg.classList.remove('is-rolling', 'is-winner');
   vstage.classList.remove('is-rolling', 'is-winner');
   vpanel.classList.remove('is-rolling');
@@ -1200,16 +1269,15 @@ function rollRandom(trigger){
   var targetPool = (pool.length > 1 && prevWork) ? pool.filter(function(w){ return w !== prevWork; }) : pool;
   var targetWork = targetPool[Math.floor(Math.random() * targetPool.length)];
 
-  // 1) 从全池所有已加载缓存里随机打乱抽取兜底池（不再从下标 0 拿前 12 张导致每次重复！）
+  // 1) 从全池所有已解码缓存里随机打乱抽取兜底池（每个元素自带真实 HTMLImageElement，同步 blit 0 延迟）
   var allCachedInPool = [];
   for (var i = 0; i < pool.length; i++) {
     var pw = pool[i];
-    if (loadedThumbIds.has(pw.id) && pw.id !== targetWork.id && (!prevWork || pw.id !== prevWork.id)) {
+    if (loadedThumbMap.has(pw.id) && pw.id !== targetWork.id && (!prevWork || pw.id !== prevWork.id)) {
       allCachedInPool.push(pw);
     }
   }
   shuffleArray(allCachedInPool);
-  // 把上一轮刚闪过的放到后面，优先展示没见过的新缓存
   var cachedFreshFirst = [];
   var cachedOlder = [];
   for (var ci = 0; ci < allCachedInPool.length; ci++) {
@@ -1231,16 +1299,20 @@ function rollRandom(trigger){
   currentImages = [];
   rollImgRefs = [];
 
-  var targetImgDone = preloadDecodedThumb(assetPath(targetWork.thumb), true).then(function(im){
-    if (im && session === rollSession) {
-      rollImgRefs.push(im);
-      loadedThumbIds.add(targetWork.id);
-    }
-    return !!im;
-  });
+  var targetImgEl = loadedThumbMap.get(targetWork.id) || null;
+  var targetImgDone = targetImgEl
+    ? Promise.resolve(true)
+    : preloadDecodedThumb(assetPath(targetWork.thumb), true).then(function(im){
+        if (im && session === rollSession) {
+          targetImgEl = im;
+          rollImgRefs.push(im);
+          cacheThumbImg(targetWork.id, im);
+        }
+        return !!im;
+      });
   if (targetWork.hasPrompt) ensurePrompt(targetWork).catch(function(){});
 
-  // 优先队列：全新解码完成的作品进 freshQueue，nextReadyItem 永远优先消耗没展示过的新图
+  // 优先队列：每张新图下载并 decode 后直接把真实 HTMLImageElement 推进 freshQueue，供 Canvas 同步 0ms 绘制
   var freshQueue = [];
   var shownInRoll = new Set();
   var firstFreshResolve = null;
@@ -1249,18 +1321,23 @@ function rollRandom(trigger){
   function enqueueWave(list){
     for (var f = 0; f < list.length; f++) {
       (function(fw){
+        var existing = loadedThumbMap.get(fw.id);
+        if (existing) {
+          if (!shownInRoll.has(fw.id)) freshQueue.push({work: fw, img: existing});
+          if (freshQueue.length >= 3 && firstFreshResolve) { firstFreshResolve(); firstFreshResolve = null; }
+          return;
+        }
         preloadDecodedThumb(assetPath(fw.thumb), false).then(function(im){
           if (!im || session !== rollSession) return;
           rollImgRefs.push(im);
-          loadedThumbIds.add(fw.id);
-          if (!shownInRoll.has(fw.id)) freshQueue.push(fw);
+          cacheThumbImg(fw.id, im);
+          if (!shownInRoll.has(fw.id)) freshQueue.push({work: fw, img: im});
           if (freshQueue.length >= 3 && firstFreshResolve) { firstFreshResolve(); firstFreshResolve = null; }
         });
       })(list[f]);
     }
   }
   enqueueWave(wave1);
-  // 420ms 后发起第二波 18 张随机图，既不抢第一波和中奖图带宽，又能把后半程 + 急刹全填满不重样
   rollWaveTimer = window.setTimeout(function(){
     rollWaveTimer = 0;
     if (session === rollSession && isRolling) enqueueWave(wave2);
@@ -1293,19 +1370,33 @@ function rollRandom(trigger){
   vcopy.textContent = '抽选中…';
   vchars.textContent = '';
 
-  // 滚动期间复用固定 4 格 meta DOM，0 DOM 重建开销
+  if (!dlg.open) dlg.showModal();
+  var rollDpr = sizeRollCanvas();
+  if (vcanvas && vctx) {
+    vcanvas.hidden = false;
+    vimg.hidden = true;
+    // 开摇前先在画布保留当前上一张图，避免 160ms 暖启动期间画布变黑
+    if (prevWork) {
+      var prevIm = loadedThumbMap.get(prevWork.id) || (vimg.complete && vimg.naturalWidth ? vimg : null);
+      if (prevIm) drawRollCanvas(prevIm, rollDpr);
+    }
+  }
+
   var metaNodes = createRollingMetaSlots();
   var lastShownId = prevWork ? prevWork.id : '';
   var nextRollRecord = new Set();
 
-  function showInterim(w, updateAmbient){
-    var thumbSrc = assetPath(w.thumb);
-    vimg.onload = null;
-    vimg.onerror = null;
-    vimg.classList.remove('is-loading', 'is-landed');
-    vimg.alt = w.title || '随机切换中';
-    vimg.src = thumbSrc;
-    if (updateAmbient) vambient.src = thumbSrc;
+  function showInterim(w, im, updateAmbient){
+    var drawn = im ? drawRollCanvas(im, rollDpr) : false;
+    if (!drawn) {
+      if (vcanvas) vcanvas.hidden = true;
+      vimg.hidden = false;
+      vimg.src = assetPath(w.thumb);
+    } else if (vcanvas && vcanvas.hidden) {
+      vcanvas.hidden = false;
+      vimg.hidden = true;
+    }
+    if (updateAmbient && im) drawAmbient(im);
     vno.textContent = 'No. ' + String(w.seq).padStart(3, '0');
     vcat.textContent = [w.category, w.subcategory].filter(Boolean).join(' / ');
     vtitle.textContent = w.title || '未命名作品';
@@ -1320,12 +1411,10 @@ function rollRandom(trigger){
     nextRollRecord.add(w.id);
   }
 
-  if (!dlg.open) dlg.showModal();
-
-  // 优先等一小会儿（最多 220ms）让第一波全新随机图至少就绪 3 张，避免开局全闪首页那几张老图
+  // 优先等一小会儿（最多 160ms）让第一波全新随机图至少就绪 3 张，避免开局全闪首页那几张老图
   var startGate = Promise.race([
     firstFreshPromise,
-    new Promise(function(resolve){ window.setTimeout(resolve, cachedPool.length >= 4 ? 160 : 260); })
+    new Promise(function(resolve){ window.setTimeout(resolve, cachedPool.length >= 4 ? 160 : 280); })
   ]);
 
   startGate.then(function(){
@@ -1333,32 +1422,34 @@ function rollRandom(trigger){
     var cachedCursor = 0;
     var fallbackList = [];
 
-    function nextReadyItem(){
-      // 1) 永远优先取本轮全新解码未展示过的作品
+    function nextReadyEntry(){
+      // 1) 永远优先取本轮全新解码未展示过的真实 Image
       while (freshQueue.length) {
-        var fw = freshQueue.shift();
-        if (!shownInRoll.has(fw.id) && fw.id !== targetWork.id) {
-          fallbackList.push(fw);
-          return fw;
+        var fe = freshQueue.shift();
+        if (!shownInRoll.has(fe.work.id) && fe.work.id !== targetWork.id && fe.img && fe.img.naturalWidth) {
+          fallbackList.push(fe);
+          return fe;
         }
       }
-      // 2) 其次取缓存里本轮尚未展示过的作品
+      // 2) 其次取缓存里本轮尚未展示过的真实 Image
       while (cachedCursor < cachedPool.length) {
         var cw = cachedPool[cachedCursor++];
-        if (!shownInRoll.has(cw.id) && cw.id !== targetWork.id) {
-          fallbackList.push(cw);
-          return cw;
+        var cim = loadedThumbMap.get(cw.id);
+        if (cim && cim.naturalWidth && !shownInRoll.has(cw.id) && cw.id !== targetWork.id) {
+          var ce = {work: cw, img: cim};
+          fallbackList.push(ce);
+          return ce;
         }
       }
-      // 3) 仅在极慢网络下所有已就绪图都用完时，才从已加载池里随机兜底循环（且不连着重复同一张）
-      var recycle = fallbackList.length ? fallbackList : cachedPool;
-      if (recycle.length > 1) {
+      // 3) 极慢网络下所有已解码图都用完时，随机复用已解码的 fallbackList（零网络请求、绝不卡死）
+      if (fallbackList.length > 1) {
         for (var t = 0; t < 6; t++) {
-          var pick = recycle[Math.floor(Math.random() * recycle.length)];
-          if (pick.id !== lastShownId && pick.id !== targetWork.id) return pick;
+          var pick = fallbackList[Math.floor(Math.random() * fallbackList.length)];
+          if (pick.work.id !== lastShownId && pick.work.id !== targetWork.id) return pick;
         }
       }
-      return recycle[0] || wave1[0] || targetWork;
+      if (fallbackList.length) return fallbackList[0];
+      return {work: targetWork, img: targetImgEl};
     }
 
     function finishLock(){
@@ -1370,6 +1461,11 @@ function rollRandom(trigger){
       lastRollIds.add(targetWork.id);
       rollHistory.push(targetWork);
       if (rollHistory.length > 30) rollHistory.shift();
+      // 落定瞬间先用 Canvas 0ms 同步绘出中奖图与光晕，再等 #vimg 就绪无缝切换，绝不闪烁
+      if (targetImgEl && vcanvas && vctx) {
+        drawRollCanvas(targetImgEl, rollDpr);
+        drawAmbient(targetImgEl);
+      }
       dlg.classList.remove('is-rolling');
       dlg.classList.add('is-winner');
       vstage.classList.remove('is-rolling');
@@ -1391,17 +1487,17 @@ function rollRandom(trigger){
     function step(idx){
       if (session !== rollSession || !dlg.open) return;
       if (idx < delays.length) {
-        var item = nextReadyItem();
+        var entry = nextReadyEntry();
         var isSlow = idx >= delays.length - 6;
-        showInterim(item, isSlow || (idx % 3 === 0));
+        showInterim(entry.work, entry.img, isSlow || (idx % 3 === 0));
         if (idx === delays.length - 4) vrollText.textContent = '即将锁定…';
         rollTimer = window.setTimeout(function(){ step(idx + 1); }, delays[idx]);
         return;
       }
-      if (loadedThumbIds.has(targetWork.id)) {
+      if (targetImgEl) {
         finishLock();
       } else {
-        Promise.race([targetImgDone, new Promise(function(resolve){ window.setTimeout(resolve, 350); })]).then(finishLock);
+        Promise.race([targetImgDone, new Promise(function(resolve){ window.setTimeout(resolve, 400); })]).then(finishLock);
       }
     }
     step(0);
@@ -1459,10 +1555,10 @@ if (state.q.trim()) queuePromptSearch();
 
 // 页面空闲 1.5s 后静默预热 8 张全库随机缩略图，让首次点「随机翻牌」开局就有跨分类新画面
 window.setTimeout(function(){
-  var warmSample = pickFreshRandoms(W, new Set(loadedThumbIds), 8);
+  var warmSample = pickFreshRandoms(W, new Set(loadedThumbMap.keys()), 8);
   for (var wi = 0; wi < warmSample.length; wi++) {
     (function(w){
-      preloadDecodedThumb(assetPath(w.thumb), false).then(function(im){ if (im) loadedThumbIds.add(w.id); });
+      preloadDecodedThumb(assetPath(w.thumb), false).then(function(im){ if (im) cacheThumbImg(w.id, im); });
     })(warmSample[wi]);
   }
 }, 1500);
