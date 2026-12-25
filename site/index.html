@@ -174,17 +174,30 @@ select:hover{border-color:var(--line-2)}
 .foot{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:18px 0 34px;border-top:1px solid var(--line-soft);font:10.5px/1.5 var(--mono);letter-spacing:.08em;color:var(--fg-3)}
 
 /* ---------- dialog / viewer ---------- */
-dialog{width:min(1240px,96vw);max-width:none;max-height:92vh;margin:auto;padding:0;border:1px solid var(--line);border-radius:14px;background:var(--bg-2);color:var(--fg);overflow:hidden}
+dialog{width:min(1240px,96vw);max-width:none;max-height:92vh;margin:auto;padding:0;border:1px solid var(--line);border-radius:14px;background:var(--bg-2);color:var(--fg);overflow:hidden;transition:border-color .38s var(--ease),box-shadow .45s var(--ease)}
+dialog.is-rolling{border-color:var(--line-2);box-shadow:0 24px 72px rgba(0,0,0,.62)}
+dialog.is-winner{border-color:oklch(0.84 0.11 80 / .92);box-shadow:0 0 0 1px oklch(0.84 0.11 80 / .45),0 0 36px oklch(0.82 0.11 80 / .42),0 0 80px oklch(0.80 0.09 80 / .22),0 24px 72px rgba(0,0,0,.68)}
 dialog::backdrop{background:oklch(0.07 0.004 75 / .86);backdrop-filter:blur(8px)}
 dialog[open]{animation:dialogIn .22s var(--ease)}
 @keyframes dialogIn{from{opacity:0;transform:translateY(8px) scale(.985)}to{opacity:1;transform:none}}
 .viewer{display:grid;grid-template-columns:minmax(0,1fr) 400px;height:min(88vh,920px);min-height:0}
-.stage{position:relative;display:flex;align-items:center;justify-content:center;min-width:0;min-height:0;overflow:hidden;background:#050505}
-.stage-img{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;padding:46px 54px 78px}
-.stage-img img{max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain;transition:opacity .16s var(--ease)}
+.stage{position:relative;display:flex;align-items:center;justify-content:center;min-width:0;min-height:0;overflow:hidden;background:#070706}
+.stage-ambient{position:absolute;inset:-16%;width:132%;height:132%;object-fit:cover;filter:blur(58px) saturate(210%) brightness(.52);opacity:.58;transform:scale(1.06);pointer-events:none;z-index:0;transition:opacity .22s ease}
+.stage.is-rolling .stage-ambient{opacity:.66}
+.stage.is-winner .stage-ambient{opacity:.82}
+.stage::after{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:radial-gradient(ellipse 75% 75% at 50% 50%,transparent 32%,rgba(5,5,5,.65) 100%)}
+.stage-img{position:absolute;inset:0;z-index:2;display:flex;align-items:center;justify-content:center;padding:46px 54px 78px}
+.stage-img img{max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain;border-radius:6px;box-shadow:0 16px 48px rgba(0,0,0,.55);transition:opacity .16s var(--ease)}
+.stage.is-rolling .stage-img img{transition:none}
 .stage-img img.is-loading{opacity:.25}
-.stage-top{position:absolute;left:16px;right:16px;top:14px;z-index:3;display:flex;justify-content:space-between;align-items:center;pointer-events:none}
-.stage-top .mono{font:10.5px/1 var(--mono);letter-spacing:.1em;color:rgba(255,255,255,.78)}
+.stage-top{position:absolute;left:16px;right:16px;top:14px;z-index:6;display:flex;justify-content:space-between;align-items:center;gap:10px;pointer-events:none}
+.stage-top .mono{font:10.5px/1 var(--mono);letter-spacing:.1em;color:rgba(255,255,255,.84);text-shadow:0 1px 8px rgba(0,0,0,.7)}
+.roll-pill{display:inline-flex;align-items:center;gap:7px;padding:5px 11px;border-radius:999px;border:1px solid oklch(0.80 0.075 80 / .36);background:rgba(12,11,10,.76);color:var(--accent-2);font:10px/1 var(--mono);letter-spacing:.12em;transition:opacity .25s var(--ease),border-color .25s,color .25s}
+.roll-pill .rdot{width:6px;height:6px;border-radius:50%;background:var(--accent);box-shadow:0 0 8px oklch(0.80 0.075 80 / .85);animation:rollPulse .45s ease-in-out infinite alternate}
+.roll-pill.is-done{border-color:oklch(0.84 0.08 80 / .72);color:var(--accent-2);box-shadow:0 0 18px oklch(0.80 0.075 80 / .28)}
+.roll-pill.is-done .rdot{background:var(--accent-2);box-shadow:0 0 10px oklch(0.84 0.08 80 / .95);animation:none}
+@keyframes rollPulse{from{opacity:.3;transform:scale(.8)}to{opacity:1;transform:scale(1.18)}}
+.panel.is-rolling #vprompt{opacity:.72}
 .iconbtn{width:32px;height:32px;display:inline-flex;align-items:center;justify-content:center;padding:0;border:1px solid rgba(255,255,255,.22);border-radius:50%;background:rgba(8,8,8,.55);color:#fff;font-size:18px;line-height:1;pointer-events:auto;transition:border-color .18s,color .18s}
 .iconbtn:hover{border-color:var(--accent);color:var(--accent)}
 .nav{position:absolute;top:50%;transform:translateY(-50%);z-index:4;width:36px;height:52px;display:flex;align-items:center;justify-content:center;padding:0;border:1px solid rgba(255,255,255,.18);border-radius:6px;background:rgba(8,8,8,.55);color:#fff;font-size:26px;line-height:1;transition:border-color .18s,color .18s}
@@ -213,12 +226,26 @@ dialog[open]{animation:dialogIn .22s var(--ease)}
 .prompt-head{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:8px}
 .prompt-head .mono{font:10px/1 var(--mono);letter-spacing:.12em;color:var(--fg-3)}
 #vprompt{margin:0;padding:14px;max-height:36vh;overflow:auto;white-space:pre-wrap;word-break:break-word;background:var(--surface);border:1px solid var(--line-soft);border-radius:10px;font:13px/1.85 var(--sans);color:oklch(0.93 0.006 85)}
-.panel-acts{display:flex;gap:8px;align-items:stretch;margin-top:14px}
-.copy-main{flex:1;padding:11px 12px;border:0;border-radius:8px;background:var(--accent);color:var(--dark);font:inherit;font-size:13px;font-weight:600;letter-spacing:.02em;transition:background .18s}
-.copy-main:hover{background:var(--accent-2)}
-.copy-main.is-ok{background:var(--ok)}
-.ghost-link{display:inline-flex;align-items:center;justify-content:center;padding:11px 12px;border:1px solid var(--line);border-radius:8px;color:var(--fg);text-decoration:none;font-size:12.5px;white-space:nowrap;transition:border-color .18s,color .18s}
-.ghost-link:hover{border-color:var(--accent);color:var(--accent)}
+.panel-acts{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:10px;margin-top:16px}
+.copy-main{min-height:44px;padding:0 14px;border:1px solid var(--accent);border-radius:9px;background:var(--accent);color:var(--dark);font:inherit;font-size:13.5px;font-weight:700;letter-spacing:.02em;box-shadow:0 0 16px oklch(0.80 0.075 80 / .30);transition:background .16s ease,box-shadow .16s ease,transform .14s ease,opacity .16s ease}
+.copy-main:hover:not(:disabled){background:var(--accent-2);box-shadow:0 0 22px oklch(0.84 0.08 80 / .48);transform:translateY(-1px)}
+.copy-main:active:not(:disabled){transform:translateY(1px)}
+.copy-main:disabled{opacity:.5;cursor:not-allowed;transform:none;box-shadow:none}
+.copy-main.is-ok{background:var(--ok);border-color:var(--ok);box-shadow:none}
+.reroll-btn{min-height:44px;display:inline-flex;align-items:center;justify-content:center;gap:7px;padding:0 14px;border:1px solid oklch(0.50 0.012 75);border-radius:9px;background:linear-gradient(180deg,oklch(0.285 0.010 75),oklch(0.235 0.008 75));color:var(--fg);font:inherit;font-size:13.5px;font-weight:700;white-space:nowrap;box-shadow:0 1px 0 rgba(255,255,255,.10) inset,0 4px 12px rgba(0,0,0,.35);transition:border-color .16s ease,background .16s ease,color .16s ease,transform .14s ease,box-shadow .16s ease,opacity .16s ease}
+.reroll-btn:hover:not(:disabled){border-color:var(--accent);background:linear-gradient(180deg,oklch(0.32 0.015 78),oklch(0.25 0.010 75));color:var(--accent-2);box-shadow:0 1px 0 rgba(255,255,255,.12) inset,0 6px 16px rgba(0,0,0,.42);transform:translateY(-1px)}
+.reroll-btn:active:not(:disabled){transform:translateY(1px);box-shadow:0 1px 4px rgba(0,0,0,.45)}
+.reroll-btn:disabled{opacity:.48;cursor:not-allowed;transform:none}
+.reroll-btn .ico{display:inline-flex;align-items:center;justify-content:center;transition:transform .35s var(--ease)}
+.reroll-btn:hover:not(:disabled) .ico{transform:rotate(45deg)}
+.reroll-btn.is-spin .ico{animation:spinLoop .55s linear infinite}
+@keyframes spinLoop{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
+.panel-subacts{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:10px}
+.history-btn{display:inline-flex;align-items:center;gap:6px;min-height:34px;padding:0 10px;border:1px solid transparent;border-radius:7px;background:transparent;color:var(--fg-2);font:inherit;font-size:12.5px;font-weight:600;transition:color .16s ease,border-color .16s ease,background .16s ease}
+.history-btn:hover:not(:disabled){color:var(--accent-2);background:var(--surface);border-color:var(--line)}
+.history-btn:disabled{opacity:.4;cursor:not-allowed}
+.ghost-link{display:inline-flex;align-items:center;justify-content:center;gap:5px;min-height:34px;padding:0 12px;margin-left:auto;border:1px solid var(--line);border-radius:7px;background:transparent;color:var(--fg-2);text-decoration:none;font-size:12px;white-space:nowrap;transition:border-color .16s ease,color .16s ease,background .16s ease}
+.ghost-link:hover{border-color:var(--accent);color:var(--accent-2);background:var(--surface)}
 .keyhint{margin:16px 0 0;text-align:center;font:9.5px/1.5 var(--mono);letter-spacing:.1em;color:var(--fg-3)}
 
 .toast{position:fixed;left:50%;bottom:28px;z-index:var(--z-toast);transform:translate(-50%,10px);padding:8px 16px;border-radius:999px;background:var(--accent);color:var(--dark);font-size:12.5px;font-weight:500;opacity:0;pointer-events:none;transition:opacity .2s,transform .2s var(--ease)}
@@ -362,12 +389,16 @@ dialog[open]{animation:dialogIn .22s var(--ease)}
 
 <dialog id="dlg" aria-labelledby="vtitle" aria-modal="true">
   <div class="viewer">
-    <div class="stage">
+    <div class="stage" id="vstage">
+      <img class="stage-ambient" id="vambient" alt="" aria-hidden="true">
       <div class="stage-top">
         <span class="mono" id="vno"></span>
+        <span class="roll-pill" id="vroll" hidden aria-live="polite"><span class="rdot" aria-hidden="true"></span><span id="vrollText">SHUFFLING</span></span>
         <button class="iconbtn" id="vclose" type="button" aria-label="关闭详情">×</button>
       </div>
-      <div class="stage-img"><img id="vimg" alt=""></div>
+      <div class="stage-img" id="vstageImg">
+        <img id="vimg" alt="">
+      </div>
       <button class="nav prev" id="vprev" type="button" aria-label="上一张">‹</button>
       <button class="nav next" id="vnext" type="button" aria-label="下一张">›</button>
       <div class="stage-bottom">
@@ -375,7 +406,7 @@ dialog[open]{animation:dialogIn .22s var(--ease)}
         <div class="img-count" id="vcount" aria-live="polite" hidden></div>
       </div>
     </div>
-    <aside class="panel">
+    <aside class="panel" id="vpanel">
       <div class="panel-scroll">
         <div class="panel-head">
           <span class="mono" id="vcat"></span>
@@ -387,9 +418,19 @@ dialog[open]{animation:dialogIn .22s var(--ease)}
         <pre id="vprompt"></pre>
         <div class="panel-acts">
           <button class="copy-main" id="vcopy" type="button">复制提示词</button>
+          <button class="reroll-btn" id="vreroll" type="button" title="从当前筛选结果再随机摇一张 (快捷键 R)">
+            <span class="ico" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M21 2v6h-6"/><path d="M21 13a9 9 0 1 1-2.64-6.36L21 8"/></svg></span>
+            <span>再摇一次</span>
+          </button>
+        </div>
+        <div class="panel-subacts">
+          <button class="history-btn" id="vback" type="button" hidden title="回到上一张摇到的作品">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/><path d="M12 7v5l3 2"/></svg>
+            <span id="vbackText">回看</span>
+          </button>
           <a id="vopen" class="ghost-link" target="_blank" rel="noopener">打开图片 ↗</a>
         </div>
-        <p class="keyhint">← → 切换图片 · ESC 关闭</p>
+        <p class="keyhint">← → 切换图片 · R 再摇一次 · ESC 关闭</p>
       </div>
     </aside>
   </div>
@@ -418,8 +459,9 @@ var byId = function(id){ return document.getElementById(id); };
 var grid = byId('grid'), catsEl = byId('cats'), subEl = byId('sub'), qEl = byId('q'), qclearEl = byId('qclear');
 var facetPanel = byId('facetPanel'), resultsEl = byId('results'), emptyEl = byId('empty'), moreEl = byId('more');
 var randomEl = byId('random'), resetEl = byId('reset'), toastEl = byId('toast');
-var dlg = byId('dlg'), vimg = byId('vimg'), vtitle = byId('vtitle'), vmeta = byId('vmeta'), vprompt = byId('vprompt');
-var vopen = byId('vopen'), vcopy = byId('vcopy'), vclose = byId('vclose'), vcloseSide = byId('vcloseSide');
+var dlg = byId('dlg'), vstage = byId('vstage'), vambient = byId('vambient'), vpanel = byId('vpanel'), vroll = byId('vroll'), vrollText = byId('vrollText');
+var vimg = byId('vimg'), vtitle = byId('vtitle'), vmeta = byId('vmeta'), vprompt = byId('vprompt');
+var vopen = byId('vopen'), vcopy = byId('vcopy'), vreroll = byId('vreroll'), vback = byId('vback'), vbackText = byId('vbackText'), vclose = byId('vclose'), vcloseSide = byId('vcloseSide');
 var vprev = byId('vprev'), vnext = byId('vnext'), vcount = byId('vcount'), vfilm = byId('vfilm');
 var vno = byId('vno'), vcat = byId('vcat'), vchars = byId('vchars');
 var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -464,6 +506,11 @@ var currentWork = null;
 var currentImages = [];
 var currentImageIndex = 0;
 var lastTrigger = null;
+var rollSession = 0;
+var rollTimer = 0;
+var landTimer = 0;
+var isRolling = false;
+var rollHistory = [];
 var isComposing = false;
 var searchTimer = 0;
 var shardRefreshTimer = 0;
@@ -967,6 +1014,7 @@ function setViewerImage(index){
   };
   vimg.src = primarySrc;
   if (vimg.complete && vimg.naturalWidth) vimg.classList.remove('is-loading');
+  vambient.src = entry.thumb;
   vopen.href = primarySrc;
   vcount.hidden = currentImages.length < 2;
   vcount.textContent = currentImages.length > 1 ? (currentImageIndex + 1) + ' / ' + currentImages.length : '';
@@ -992,8 +1040,45 @@ function addMeta(label, value){
   var dd = document.createElement('dd'); dd.textContent = value;
   wrap.append(dt, dd); vmeta.appendChild(wrap);
 }
-function openViewer(work, trigger){
-  currentWork = work; lastTrigger = trigger || null;
+function cancelRoll(){
+  rollSession++;
+  isRolling = false;
+  window.clearTimeout(rollTimer); rollTimer = 0;
+  window.clearTimeout(landTimer); landTimer = 0;
+  dlg.classList.remove('is-rolling', 'is-winner');
+  vstage.classList.remove('is-rolling', 'is-winner');
+  vpanel.classList.remove('is-rolling');
+  vimg.classList.remove('is-landed');
+  vreroll.classList.remove('is-spin');
+  vroll.classList.remove('is-done');
+  vroll.hidden = true;
+  syncRollHistoryBtn();
+}
+function syncRollHistoryBtn(){
+  var canBack = !isRolling && rollHistory.length > 1;
+  vback.hidden = !canBack;
+  vback.disabled = !canBack;
+  if (canBack) vbackText.textContent = '回看 (' + (rollHistory.length - 1) + ')';
+}
+function syncRerollState(){
+  var pool = filteredWorks.length ? filteredWorks : baseFilter();
+  vreroll.disabled = isRolling || pool.length < 2;
+  vreroll.title = pool.length < 2 ? '当前筛选仅 1 条作品' : '从当前筛选结果再随机摇一张 (快捷键 R)';
+  syncRollHistoryBtn();
+}
+function renderQuickMeta(work){
+  vmeta.replaceChildren();
+  addMeta('分类', work.category);
+  addMeta('小类', work.subcategory);
+  addMeta('画幅', work.width && work.height ? work.width + ' × ' + work.height : '');
+  addMeta('编号', '#' + work.seq);
+  if (work.model) addMeta('模型', work.model);
+  if (work.date) addMeta('日期', work.date);
+  if (work.likes !== undefined) addMeta('热度', '♥ ' + formatCount(work.likes));
+  addMeta('图数', (1 + (Array.isArray(work.extraImages) ? work.extraImages.length : 0)) + ' 张');
+}
+function populateViewer(work){
+  currentWork = work;
   currentImages = imageEntries(work);
   vtitle.textContent = work.title || '未命名作品';
   vno.textContent = 'No. ' + String(work.seq).padStart(3, '0');
@@ -1033,12 +1118,197 @@ function openViewer(work, trigger){
   if (work.date) addMeta('日期', work.date);
   if (work.likes !== undefined) addMeta('热度', '♥ ' + formatCount(work.likes));
   addMeta('图数', currentImages.length + ' 张');
+  syncRerollState();
   buildFilm();
   setViewerImage(0);
-  dlg.showModal();
-  vclose.focus();
 }
-function closeViewer(){ if (dlg.open) dlg.close(); }
+function openViewer(work, trigger){
+  cancelRoll();
+  rollHistory = [];
+  if (!dlg.open) lastTrigger = trigger || null;
+  populateViewer(work);
+  if (!dlg.open) { dlg.showModal(); vclose.focus(); }
+}
+function pickSpotlightPool(pool, excludeWork, count){
+  var targetPool = (pool.length > 1 && excludeWork) ? pool.filter(function(w){ return w !== excludeWork; }) : pool;
+  var target = targetPool[Math.floor(Math.random() * targetPool.length)];
+  var used = new Set([target.id]);
+  if (excludeWork) used.add(excludeWork.id);
+  var picks = [];
+  // 优先混入当前已加载缓存的缩略图，开摇首帧 0 延迟展示
+  var warm = [];
+  for (var r = 0; r < renderedCards.length && warm.length < 40; r++) {
+    var rw = renderedCards[r].work;
+    if (!used.has(rw.id)) warm.push(rw);
+  }
+  var warmCount = Math.min(8, warm.length, count);
+  for (var i = 0; i < warmCount; i++) {
+    var wi = Math.floor(Math.random() * warm.length);
+    var p = warm.splice(wi, 1)[0];
+    used.add(p.id);
+    picks.push(p);
+  }
+  var guard = 0;
+  while (picks.length < count && used.size < pool.length && guard < 160) {
+    guard++;
+    var cand = pool[Math.floor(Math.random() * pool.length)];
+    if (!used.has(cand.id)) { used.add(cand.id); picks.push(cand); }
+  }
+  return {picks: picks, target: target};
+}
+function preloadThumb(src){
+  return new Promise(function(resolve){
+    var im = new Image();
+    im.decoding = 'async';
+    var settled = false;
+    var done = function(ok){ if (settled) return; settled = true; resolve(ok); };
+    im.onload = function(){ done(true); };
+    im.onerror = function(){ done(false); };
+    im.src = src;
+    if (im.complete && im.naturalWidth) done(true);
+  });
+}
+function rollRandom(trigger){
+  var pool = filteredWorks.length ? filteredWorks : baseFilter();
+  if (!pool.length) return;
+  if (isRolling) return;
+  var wasOpen = dlg.open;
+  var prevWork = wasOpen ? currentWork : null;
+  if (!wasOpen) {
+    lastTrigger = trigger || null;
+    rollHistory = [];
+  } else if (prevWork && (!rollHistory.length || rollHistory[rollHistory.length - 1] !== prevWork)) {
+    rollHistory.push(prevWork);
+  }
+  cancelRoll();
+  if (reduceMotion || pool.length === 1) {
+    var singlePool = (pool.length > 1 && prevWork) ? pool.filter(function(w){ return w !== prevWork; }) : pool;
+    var chosen = singlePool[Math.floor(Math.random() * singlePool.length)];
+    rollHistory.push(chosen);
+    populateViewer(chosen);
+    dlg.classList.add('is-winner');
+    vstage.classList.add('is-winner');
+    if (!dlg.open) { dlg.showModal(); vreroll.focus(); }
+    return;
+  }
+
+  // 严格对标参考站实测 3.1s 节奏曲线：
+  // 1) 前 2.0s 恒定高频巡航（30 帧 × 66ms，不提前泄气，强节奏感）
+  // 2) 最后 ~1.1s 急刹减速（82 -> 98 -> 122 -> 158 -> 215 -> 335ms）-> 停前最后一刻干脆翻到最终目标！
+  var delays = [
+    66, 66, 66, 66, 66, 66, 66, 66, 66, 66,
+    66, 66, 66, 66, 66, 66, 66, 66, 66, 66,
+    66, 66, 66, 66, 66, 66, 66, 66, 66, 66,
+    82, 98, 122, 158, 215, 335
+  ];
+  var picked = pickSpotlightPool(pool, prevWork, 28);
+  var targetWork = picked.target;
+  var allPreload = picked.picks.concat([targetWork]);
+
+  var session = ++rollSession;
+  isRolling = true;
+  currentWork = null;
+  currentImages = [];
+  dlg.classList.remove('is-winner');
+  dlg.classList.add('is-rolling');
+  vstage.classList.remove('is-winner');
+  vstage.classList.add('is-rolling');
+  vpanel.classList.add('is-rolling');
+  vreroll.classList.add('is-spin');
+  syncRerollState();
+  vroll.classList.remove('is-done');
+  vrollText.textContent = '3 秒随机选中中…';
+  vroll.hidden = false;
+  vfilm.hidden = true;
+  vcount.hidden = true;
+  vprev.disabled = true;
+  vnext.disabled = true;
+  vcopy.disabled = true;
+  vcopy.classList.remove('is-ok');
+  vcopy.textContent = '抽选中…';
+  vchars.textContent = '';
+
+  function showInterim(w){
+    var thumbSrc = assetPath(w.thumb);
+    vimg.onload = null;
+    vimg.onerror = null;
+    vimg.classList.remove('is-loading', 'is-landed');
+    vimg.alt = w.title || '随机切换中';
+    vimg.src = thumbSrc;
+    vambient.src = thumbSrc;
+    vno.textContent = 'No. ' + String(w.seq).padStart(3, '0');
+    vcat.textContent = [w.category, w.subcategory].filter(Boolean).join(' / ');
+    vtitle.textContent = w.title || '未命名作品';
+    renderQuickMeta(w);
+    vchars.textContent = w.promptLen ? w.promptLen + ' 字' : '';
+    vprompt.textContent = w.excerpt ? (w.excerpt + '…') : '正在从 ' + formatCount(pool.length) + ' 条作品中随机翻牌…';
+  }
+
+  // 开摇瞬间立即展示首张已缓存作品，杜绝空白帧
+  var firstShow = prevWork || picked.picks[0] || targetWork;
+  if (!wasOpen && firstShow) showInterim(firstShow);
+  if (!dlg.open) dlg.showModal();
+
+  // 并行预加载本轮途经缩略图 + 目标图（最多等 280ms），确保切帧全是有图实拍不闪烁
+  var readyMap = Object.create(null);
+  var preloadAll = allPreload.map(function(w){
+    return preloadThumb(assetPath(w.thumb)).then(function(ok){ if (ok) readyMap[w.id] = true; });
+  });
+  var warmWait = Promise.race([
+    Promise.all(preloadAll),
+    new Promise(function(resolve){ window.setTimeout(resolve, 280); })
+  ]);
+
+  warmWait.then(function(){
+    if (session !== rollSession || !dlg.open) return;
+    var readyPool = [];
+    for (var i = 0; i < picked.picks.length; i++) {
+      if (readyMap[picked.picks[i].id]) readyPool.push(picked.picks[i]);
+    }
+    if (!readyPool.length) readyPool = picked.picks.length ? picked.picks : [targetWork];
+    var trail = [];
+    for (var k = 0; k < delays.length; k++) trail.push(readyPool[k % readyPool.length]);
+    // 保证倒数第二张（停前悬念帧）绝不等于最终目标，确保“停之前最后再变一次”
+    if (trail.length && trail[trail.length - 1].id === targetWork.id && readyPool.length > 1) {
+      trail[trail.length - 1] = readyPool[0].id === targetWork.id ? readyPool[1] : readyPool[0];
+    }
+    trail.push(targetWork);
+
+    function step(idx){
+      if (session !== rollSession || !dlg.open) return;
+      var item = trail[idx];
+      var isLast = idx >= trail.length - 1;
+      if (!isLast) {
+        showInterim(item);
+        if (idx >= trail.length - 4) vrollText.textContent = '即将锁定…';
+        rollTimer = window.setTimeout(function(){ step(idx + 1); }, delays[idx] || 180);
+        return;
+      }
+      // 停前最后一变 -> 干脆锁定最终作品，点亮古铜金边框 + 双层外发光光晕
+      isRolling = false;
+      rollTimer = 0;
+      rollHistory.push(item);
+      if (rollHistory.length > 30) rollHistory.shift();
+      dlg.classList.remove('is-rolling');
+      dlg.classList.add('is-winner');
+      vstage.classList.remove('is-rolling');
+      vstage.classList.add('is-winner');
+      vpanel.classList.remove('is-rolling');
+      vreroll.classList.remove('is-spin');
+      populateViewer(item);
+      vroll.classList.add('is-done');
+      vrollText.textContent = 'LOCKED · 已选中';
+      if (document.activeElement !== vreroll) vreroll.focus();
+      landTimer = window.setTimeout(function(){
+        if (session !== rollSession) return;
+        vroll.hidden = true;
+        vroll.classList.remove('is-done');
+      }, 1100);
+    }
+    step(0);
+  });
+}
+function closeViewer(){ cancelRoll(); if (dlg.open) dlg.close(); }
 function copyPrompt(){
   if (!currentWork) return;
   var work = currentWork;
@@ -1147,28 +1417,40 @@ resetEl.addEventListener('click', function(){
   cancelIrrelevantShards(); renderCategories(); fillSubs(); syncUrl(true); applyFilters(); qEl.focus();
 });
 randomEl.addEventListener('click', function(){
-  var pool = filteredWorks.length ? filteredWorks : baseFilter();
-  if (!pool.length) return;
   randomEl.classList.add('is-spin');
   window.setTimeout(function(){ randomEl.classList.remove('is-spin'); }, 460);
-  var work = pool[Math.floor(Math.random() * pool.length)];
-  openViewer(work, randomEl);
+  rollRandom(randomEl);
 });
 moreEl.addEventListener('click', function(){ state.visibleCount += PAGE_SIZE; renderGrid(false); });
 vclose.addEventListener('click', closeViewer);
 vcloseSide.addEventListener('click', closeViewer);
-vprev.addEventListener('click', function(){ setViewerImage(currentImageIndex - 1); });
-vnext.addEventListener('click', function(){ setViewerImage(currentImageIndex + 1); });
+vprev.addEventListener('click', function(){ if (!isRolling) setViewerImage(currentImageIndex - 1); });
+vnext.addEventListener('click', function(){ if (!isRolling) setViewerImage(currentImageIndex + 1); });
 vcopy.addEventListener('click', copyPrompt);
+vreroll.addEventListener('click', function(){ rollRandom(vreroll); });
+vback.addEventListener('click', function(){
+  if (isRolling || rollHistory.length < 2) return;
+  rollHistory.pop();
+  var prev = rollHistory[rollHistory.length - 1];
+  if (!prev) return;
+  populateViewer(prev);
+  dlg.classList.add('is-winner');
+  vstage.classList.add('is-winner');
+  syncRollHistoryBtn();
+});
 dlg.addEventListener('click', function(event){ if (event.target === dlg) closeViewer(); });
-dlg.addEventListener('close', function(){ if (lastTrigger && typeof lastTrigger.focus === 'function') lastTrigger.focus(); });
+dlg.addEventListener('close', function(){ cancelRoll(); if (lastTrigger && typeof lastTrigger.focus === 'function') lastTrigger.focus(); });
 document.addEventListener('keydown', function(event){
   if (!dlg.open) {
     if (event.key === '/' && !isTypingTarget(event.target)) { event.preventDefault(); qEl.focus(); }
     return;
   }
-  if (event.key === 'ArrowLeft') { event.preventDefault(); setViewerImage(currentImageIndex - 1); }
-  if (event.key === 'ArrowRight') { event.preventDefault(); setViewerImage(currentImageIndex + 1); }
+  if (event.key === 'ArrowLeft' && !isRolling) { event.preventDefault(); setViewerImage(currentImageIndex - 1); }
+  if (event.key === 'ArrowRight' && !isRolling) { event.preventDefault(); setViewerImage(currentImageIndex + 1); }
+  if ((event.key === 'r' || event.key === 'R') && !event.ctrlKey && !event.metaKey && !event.altKey && !isTypingTarget(event.target)) {
+    event.preventDefault();
+    rollRandom(vreroll);
+  }
 });
 })();
 </script>
