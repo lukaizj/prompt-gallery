@@ -64,5 +64,11 @@
   "slug": "architecture",
   "count": 64,
   "file": "architecture.json"
+ },
+ {
+  "name": "画风图鉴",
+  "slug": "styles",
+  "count": 32,
+  "file": "styles.json"
  }
 ]

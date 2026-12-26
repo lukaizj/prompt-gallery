@@ -8,3 +8,4 @@ images/*.jpg
 images/*.jpeg
 images/*.webp
 images/extra/
+!images/fa-*

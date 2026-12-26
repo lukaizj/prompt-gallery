@@ -6,8 +6,8 @@
   <p><b>为灵感而编的 AI 图像与提示词档案</b></p>
   <p>
     <a href="https://github.com/lukaizj/prompt-gallery/stargazers"><img src="https://img.shields.io/github/stars/lukaizj/prompt-gallery?style=flat-square&label=Stars&color=c9a96e&labelColor=181614" alt="GitHub Stars"></a>
-    <img src="https://img.shields.io/badge/Prompts-7%2C531-c9a96e?style=flat-square&labelColor=181614" alt="7,531 Prompts">
-    <img src="https://img.shields.io/badge/Categories-11%20%E5%A4%A7%E7%B1%BB%20%C2%B7%2081%20%E5%B0%8F%E7%B1%BB-44403c?style=flat-square&labelColor=181614" alt="11 大类 · 81 小类">
+    <img src="https://img.shields.io/badge/Prompts-7%2C563-c9a96e?style=flat-square&labelColor=181614" alt="7,563 Prompts">
+    <img src="https://img.shields.io/badge/Categories-12%20%E5%A4%A7%E7%B1%BB%20%C2%B7%2087%20%E5%B0%8F%E7%B1%BB-44403c?style=flat-square&labelColor=181614" alt="12 大类 · 87 小类">
     <img src="https://img.shields.io/badge/Status-%E6%8C%81%E7%BB%AD%E6%9B%B4%E6%96%B0-44403c?style=flat-square&labelColor=181614" alt="持续更新">
   </p>
   <p>
@@ -37,17 +37,18 @@
 </p>
 
 <p align="center">
-  <sub>收录 7,531 张 AI 图像与完整可复制提示词，适合找创作灵感、对照构图风格，或按分类导出结构化数据做二次开发。</sub>
+  <sub>收录 7,563 张 AI 图像与完整可复制提示词，适合找创作灵感、对照构图风格，或按分类导出结构化数据做二次开发。</sub>
 </p>
 
 ---
 
 ## 核心特性
 
-- **清晰分类与多维标签**：11 大类、81 种小类左侧索引；性感写真支持「场景 / 穿搭 / 风格 / 构图」四维组合筛选。
+- **清晰分类与多维标签**：12 大类、87 种小类左侧索引；性感写真支持「场景 / 穿搭 / 风格 / 构图」四维组合筛选。
 - **不跳动的自然瀑布流**：最短列自适应排布，加载更多 0 重排；悬停卡片即可预览并一键复制 Prompt。
 - **全库极速检索**：按 `/` 快捷键直达搜索，标题秒级过滤，提示词按分类并发加载分片，支持浏览器前进/后退记忆。
-- **轻量首屏体验**：全量 7,531 张缩略图统一 WebP + 紧凑字典索引，弱网环境下也能先看图再按需拉取正文。
+- **轻量首屏体验**：全量 7,563 张缩略图统一 WebP + 紧凑字典索引，弱网环境下也能先看图再按需拉取正文。
+- **视频画风图鉴**：新增 32 种 AI 视频画风，含中英文名、关键词、色板与通用风格 / 画面 / 视频动态 / 负面提示词。
 - **随机翻牌与多图预览**：一键从当前筛选结果里抽卡找灵感；多图作品配备底部胶片条，支持键盘 `←` `→` 切换与 `ESC` 关闭。
 - **开箱即用的结构化数据**：同时提供全量 JSON、按分类拆分的独立 JSON、CSV 清单与单条 TXT，方便直接接入工作流。
 
@@ -65,12 +66,15 @@
     <td align="center" width="16.6%"><a href="https://lukaizj.github.io/prompt-gallery/site/index.html?cat=%E6%8F%92%E7%94%BB%E8%89%BA%E6%9C%AF"><b>插画艺术</b></a><br><sub>465</sub></td>
   </tr>
   <tr>
-    <td align="center"><a href="https://lukaizj.github.io/prompt-gallery/site/index.html?cat=%E5%85%B6%E4%BB%96"><b>其他</b></a><br><sub>199</sub></td>
-    <td align="center"><a href="https://lukaizj.github.io/prompt-gallery/site/index.html?cat=%E4%BA%A7%E5%93%81%E7%94%B5%E5%95%86"><b>产品电商</b></a><br><sub>137</sub></td>
-    <td align="center"><a href="https://lukaizj.github.io/prompt-gallery/site/index.html?cat=%E8%BD%A6%E8%BE%86%E6%9C%BA%E6%A2%B0"><b>车辆机械</b></a><br><sub>107</sub></td>
-    <td align="center"><a href="https://lukaizj.github.io/prompt-gallery/site/index.html?cat=%E6%B8%B8%E6%88%8F"><b>游戏</b></a><br><sub>88</sub></td>
-    <td align="center"><a href="https://lukaizj.github.io/prompt-gallery/site/index.html?cat=%E5%BB%BA%E7%AD%91%E7%A9%BA%E9%97%B4"><b>建筑空间</b></a><br><sub>64</sub></td>
-    <td align="center"><a href="https://lukaizj.github.io/prompt-gallery/"><b>全部作品 ↗</b></a><br><sub>7,531</sub></td>
+    <td align="center" width="16.6%"><a href="https://lukaizj.github.io/prompt-gallery/site/index.html?cat=%E5%85%B6%E4%BB%96"><b>其他</b></a><br><sub>199</sub></td>
+    <td align="center" width="16.6%"><a href="https://lukaizj.github.io/prompt-gallery/site/index.html?cat=%E4%BA%A7%E5%93%81%E7%94%B5%E5%95%86"><b>产品电商</b></a><br><sub>137</sub></td>
+    <td align="center" width="16.6%"><a href="https://lukaizj.github.io/prompt-gallery/site/index.html?cat=%E8%BD%A6%E8%BE%86%E6%9C%BA%E6%A2%B0"><b>车辆机械</b></a><br><sub>107</sub></td>
+    <td align="center" width="16.6%"><a href="https://lukaizj.github.io/prompt-gallery/site/index.html?cat=%E6%B8%B8%E6%88%8F"><b>游戏</b></a><br><sub>88</sub></td>
+    <td align="center" width="16.6%"><a href="https://lukaizj.github.io/prompt-gallery/site/index.html?cat=%E5%BB%BA%E7%AD%91%E7%A9%BA%E9%97%B4"><b>建筑空间</b></a><br><sub>64</sub></td>
+    <td align="center" width="16.6%"><a href="https://lukaizj.github.io/prompt-gallery/site/index.html?cat=%E7%94%BB%E9%A3%8E%E5%9B%BE%E9%89%B4"><b>画风图鉴</b></a><br><sub>32</sub></td>
+  </tr>
+  <tr>
+    <td align="center" colspan="6"><a href="https://lukaizj.github.io/prompt-gallery/"><b>全部作品 ↗</b></a> <sub>7,563</sub></td>
   </tr>
 </table>
 
@@ -80,8 +84,8 @@
 
 | 路径 | 说明 |
 | :--- | :--- |
-| [`data/by-category/`](data/by-category/) | 按 11 大类拆分的独立 JSON（如 `poster.json` 海报设计、`product.json` 产品电商），按需只取一类 |
-| [`data/works.json`](data/works.json) | 全量 7,531 条作品的完整元数据与提示词 |
+| [`data/by-category/`](data/by-category/) | 按 12 大类拆分的独立 JSON（如 `poster.json` 海报设计、`product.json` 产品电商、`styles.json` 画风图鉴），按需只取一类 |
+| [`data/works.json`](data/works.json) | 全量 7,563 条作品的完整元数据与提示词 |
 | [`data/catalog.csv`](data/catalog.csv) | 轻量目录清单（标题、分类、尺寸、模型、日期等），适合表格检索与统计 |
 | [`items/`](items/) | 按作品 ID 拆分的单条 `.json` 元数据与 `.txt` 纯文本提示词 |
 | [原图 Release](https://github.com/lukaizj/prompt-gallery/releases/tag/originals-2026-12-24) | 完整高分辨率原图归档（在线页面默认加载 WebP 缩略图以保证速度） |

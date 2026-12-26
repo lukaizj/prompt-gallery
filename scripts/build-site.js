@@ -20,7 +20,7 @@ const RELEASE_TAG = 'originals-2026-12-24';
 
 const CAT_SLUG = {
   '人像写真':'portrait', '动漫二次元':'anime', '海报设计':'poster', '性感写真':'sexy', '随手拍':'snapshot',
-  '插画艺术':'illustration', '其他':'other', '产品电商':'product', '车辆机械':'vehicle', '游戏':'game', '建筑空间':'architecture'
+  '插画艺术':'illustration', '其他':'other', '产品电商':'product', '车辆机械':'vehicle', '游戏':'game', '建筑空间':'architecture', '画风图鉴':'styles'
 };
 
 // 字典压缩表：消除重复字符串与可推导路径，大幅减小 site/works.js 体积

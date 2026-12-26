@@ -1,7 +1,7 @@
 {
- "total": 7531,
- "withPrompt": 7530,
- "promptChars": 8372551,
+ "total": 7563,
+ "withPrompt": 7562,
+ "promptChars": 8400410,
  "categories": {
   "人像写真": 2581,
   "动漫二次元": 1414,
@@ -13,14 +13,15 @@
   "产品电商": 137,
   "车辆机械": 107,
   "游戏": 88,
-  "建筑空间": 64
+  "建筑空间": 64,
+  "画风图鉴": 32
  },
- "subcategories": 81,
+ "subcategories": 87,
  "images": {
-  "main": 7531,
-  "thumbs": 7531,
-  "extra": 2491,
-  "extraThumbs": 2680,
+  "main": 7563,
+  "thumbs": 7563,
+  "extra": 2492,
+  "extraThumbs": 2681,
   "extraMissing": 189
  }
 }
