@@ -327,15 +327,15 @@ select:hover{border-color:var(--line-2)}
 dialog{width:min(1240px,96vw);max-width:none;max-height:92vh;margin:auto;padding:0;border:1px solid var(--line);border-radius:14px;background:var(--bg-2);color:var(--fg);overflow:hidden;transition:border-color .38s var(--ease),box-shadow .45s var(--ease)}
 dialog.is-rolling{border-color:var(--line-2);box-shadow:0 24px 72px rgba(0,0,0,.62)}
 dialog.is-winner{border-color:oklch(0.84 0.11 80 / .92);box-shadow:0 0 0 1px oklch(0.84 0.11 80 / .45),0 0 36px oklch(0.82 0.11 80 / .42),0 0 80px oklch(0.80 0.09 80 / .22),0 24px 72px rgba(0,0,0,.68)}
-dialog::backdrop{background:oklch(0.07 0.004 75 / .86);backdrop-filter:blur(8px)}
+dialog::backdrop{background:oklch(0.06 0.004 75 / .90)}
 dialog[open]{animation:dialogIn .22s var(--ease)}
 @keyframes dialogIn{from{opacity:0;transform:translateY(8px) scale(.985)}to{opacity:1;transform:none}}
 .viewer{display:grid;grid-template-columns:minmax(0,1fr) 400px;height:min(88vh,920px);min-height:0}
-.stage{position:relative;display:flex;align-items:center;justify-content:center;min-width:0;min-height:0;overflow:hidden;background:#070706}
-.stage-ambient{position:absolute;left:50%;top:50%;width:220px;height:220px;margin:-110px 0 0 -110px;filter:blur(16px) saturate(210%) brightness(.55);opacity:.62;transform:scale(6.2);pointer-events:none;z-index:0;will-change:opacity;transition:opacity .22s ease}
-.stage.is-rolling .stage-ambient{opacity:.66}
-.stage.is-winner .stage-ambient{opacity:.82}
-.stage::after{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:radial-gradient(ellipse 75% 75% at 50% 50%,transparent 32%,rgba(5,5,5,.65) 100%)}
+.stage{position:relative;display:flex;align-items:center;justify-content:center;min-width:0;min-height:0;overflow:hidden;background:#070706;contain:layout paint}
+.stage-ambient{position:absolute;inset:0;width:100%;height:100%;opacity:.48;pointer-events:none;z-index:0;transition:opacity .22s ease}
+.stage.is-rolling .stage-ambient{opacity:.52}
+.stage.is-winner .stage-ambient{opacity:.68}
+.stage::after{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:radial-gradient(ellipse 72% 72% at 50% 50%,rgba(7,7,6,.18) 25%,rgba(5,5,5,.82) 100%)}
 .stage-img{position:absolute;inset:0;z-index:2;display:flex;align-items:center;justify-content:center;padding:46px 54px 78px}
 .stage-img img{max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain;border-radius:6px;box-shadow:0 16px 48px rgba(0,0,0,.55);transition:opacity .16s var(--ease)}
 .stage-img canvas.stage-canvas{display:block;max-width:100%;max-height:100%;pointer-events:none}
@@ -347,7 +347,9 @@ dialog[open]{animation:dialogIn .22s var(--ease)}
 .roll-pill.is-done{border-color:oklch(0.84 0.08 80 / .72);color:var(--accent-2);box-shadow:0 0 18px oklch(0.80 0.075 80 / .28)}
 .roll-pill.is-done .rdot{background:var(--accent-2);box-shadow:0 0 10px oklch(0.84 0.08 80 / .95);animation:none}
 @keyframes rollPulse{from{opacity:.3;transform:scale(.8)}to{opacity:1;transform:scale(1.18)}}
-.panel.is-rolling #vprompt{opacity:.72}
+.panel.is-rolling h2{text-wrap:normal;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.panel.is-rolling .meta-grid dd{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.panel.is-rolling #vprompt{height:112px;overflow:hidden;opacity:.72}
 .iconbtn{width:32px;height:32px;display:inline-flex;align-items:center;justify-content:center;padding:0;border:1px solid rgba(255,255,255,.22);border-radius:50%;background:rgba(8,8,8,.55);color:#fff;font-size:18px;line-height:1;pointer-events:auto;transition:border-color .18s,color .18s}
 .iconbtn:hover{border-color:var(--accent);color:var(--accent)}
 .nav{position:absolute;top:50%;transform:translateY(-50%);z-index:4;width:36px;height:52px;display:flex;align-items:center;justify-content:center;padding:0;border:1px solid rgba(255,255,255,.18);border-radius:6px;background:rgba(8,8,8,.55);color:#fff;font-size:26px;line-height:1;transition:border-color .18s,color .18s}
@@ -540,7 +542,7 @@ dialog[open]{animation:dialogIn .22s var(--ease)}
 <dialog id="dlg" aria-labelledby="vtitle" aria-modal="true">
   <div class="viewer">
     <div class="stage" id="vstage">
-      <canvas class="stage-ambient" id="vambient" width="64" height="64" aria-hidden="true"></canvas>
+      <canvas class="stage-ambient" id="vambient" width="14" height="14" aria-hidden="true"></canvas>
       <div class="stage-top">
         <span class="mono" id="vno"></span>
         <span class="roll-pill" id="vroll" hidden aria-live="polite"><span class="rdot" aria-hidden="true"></span><span id="vrollText">SHUFFLING</span></span>
@@ -660,19 +662,20 @@ var currentImages = [];
 var currentImageIndex = 0;
 var lastTrigger = null;
 var rollSession = 0;
+var rollRaf = 0;
 var rollTimer = 0;
-var rollWaveTimer = 0;
 var landTimer = 0;
 var isRolling = false;
 var rollHistory = [];
 var rollImgRefs = [];
 var loadedThumbMap = new Map();
 var lastRollIds = new Set();
+var prewarmActive = false;
 function cacheThumbImg(id, im){
   if (!im || !im.naturalWidth) return;
   if (loadedThumbMap.has(id)) loadedThumbMap.delete(id);
   loadedThumbMap.set(id, im);
-  if (loadedThumbMap.size > 240) {
+  if (loadedThumbMap.size > 260) {
     var oldest = loadedThumbMap.keys().next().value;
     if (oldest !== undefined) loadedThumbMap.delete(oldest);
   }
@@ -680,25 +683,24 @@ function cacheThumbImg(id, im){
 function drawAmbient(im){
   if (!vambientCtx || !im || !im.naturalWidth) return;
   try {
-    vambientCtx.clearRect(0, 0, 64, 64);
-    vambientCtx.drawImage(im, 0, 0, 64, 64);
+    // 14x14 画布交由 GPU 双线性放大铺满背景，零 blur 着色器开销、丝滑过渡氛围色
+    vambientCtx.drawImage(im, 0, 0, 14, 14);
   } catch (e) {}
 }
 function sizeRollCanvas(){
-  if (!vcanvas || !vctx || !vstageImg) return 1;
+  if (!vcanvas || !vctx || !vstageImg) return;
   var cs = window.getComputedStyle(vstageImg);
   var pw = (parseFloat(cs.paddingLeft) || 0) + (parseFloat(cs.paddingRight) || 0);
   var ph = (parseFloat(cs.paddingTop) || 0) + (parseFloat(cs.paddingBottom) || 0);
   var boxW = Math.max(120, Math.round(vstageImg.clientWidth - pw));
   var boxH = Math.max(120, Math.round(vstageImg.clientHeight - ph));
-  var dpr = Math.min(window.devicePixelRatio || 1, 2);
-  vcanvas.width = Math.round(boxW * dpr);
-  vcanvas.height = Math.round(boxH * dpr);
+  // 缩略图本身 <=720px，滚动期间用 1x 像素尺寸直接硬贴，避免 Retina 4 倍过度绘制
+  vcanvas.width = boxW;
+  vcanvas.height = boxH;
   vcanvas.style.width = boxW + 'px';
   vcanvas.style.height = boxH + 'px';
-  return dpr;
 }
-function drawRollCanvas(im, dpr){
+function drawRollCanvas(im){
   if (!vctx || !vcanvas || !im || !im.naturalWidth) return false;
   var nw = im.naturalWidth, nh = im.naturalHeight;
   var cw = vcanvas.width, ch = vcanvas.height;
@@ -706,22 +708,37 @@ function drawRollCanvas(im, dpr){
   var scale = Math.min(cw / nw, ch / nh);
   var dw = Math.round(nw * scale), dh = Math.round(nh * scale);
   var dx = Math.round((cw - dw) / 2), dy = Math.round((ch - dh) / 2);
-  var rad = Math.round(6 * (dpr || 1));
   try {
     vctx.clearRect(0, 0, cw, ch);
-    vctx.save();
-    vctx.beginPath();
-    vctx.moveTo(dx + rad, dy);
-    vctx.arcTo(dx + dw, dy, dx + dw, dy + dh, rad);
-    vctx.arcTo(dx + dw, dy + dh, dx, dy + dh, rad);
-    vctx.arcTo(dx, dy + dh, dx, dy, rad);
-    vctx.arcTo(dx, dy, dx + dw, dy, rad);
-    vctx.closePath();
-    vctx.clip();
     vctx.drawImage(im, dx, dy, dw, dh);
-    vctx.restore();
     return true;
   } catch (e) { return false; }
+}
+// 静默低并发预热（每次最多 2 路，不阻塞交互），让连续摇一摇永远有充足的已解码新图
+function warmRandomDeck(pool, count){
+  if (prewarmActive || !pool || !pool.length) return;
+  var exclude = new Set(loadedThumbMap.keys());
+  var picks = pickFreshRandoms(pool, exclude, count);
+  if (!picks.length) return;
+  prewarmActive = true;
+  var idx = 0, inflight = 0;
+  function pump(){
+    if (isRolling) { prewarmActive = false; return; }
+    while (inflight < 2 && idx < picks.length) {
+      var w = picks[idx++];
+      inflight++;
+      (function(item){
+        preloadDecodedThumb(assetPath(item.thumb), false).then(function(im){
+          if (im) cacheThumbImg(item.id, im);
+          inflight--;
+          if (idx < picks.length && !isRolling) pump();
+          else if (inflight === 0) prewarmActive = false;
+        });
+      })(w);
+    }
+    if (inflight === 0) prewarmActive = false;
+  }
+  pump();
 }
 var isComposing = false;
 var searchTimer = 0;
@@ -1264,8 +1281,8 @@ function addMeta(label, value){
 function cancelRoll(){
   rollSession++;
   isRolling = false;
+  if (rollRaf) { window.cancelAnimationFrame(rollRaf); rollRaf = 0; }
   window.clearTimeout(rollTimer); rollTimer = 0;
-  window.clearTimeout(rollWaveTimer); rollWaveTimer = 0;
   window.clearTimeout(landTimer); landTimer = 0;
   rollImgRefs = [];
   if (vcanvas) vcanvas.hidden = true;
@@ -1419,7 +1436,7 @@ function rollRandom(trigger){
   var targetPool = (pool.length > 1 && prevWork) ? pool.filter(function(w){ return w !== prevWork; }) : pool;
   var targetWork = targetPool[Math.floor(Math.random() * targetPool.length)];
 
-  // 1) 从全池所有已解码缓存里随机打乱抽取兜底池（每个元素自带真实 HTMLImageElement，同步 blit 0 延迟）
+  // 1) 从全池所有已解码缓存里随机打乱抽取（每个元素自带真实 HTMLImageElement，同步 blit 0 延迟）
   var allCachedInPool = [];
   for (var i = 0; i < pool.length; i++) {
     var pw = pool[i];
@@ -1434,14 +1451,13 @@ function rollRandom(trigger){
     if (lastRollIds.has(allCachedInPool[ci].id)) cachedOlder.push(allCachedInPool[ci]);
     else cachedFreshFirst.push(allCachedInPool[ci]);
   }
-  var cachedPool = cachedFreshFirst.concat(cachedOlder).slice(0, 24);
+  var cachedPool = cachedFreshFirst.concat(cachedOlder).slice(0, 32);
 
-  // 2) 分两波从全池均匀随机采样 34 张全新作品（避开上一轮与中奖图），确保 36 帧几乎张张不重复！
+  // 2) 限流温和补给（最多 3 路并发，共 22 张新鲜随机图），杜绝 34 路并发解码抢占主线程造成掉帧！
   var freshExclude = new Set([targetWork.id]);
   if (prevWork) freshExclude.add(prevWork.id);
   lastRollIds.forEach(function(id){ if (pool.length > 80) freshExclude.add(id); });
-  var wave1 = pickFreshRandoms(pool, freshExclude, 16);
-  var wave2 = pickFreshRandoms(pool, freshExclude, 18);
+  var freshCandidates = pickFreshRandoms(pool, freshExclude, 22);
 
   var session = ++rollSession;
   isRolling = true;
@@ -1462,44 +1478,50 @@ function rollRandom(trigger){
       });
   if (targetWork.hasPrompt) ensurePrompt(targetWork).catch(function(){});
 
-  // 优先队列：每张新图下载并 decode 后直接把真实 HTMLImageElement 推进 freshQueue，供 Canvas 同步 0ms 绘制
   var freshQueue = [];
   var shownInRoll = new Set();
   var firstFreshResolve = null;
   var firstFreshPromise = new Promise(function(resolve){ firstFreshResolve = resolve; });
+  var freshCursor = 0, freshInflight = 0;
 
-  function enqueueWave(list){
-    for (var f = 0; f < list.length; f++) {
-      (function(fw){
-        var existing = loadedThumbMap.get(fw.id);
-        if (existing) {
-          if (!shownInRoll.has(fw.id)) freshQueue.push({work: fw, img: existing});
-          if (freshQueue.length >= 3 && firstFreshResolve) { firstFreshResolve(); firstFreshResolve = null; }
-          return;
-        }
-        preloadDecodedThumb(assetPath(fw.thumb), false).then(function(im){
-          if (!im || session !== rollSession) return;
-          rollImgRefs.push(im);
-          cacheThumbImg(fw.id, im);
-          if (!shownInRoll.has(fw.id)) freshQueue.push({work: fw, img: im});
-          if (freshQueue.length >= 3 && firstFreshResolve) { firstFreshResolve(); firstFreshResolve = null; }
+  function pumpFreshStream(){
+    if (session !== rollSession || !isRolling) return;
+    while (freshInflight < 3 && freshCursor < freshCandidates.length) {
+      var fw = freshCandidates[freshCursor++];
+      var existing = loadedThumbMap.get(fw.id);
+      if (existing) {
+        if (!shownInRoll.has(fw.id)) freshQueue.push({work: fw, img: existing});
+        if (freshQueue.length >= 2 && firstFreshResolve) { firstFreshResolve(); firstFreshResolve = null; }
+        continue;
+      }
+      freshInflight++;
+      (function(item){
+        preloadDecodedThumb(assetPath(item.thumb), false).then(function(im){
+          freshInflight--;
+          if (im && session === rollSession) {
+            rollImgRefs.push(im);
+            cacheThumbImg(item.id, im);
+            if (!shownInRoll.has(item.id)) freshQueue.push({work: item, img: im});
+            if (freshQueue.length >= 2 && firstFreshResolve) { firstFreshResolve(); firstFreshResolve = null; }
+          }
+          pumpFreshStream();
         });
-      })(list[f]);
+      })(fw);
     }
   }
-  enqueueWave(wave1);
-  rollWaveTimer = window.setTimeout(function(){
-    rollWaveTimer = 0;
-    if (session === rollSession && isRolling) enqueueWave(wave2);
-  }, 420);
+  pumpFreshStream();
 
-  // 严格对标参考站 3.1s 节奏曲线：前 2.0s 恒定 66ms 巡航 -> 最后 ~1.0s 急刹 -> 停前最后一变定格
+  // 严格对标参考站 3.1s 节奏曲线：前 2.0s 恒定 66.7ms (60Hz 整 4 帧) 巡航 -> 最后 ~1.0s 急刹 -> 停前最后一变定格
   var delays = [
-    66, 66, 66, 66, 66, 66, 66, 66, 66, 66,
-    66, 66, 66, 66, 66, 66, 66, 66, 66, 66,
-    66, 66, 66, 66, 66, 66, 66, 66, 66, 66,
-    82, 98, 122, 158, 215, 335
+    67, 67, 67, 67, 67, 67, 67, 67, 67, 67,
+    67, 67, 67, 67, 67, 67, 67, 67, 67, 67,
+    67, 67, 67, 67, 67, 67, 67, 67, 67, 67,
+    83, 100, 125, 160, 217, 333
   ];
+  // 预计算累计时间轴，用 requestAnimationFrame 锁死 vsync，彻底消除 setTimeout 抖动与掉拍
+  var schedule = new Array(delays.length + 1);
+  schedule[0] = 0;
+  for (var si = 0; si < delays.length; si++) schedule[si + 1] = schedule[si] + delays[si];
 
   dlg.classList.remove('is-winner');
   dlg.classList.add('is-rolling');
@@ -1521,14 +1543,13 @@ function rollRandom(trigger){
   vchars.textContent = '';
 
   if (!dlg.open) dlg.showModal();
-  var rollDpr = sizeRollCanvas();
+  sizeRollCanvas();
   if (vcanvas && vctx) {
     vcanvas.hidden = false;
     vimg.hidden = true;
-    // 开摇前先在画布保留当前上一张图，避免 160ms 暖启动期间画布变黑
     if (prevWork) {
       var prevIm = loadedThumbMap.get(prevWork.id) || (vimg.complete && vimg.naturalWidth ? vimg : null);
-      if (prevIm) drawRollCanvas(prevIm, rollDpr);
+      if (prevIm) drawRollCanvas(prevIm);
     }
   }
 
@@ -1537,7 +1558,7 @@ function rollRandom(trigger){
   var nextRollRecord = new Set();
 
   function showInterim(w, im, updateAmbient){
-    var drawn = im ? drawRollCanvas(im, rollDpr) : false;
+    var drawn = im ? drawRollCanvas(im) : false;
     if (!drawn) {
       if (vcanvas) vcanvas.hidden = true;
       vimg.hidden = false;
@@ -1561,11 +1582,10 @@ function rollRandom(trigger){
     nextRollRecord.add(w.id);
   }
 
-  // 优先等一小会儿（最多 160ms）让第一波全新随机图至少就绪 3 张，避免开局全闪首页那几张老图
-  var startGate = Promise.race([
-    firstFreshPromise,
-    new Promise(function(resolve){ window.setTimeout(resolve, cachedPool.length >= 4 ? 160 : 280); })
-  ]);
+  // 已有足够缓存图时 0ms 立刻起跑；仅首次冷启动且缓存不足时最多等 150ms
+  var startGate = cachedPool.length >= 6
+    ? Promise.resolve()
+    : Promise.race([firstFreshPromise, new Promise(function(resolve){ window.setTimeout(resolve, 150); })]);
 
   startGate.then(function(){
     if (session !== rollSession || !dlg.open) return;
@@ -1573,7 +1593,6 @@ function rollRandom(trigger){
     var fallbackList = [];
 
     function nextReadyEntry(){
-      // 1) 永远优先取本轮全新解码未展示过的真实 Image
       while (freshQueue.length) {
         var fe = freshQueue.shift();
         if (!shownInRoll.has(fe.work.id) && fe.work.id !== targetWork.id && fe.img && fe.img.naturalWidth) {
@@ -1581,7 +1600,6 @@ function rollRandom(trigger){
           return fe;
         }
       }
-      // 2) 其次取缓存里本轮尚未展示过的真实 Image
       while (cachedCursor < cachedPool.length) {
         var cw = cachedPool[cachedCursor++];
         var cim = loadedThumbMap.get(cw.id);
@@ -1591,7 +1609,6 @@ function rollRandom(trigger){
           return ce;
         }
       }
-      // 3) 极慢网络下所有已解码图都用完时，随机复用已解码的 fallbackList（零网络请求、绝不卡死）
       if (fallbackList.length > 1) {
         for (var t = 0; t < 6; t++) {
           var pick = fallbackList[Math.floor(Math.random() * fallbackList.length)];
@@ -1603,7 +1620,7 @@ function rollRandom(trigger){
     }
 
     function finishLock(){
-      window.clearTimeout(rollWaveTimer); rollWaveTimer = 0;
+      if (rollRaf) { window.cancelAnimationFrame(rollRaf); rollRaf = 0; }
       if (session !== rollSession || !dlg.open) return;
       isRolling = false;
       rollTimer = 0;
@@ -1611,9 +1628,8 @@ function rollRandom(trigger){
       lastRollIds.add(targetWork.id);
       rollHistory.push(targetWork);
       if (rollHistory.length > 30) rollHistory.shift();
-      // 落定瞬间先用 Canvas 0ms 同步绘出中奖图与光晕，再等 #vimg 就绪无缝切换，绝不闪烁
       if (targetImgEl && vcanvas && vctx) {
-        drawRollCanvas(targetImgEl, rollDpr);
+        drawRollCanvas(targetImgEl);
         drawAmbient(targetImgEl);
       }
       dlg.classList.remove('is-rolling');
@@ -1631,26 +1647,37 @@ function rollRandom(trigger){
         rollImgRefs = [];
         vroll.hidden = true;
         vroll.classList.remove('is-done');
-      }, 1100);
+        // 落定空闲后静默预热下一批 12 张随机图，让下次「再摇一次」0 延迟更丝滑
+        warmRandomDeck(pool, 12);
+      }, 950);
     }
 
-    function step(idx){
+    var startAt = 0;
+    var stepIdx = 0;
+    var finalStep = delays.length;
+
+    function frameLoop(now){
       if (session !== rollSession || !dlg.open) return;
-      if (idx < delays.length) {
-        var entry = nextReadyEntry();
-        var isSlow = idx >= delays.length - 6;
-        showInterim(entry.work, entry.img, isSlow || (idx % 3 === 0));
-        if (idx === delays.length - 4) vrollText.textContent = '即将锁定…';
-        rollTimer = window.setTimeout(function(){ step(idx + 1); }, delays[idx]);
-        return;
+      if (!startAt) startAt = now;
+      var elapsed = now - startAt;
+      if (elapsed >= schedule[stepIdx]) {
+        // 如果主线程偶发抖动跨越了时间点，只前进 1 帧并平滑校正，避免连跳失真
+        if (stepIdx < finalStep) {
+          var entry = nextReadyEntry();
+          var isSlow = stepIdx >= finalStep - 6;
+          showInterim(entry.work, entry.img, isSlow || (stepIdx % 2 === 0));
+          if (stepIdx === finalStep - 4) vrollText.textContent = '即将锁定…';
+          stepIdx++;
+        } else {
+          rollRaf = 0;
+          if (targetImgEl) finishLock();
+          else Promise.race([targetImgDone, new Promise(function(resolve){ window.setTimeout(resolve, 400); })]).then(finishLock);
+          return;
+        }
       }
-      if (targetImgEl) {
-        finishLock();
-      } else {
-        Promise.race([targetImgDone, new Promise(function(resolve){ window.setTimeout(resolve, 400); })]).then(finishLock);
-      }
+      rollRaf = window.requestAnimationFrame(frameLoop);
     }
-    step(0);
+    rollRaf = window.requestAnimationFrame(frameLoop);
   });
 }
 function closeViewer(){ cancelRoll(); if (dlg.open) dlg.close(); }
@@ -1703,15 +1730,10 @@ fillSubs();
 applyFilters();
 if (state.q.trim()) queuePromptSearch();
 
-// 页面空闲 1.5s 后静默预热 8 张全库随机缩略图，让首次点「随机翻牌」开局就有跨分类新画面
+// 页面空闲 1.2s 后静默低并发预热 16 张全库随机缩略图，让首次「随机翻牌」0ms 开摇且张张全新不卡顿
 window.setTimeout(function(){
-  var warmSample = pickFreshRandoms(W, new Set(loadedThumbMap.keys()), 8);
-  for (var wi = 0; wi < warmSample.length; wi++) {
-    (function(w){
-      preloadDecodedThumb(assetPath(w.thumb), false).then(function(im){ if (im) cacheThumbImg(w.id, im); });
-    })(warmSample[wi]);
-  }
-}, 1500);
+  warmRandomDeck(filteredWorks.length ? filteredWorks : W, 16);
+}, 1200);
 
 if (typeof ResizeObserver === 'function') {
   new ResizeObserver(function(){
