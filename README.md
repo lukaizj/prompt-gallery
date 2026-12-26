@@ -9,6 +9,7 @@
     <img src="https://img.shields.io/badge/Prompts-7%2C563-c9a96e?style=flat-square&labelColor=181614" alt="7,563 Prompts">
     <img src="https://img.shields.io/badge/Categories-12%20%E5%A4%A7%E7%B1%BB%20%C2%B7%2087%20%E5%B0%8F%E7%B1%BB-44403c?style=flat-square&labelColor=181614" alt="12 大类 · 87 小类">
     <img src="https://img.shields.io/badge/Status-%E6%8C%81%E7%BB%AD%E6%9B%B4%E6%96%B0-44403c?style=flat-square&labelColor=181614" alt="持续更新">
+    <a href="https://linux.do"><img src="https://img.shields.io/badge/LINUX%20DO-%E5%BC%80%E6%BA%90%E7%A4%BE%E5%8C%BA-F5B041.svg?style=flat-square&labelColor=181614" alt="LINUX DO" /></a>
   </p>
   <p>
     <a href="https://lukaizj.github.io/prompt-gallery/">
