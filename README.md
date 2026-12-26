@@ -116,7 +116,7 @@ node scripts/verify.js
 ## 交流支持 (Contact)
 
 > [!TIP]
-> 欢迎 [Issue](https://github.com/lukaizj/prompt-gallery/issues) / PR 或点个 [Star](https://github.com/lukaizj/prompt-gallery) 支持持续更新。特别感谢 [linux.sb](https://linux.sb) 社区兄弟们的支持！
+> 欢迎 [Issue](https://github.com/lukaizj/prompt-gallery/issues) / PR 或点个 [Star](https://github.com/lukaizj/prompt-gallery) 支持持续更新。
 
 <table align="center" width="100%">
   <tr>
