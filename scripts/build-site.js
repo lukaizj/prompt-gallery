@@ -61,6 +61,9 @@ const compactRows = works.map((w) => {
     }
     if (keys.length) facetIdxs = keys;
   }
+  const styleMeta = (w.titleEn || (w.keys && w.keys.length) || (w.colors && w.colors.length) || w.note)
+    ? [w.titleEn || '', Array.isArray(w.keys) ? w.keys : [], Array.isArray(w.colors) ? w.colors : [], w.note || '']
+    : null;
   const row = [
     w.id,
     w.title || '',
@@ -77,6 +80,7 @@ const compactRows = works.map((w) => {
     w.likes !== undefined ? w.likes : null,
     extras,
     facetIdxs,
+    styleMeta,
   ];
   while (row.length > 9 && row[row.length - 1] === null) row.pop();
   return row;
@@ -137,6 +141,7 @@ const worksJs =
   'if(x[12]!=null)o.likes=x[12];\n' +
   'if(x[13]){var ex=x[13],ea=new Array(ex.length);for(var j=0;j<ex.length;j++)ea[j]=ex[j].indexOf("/")>=0?ex[j]:"images/extra/"+ex[j];o.extraImages=ea;}\n' +
   'if(x[14]){var fi=x[14],fa=new Array(fi.length);for(var k=0;k<fi.length;k++)fa[k]=fk[fi[k]];o.facets=fa;}\n' +
+  'if(x[15]){var sm=x[15];if(sm[0])o.titleEn=sm[0];if(sm[1]&&sm[1].length)o.keys=sm[1];if(sm[2]&&sm[2].length)o.colors=sm[2];if(sm[3])o.note=sm[3];}\n' +
   'out[i]=o;\n' +
   '}\n' +
   'window.PG_WORKS=out;\n' +
@@ -203,7 +208,35 @@ button{cursor:pointer}
 .skip{position:absolute;left:-999px;top:0;z-index:100;background:var(--accent);color:var(--dark);padding:8px 12px;border-radius:0 0 8px 0;text-decoration:none;font-size:13px}
 .skip:focus{left:0}
 
-.shell{position:relative;z-index:1;display:grid;grid-template-columns:264px minmax(0,1fr);align-items:start;max-width:1760px;margin:0 auto}
+/* ---------- singularity entrance curtain ---------- */
+.intro{
+  position:fixed;inset:0;z-index:120;display:flex;align-items:center;justify-content:center;
+  background:
+    radial-gradient(700px 460px at 50% 44%, oklch(0.80 0.075 80 / .11), transparent 72%),
+    var(--bg);
+  transition:opacity .48s var(--ease),transform .54s var(--ease),visibility .54s;
+  cursor:pointer;
+}
+.intro.is-out{opacity:0;transform:scale(1.028);visibility:hidden;pointer-events:none}
+.intro-inner{display:flex;flex-direction:column;align-items:center;gap:16px;padding:24px;text-align:center}
+.intro-orbit{position:relative;width:96px;height:96px;display:flex;align-items:center;justify-content:center;animation:introFade .48s var(--ease) both}
+.intro-orbit::before,.intro-orbit::after{content:"";position:absolute;border-radius:50%;border:1px solid oklch(0.80 0.075 80 / .20)}
+.intro-orbit::before{inset:0;border-top-color:var(--accent);border-right-color:oklch(0.80 0.075 80 / .42);animation:introSpin 2.6s linear infinite}
+.intro-orbit::after{inset:12px;border-bottom-color:var(--accent-2);border-left-color:oklch(0.80 0.075 80 / .32);animation:introSpin 4.2s linear infinite reverse}
+.intro-orbit img{width:42px;height:44px;object-fit:contain;border-radius:9px;animation:introPulse 1.8s ease-in-out infinite alternate}
+.intro-title{margin:4px 0 0;font-family:var(--serif);font-size:clamp(2rem,5vw,3.1rem);font-weight:500;letter-spacing:-.02em;line-height:1;color:var(--fg);animation:introRise .55s var(--ease) .06s both}
+.intro-title em{font-style:italic;font-weight:400;color:var(--accent)}
+.intro-meta{font:10.5px/1 var(--mono);letter-spacing:.26em;color:var(--fg-3);animation:introRise .55s var(--ease) .14s both}
+.intro-bar{position:relative;width:168px;height:1.5px;margin-top:6px;background:var(--line-soft);border-radius:999px;overflow:hidden;animation:introFade .4s ease .12s both}
+.intro-bar::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,transparent,var(--accent-2),var(--accent),transparent);transform:translateX(-100%);animation:introSweep 1.05s var(--ease) infinite}
+@keyframes introSpin{to{transform:rotate(360deg)}}
+@keyframes introPulse{from{opacity:.82;transform:scale(.97)}to{opacity:1;transform:scale(1.03)}}
+@keyframes introFade{from{opacity:0}to{opacity:1}}
+@keyframes introRise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+@keyframes introSweep{0%{transform:translateX(-100%)}100%{transform:translateX(100%)}}
+
+.shell{position:relative;z-index:1;display:grid;grid-template-columns:264px minmax(0,1fr);align-items:start;max-width:1760px;margin:0 auto;transition:opacity .42s var(--ease),transform .48s var(--ease)}
+body.is-entering .shell{opacity:.12;transform:translateY(8px)}
 
 /* ---------- sidebar ---------- */
 .side{position:sticky;top:0;height:100vh;display:flex;flex-direction:column;padding:26px 18px 20px 22px;overflow:auto;background:linear-gradient(180deg, oklch(0.168 0.006 75), oklch(0.145 0.006 75));border-right:1px solid var(--line-soft)}
@@ -371,6 +404,17 @@ dialog[open]{animation:dialogIn .22s var(--ease)}
 .iconbtn.side-close{width:auto;height:auto;padding:5px 10px;border-radius:6px;border-color:var(--line);background:transparent;color:var(--fg-2);font-size:11px;letter-spacing:.02em}
 .iconbtn.side-close:hover{border-color:var(--accent);color:var(--accent)}
 .panel h2{margin:0 0 16px;font-family:var(--serif);font-size:24px;line-height:1.3;font-weight:500;letter-spacing:-.01em;text-wrap:balance}
+.panel h2.has-en{margin-bottom:4px}
+.vtitle-en{margin:0 0 16px;font:11.5px/1.4 var(--mono);letter-spacing:.04em;color:var(--fg-3)}
+.style-box{margin:0 0 16px;padding:12px 13px;border-radius:10px;background:oklch(0.19 0.007 75);border:1px solid var(--line-soft);display:flex;flex-direction:column;gap:10px}
+.style-keys{display:flex;flex-wrap:wrap;gap:6px}
+.style-key{padding:3px 9px;border-radius:999px;border:1px solid oklch(0.80 0.075 80 / .30);background:oklch(0.80 0.075 80 / .08);color:var(--accent-2);font-size:11.5px;line-height:1.45}
+.style-colors{display:flex;flex-wrap:wrap;gap:6px}
+.swatch{display:inline-flex;align-items:center;gap:6px;padding:4px 8px 4px 5px;border:1px solid var(--line);border-radius:7px;background:var(--bg-2);color:var(--fg-2);font:10.5px/1 var(--mono);letter-spacing:.03em;transition:border-color .16s,color .16s,transform .14s}
+.swatch:hover{border-color:var(--accent);color:var(--fg);transform:translateY(-1px)}
+.swatch-dot{width:14px;height:14px;border-radius:4px;border:1px solid rgba(255,255,255,.2);flex:0 0 auto}
+.style-note{margin:0;padding-left:10px;border-left:2px solid oklch(0.80 0.075 80 / .55);font-size:12px;line-height:1.65;color:var(--fg-2)}
+.panel.is-rolling .vtitle-en,.panel.is-rolling .style-box{display:none}
 .meta-grid{display:grid;grid-template-columns:1fr 1fr;gap:1px;margin:0 0 18px;background:var(--line-soft);border:1px solid var(--line-soft);border-radius:8px;overflow:hidden}
 .meta-grid div{padding:8px 10px;background:var(--bg-2)}
 .meta-grid dt{margin-bottom:2px;font:9.5px/1.4 var(--mono);letter-spacing:.1em;color:var(--fg-3)}
@@ -464,7 +508,33 @@ dialog[open]{animation:dialogIn .22s var(--ease)}
 }
 </style>
 </head>
-<body>
+<body class="is-entering">
+<div class="intro" id="intro" role="status" aria-label="正在进入奇点造物所 Prompt Gallery">
+  <div class="intro-inner">
+    <div class="intro-orbit"><img src="../assets/singularity-mark.png" alt="" width="42" height="44"></div>
+    <div class="intro-title">Prompt <em>Gallery</em></div>
+    <div class="intro-meta">SINGULARITY ARCHIVE · __PG_TOTAL__ PROMPTS</div>
+    <div class="intro-bar" aria-hidden="true"></div>
+  </div>
+</div>
+<script>
+(function(){
+  window.__PG_INTRO_T0 = Date.now();
+  try {
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      document.body.classList.remove('is-entering');
+      var el = document.getElementById('intro');
+      if (el) el.remove();
+      return;
+    }
+  } catch (e) {}
+  window.setTimeout(function(){
+    document.body.classList.remove('is-entering');
+    var el = document.getElementById('intro');
+    if (el && !el.classList.contains('is-out')) { el.classList.add('is-out'); window.setTimeout(function(){ if (el.parentNode) el.remove(); }, 600); }
+  }, 4500);
+})();
+</script>
 <a class="skip" href="#grid">跳到作品列表</a>
 
 <div class="shell">
@@ -566,6 +636,8 @@ dialog[open]{animation:dialogIn .22s var(--ease)}
           <button class="iconbtn side-close" id="vcloseSide" type="button">关闭 ×</button>
         </div>
         <h2 id="vtitle"></h2>
+        <p class="vtitle-en" id="vtitleEn" hidden></p>
+        <div class="style-box" id="vstyleBox" hidden></div>
         <dl class="meta-grid" id="vmeta"></dl>
         <div class="prompt-head"><span class="mono">PROMPT</span><span class="mono" id="vchars"></span></div>
         <pre id="vprompt"></pre>
@@ -615,13 +687,16 @@ var randomEl = byId('random'), resetEl = byId('reset'), toastEl = byId('toast');
 var dlg = byId('dlg'), vstage = byId('vstage'), vstageImg = byId('vstageImg'), vambient = byId('vambient'), vcanvas = byId('vcanvas'), vpanel = byId('vpanel'), vroll = byId('vroll'), vrollText = byId('vrollText');
 var vctx = vcanvas && vcanvas.getContext ? vcanvas.getContext('2d') : null;
 var vambientCtx = vambient && vambient.getContext ? vambient.getContext('2d') : null;
-var vimg = byId('vimg'), vtitle = byId('vtitle'), vmeta = byId('vmeta'), vprompt = byId('vprompt');
+var vimg = byId('vimg'), vtitle = byId('vtitle'), vtitleEn = byId('vtitleEn'), vstyleBox = byId('vstyleBox'), vmeta = byId('vmeta'), vprompt = byId('vprompt');
 var vopen = byId('vopen'), vcopy = byId('vcopy'), vreroll = byId('vreroll'), vback = byId('vback'), vbackText = byId('vbackText'), vclose = byId('vclose'), vcloseSide = byId('vcloseSide');
 var vprev = byId('vprev'), vnext = byId('vnext'), vcount = byId('vcount'), vfilm = byId('vfilm');
 var vno = byId('vno'), vcat = byId('vcat'), vchars = byId('vchars');
 var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 if (!W.length) {
+  document.body.classList.remove('is-entering');
+  var stuckIntro = byId('intro');
+  if (stuckIntro) stuckIntro.remove();
   resultsEl.textContent = '数据加载失败，请检查网络后刷新重试';
   moreEl.hidden = true;
   emptyEl.hidden = false;
@@ -1308,10 +1383,68 @@ function syncRerollState(){
   vreroll.title = pool.length < 2 ? '当前筛选仅 1 条作品' : '从当前筛选结果再随机摇一张 (快捷键 R)';
   syncRollHistoryBtn();
 }
+function renderStyleExtras(work){
+  var hasEn = !!(work && work.titleEn);
+  vtitle.classList.toggle('has-en', hasEn);
+  vtitleEn.hidden = !hasEn;
+  vtitleEn.textContent = hasEn ? work.titleEn : '';
+  vstyleBox.replaceChildren();
+  var hasKeys = !!(work && Array.isArray(work.keys) && work.keys.length);
+  var hasColors = !!(work && Array.isArray(work.colors) && work.colors.length);
+  var hasNote = !!(work && work.note);
+  if (!hasKeys && !hasColors && !hasNote) {
+    vstyleBox.hidden = true;
+    return;
+  }
+  if (hasKeys) {
+    var keysRow = document.createElement('div');
+    keysRow.className = 'style-keys';
+    for (var i = 0; i < work.keys.length; i++) {
+      var pill = document.createElement('span');
+      pill.className = 'style-key';
+      pill.textContent = work.keys[i];
+      keysRow.appendChild(pill);
+    }
+    vstyleBox.appendChild(keysRow);
+  }
+  if (hasColors) {
+    var colRow = document.createElement('div');
+    colRow.className = 'style-colors';
+    for (var c = 0; c < work.colors.length; c++) {
+      (function(hex){
+        var btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'swatch';
+        btn.title = '点击复制色号 ' + hex;
+        var dot = document.createElement('span');
+        dot.className = 'swatch-dot';
+        dot.style.background = hex;
+        var code = document.createElement('span');
+        code.textContent = hex;
+        btn.append(dot, code);
+        btn.addEventListener('click', function(){
+          copyText(hex).then(function(ok){
+            showToast(ok ? ('已复制色号 ' + hex) : '复制失败');
+          });
+        });
+        colRow.appendChild(btn);
+      })(work.colors[c]);
+    }
+    vstyleBox.appendChild(colRow);
+  }
+  if (hasNote) {
+    var noteEl = document.createElement('p');
+    noteEl.className = 'style-note';
+    noteEl.textContent = work.note;
+    vstyleBox.appendChild(noteEl);
+  }
+  vstyleBox.hidden = false;
+}
 function populateViewer(work){
   currentWork = work;
   currentImages = imageEntries(work);
   vtitle.textContent = work.title || '未命名作品';
+  renderStyleExtras(work);
   vno.textContent = 'No. ' + String(work.seq).padStart(3, '0');
   vcat.textContent = [work.category, work.subcategory].filter(Boolean).join(' / ');
   vmeta.replaceChildren();
@@ -1729,6 +1862,28 @@ renderCategories();
 fillSubs();
 applyFilters();
 if (state.q.trim()) queuePromptSearch();
+
+// 奇点入场幕帘：首访展示约 680ms 优雅退场（与 works.js 下载自然重叠），同会话刷新迅速淡出，点击可立即跳过
+(function dismissIntro(){
+  var introEl = byId('intro');
+  if (!introEl) { document.body.classList.remove('is-entering'); return; }
+  var done = false;
+  var finish = function(){
+    if (done) return;
+    done = true;
+    document.body.classList.remove('is-entering');
+    introEl.classList.add('is-out');
+    window.setTimeout(function(){ if (introEl.parentNode) introEl.remove(); }, 580);
+  };
+  introEl.addEventListener('click', finish, {once:true});
+  var seen = false;
+  try { seen = window.sessionStorage.getItem('pg_entered') === '1'; window.sessionStorage.setItem('pg_entered', '1'); } catch (e) {}
+  var minShow = reduceMotion ? 0 : (seen ? 160 : 680);
+  var elapsed = Date.now() - (window.__PG_INTRO_T0 || Date.now());
+  var wait = Math.max(0, minShow - elapsed);
+  if (wait <= 16) window.requestAnimationFrame(finish);
+  else window.setTimeout(finish, wait);
+})();
 
 // 页面空闲 1.2s 后静默低并发预热 16 张全库随机缩略图，让首次「随机翻牌」0ms 开摇且张张全新不卡顿
 window.setTimeout(function(){
