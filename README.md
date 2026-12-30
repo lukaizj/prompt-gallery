@@ -10,7 +10,7 @@
     <img src="https://img.shields.io/badge/Prompts-27%2C036-c9a96e?style=flat-square&labelColor=181614" alt="27,036 Prompts">
     <img src="https://img.shields.io/badge/Categories-14%20%E5%A4%A7%E7%B1%BB%20%C2%B7%20100%20%E5%B0%8F%E7%B1%BB-44403c?style=flat-square&labelColor=181614" alt="14 大类 · 100 小类">
     <img src="https://img.shields.io/badge/Status-%E6%8C%81%E7%BB%AD%E6%9B%B4%E6%96%B0-44403c?style=flat-square&labelColor=181614" alt="持续更新">
-    <a href="https://linux.do"><img src="https://img.shields.io/badge/LINUX%20DO-%E5%BC%80%E6%BA%90%E7%A4%BE%E5%8C%BA-F5B041.svg?style=flat-square&labelColor=181614" alt="LINUX DO" /></a>
+    <a href="https://linux.do/t/topic/3434185"><img src="https://img.shields.io/badge/LINUX%20DO-%E5%BC%80%E6%BA%90%E7%A4%BE%E5%8C%BA-F5B041.svg?style=flat-square&labelColor=181614" alt="LINUX DO" /></a>
   </p>
   <p>
     <a href="https://lukaizj.github.io/prompt-gallery/">
@@ -125,6 +125,12 @@ node scripts/verify.js
 项目用于学习、研究与灵感参考。仓库包含「性感写真」分类，使用前请确认场景适合。图片、提示词与元数据来自个人整理与收集，商用或再发布前请自行核验相关权利；如有版权问题请通过 Issue 联系处理。
 
 ---
+
+## 社区交流（LINUX DO）
+
+欢迎来自 [LINUX DO](https://linux.do) 社区的佬友们体验、反馈与共建：
+
+- 有想补充的图像风格、分类标签或使用建议，欢迎在 [LINUX DO 讨论帖](https://linux.do/t/topic/3434185) 回复交流，或直接提交 [GitHub Issue](https://github.com/lukaizj/prompt-gallery/issues)。
 
 ## 交流支持 (Contact)
 
