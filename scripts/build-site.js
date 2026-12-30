@@ -1176,10 +1176,14 @@ function toggleFavorite(work, cardBtn){
     }
   }
   if (currentWork && currentWork.id === work.id) syncFavModalBtn();
-  var favTabCt = catsEl.querySelector('button[data-cat="' + FAV_CATEGORY + '"] .ct');
-  if (favTabCt) favTabCt.textContent = formatCount(favSet.size);
-  if (state.cat === FAV_CATEGORY) applyFilters();
-  else syncSortUI();
+  if (state.cat === FAV_CATEGORY) {
+    syncNavUI();
+    applyFilters();
+  } else {
+    var favTabCt = catsEl.querySelector('button[data-cat="' + FAV_CATEGORY + '"] .ct');
+    if (favTabCt) favTabCt.textContent = formatCount(favSet.size);
+    syncSortUI();
+  }
 }
 function exportFavorites(){
   if (!favIds.length) { showToast('收藏夹还是空的'); return; }
@@ -1431,11 +1435,11 @@ function availableSubcategories(category){
   for (var j = 0; j < list.length; j++) seen.set(list[j].name, (seen.get(list[j].name) || 0) + Number(list[j].count || 0));
   return Array.from(seen, function(item){ return {name:item[0], count:item[1]}; }).sort(function(a, b){ return b.count - a.count || a.name.localeCompare(b.name, 'zh'); });
 }
-function syncNavUI(){
+function syncNavUI(push){
   var catCounts = null;
   var subCounts = new Map();
   var modelCounts = new Map();
-  var useLive = openNanaState === 'ready' || state.src === 'curated';
+  var useLive = !OPENNANA_META || openNanaState === 'ready' || state.src === 'curated';
   if (useLive) {
     if (state.src) catCounts = new Map();
     var targetSrc = state.src;
@@ -1510,6 +1514,13 @@ function syncNavUI(){
     }
     modelEl.value = mList.some(function(x){ return x.name === state.model; }) ? state.model : '';
   }
+  // 扩展库加载完成前，临时选项可能不包含直链指定的筛选值。
+  var changed = useLive && (state.sub !== subEl.value || (modelEl && state.model !== modelEl.value));
+  if (changed) {
+    state.sub = subEl.value;
+    if (modelEl) state.model = modelEl.value;
+  }
+  if (push || changed) syncUrl(!!push);
 }
 function fillSubs(){ syncNavUI(); }
 function fillModels(){ syncNavUI(); }
@@ -1768,7 +1779,7 @@ function loadShard(slug){
       promptMap[id] = text;
       var w = workById.get(id);
       if (w) searchCache.delete(w);
-      if (groups.length && !hasNewHit && text && textMatchesGroups(text.toLowerCase(), groups)) hasNewHit = true;
+      if (groups.length && !hasNewHit && text && textMatchesGroups(w ? workText(w) : text.toLowerCase(), groups)) hasNewHit = true;
     }
     if (hasNewHit) scheduleShardRefresh();
   }).catch(function(err){
@@ -2021,8 +2032,7 @@ function readUrl(){
   state.src = (wantedSrc === 'curated' || wantedSrc === 'opennana') ? wantedSrc : '';
   var wantedCat = params.get('cat') || '';
   state.cat = wantedCat === 'fav' ? FAV_CATEGORY : (CATS.some(function(item){ return item.name === wantedCat; }) ? wantedCat : '');
-  var wantedSub = params.get('sub') || '';
-  state.sub = availableSubcategories(state.cat).some(function(item){ return item.name === wantedSub; }) ? wantedSub : '';
+  state.sub = params.get('sub') || '';
   state.model = params.get('model') || '';
   state.sort = params.get('sort') === 'seq' ? 'seq' : 'shuffle';
   state.tags.clear();
@@ -2848,13 +2858,13 @@ catsEl.addEventListener('click', function(event){
   if (nextCat === state.cat && !state.sub && !state.tags.size) return;
   state.cat = nextCat;
   state.sub = ''; state.tags.clear();
-  syncNavUI(); syncUrl(true); applyFilters();
+  syncNavUI(true); applyFilters();
   queuePromptSearch();
 });
 if (srcEl) srcEl.addEventListener('change', function(event){
   state.src = event.target.value;
   state.sub = '';
-  syncNavUI(); syncUrl(true); applyFilters();
+  syncNavUI(true); applyFilters();
   queuePromptSearch();
 });
 subEl.addEventListener('change', function(event){ state.sub = event.target.value; syncUrl(true); applyFilters(); });
@@ -2884,7 +2894,7 @@ resetEl.addEventListener('click', function(){
   qEl.value = ''; qclearEl.hidden = true;
   if (srcEl) srcEl.value = '';
   if (modelEl) modelEl.value = '';
-  cancelIrrelevantShards(); syncNavUI(); syncUrl(true); applyFilters(); qEl.focus();
+  cancelIrrelevantShards(); syncNavUI(true); applyFilters(); qEl.focus();
 });
 randomEl.addEventListener('click', function(){
   randomEl.classList.add('is-spin');
