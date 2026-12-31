@@ -147,15 +147,17 @@ This repository is curated and collected for learning, research, and creative in
 <br>
 <table align="center" width="100%">
   <tr>
-    <th align="center" width="50%">AI Tools WeChat Group</th>
-    <th align="center" width="50%">Sponsor</th>
+    <th align="center" width="33%">AI Tools WeChat Group (1)</th>
+    <th align="center" width="33%">AI WeChat Group (2)</th>
+    <th align="center" width="33%">Sponsor</th>
   </tr>
   <tr>
-    <td align="center"><img src="assets/wechat-group-0105.jpg" width="160" alt="AI Tools WeChat Group" /></td>
-    <td align="center"><img src="assets/sponsor.png" width="160" alt="WeChat Sponsor" /></td>
+    <td align="center"><img src="assets/wechat-group-0105.jpg" width="150" alt="AI Tools WeChat Group 1" /></td>
+    <td align="center"><img src="assets/wechat-group-2-0107.png" width="150" alt="AI WeChat Group 2" /></td>
+    <td align="center"><img src="assets/sponsor.png" width="150" alt="WeChat Sponsor" /></td>
   </tr>
   <tr>
-    <td align="center"><sub>Scan to join (if expired, add maintainer WeChat with note <code>开源</code>)</sub></td>
+    <td align="center" colspan="2"><sub>If Group 1 is full or expired, scan Group 2 (or add maintainer WeChat with note <code>开源</code>)</sub></td>
     <td align="center"><sub>Buy the author an iced Americano</sub></td>
   </tr>
 </table>
