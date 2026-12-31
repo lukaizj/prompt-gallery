@@ -391,15 +391,18 @@ button{cursor:pointer}
 body.is-entering .shell{opacity:.12;transform:translateY(8px)}
 
 /* ---------- sidebar ---------- */
-.side{position:sticky;top:0;height:100vh;display:flex;flex-direction:column;padding:26px 18px 20px 22px;overflow:auto;background:linear-gradient(180deg, oklch(0.168 0.006 75), oklch(0.145 0.006 75));border-right:1px solid var(--line-soft)}
-.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:inherit;margin:0 0 34px;padding:0 6px}
-.brand img{width:42px;height:44px;object-fit:contain;background:oklch(0.10 0.004 75);border-radius:9px;flex:0 0 auto}
+.side{position:sticky;top:0;height:100vh;display:flex;flex-direction:column;padding:24px 16px 18px 20px;overflow-y:auto;overflow-x:hidden;scrollbar-width:thin;scrollbar-color:var(--line) transparent;background:linear-gradient(180deg, oklch(0.168 0.006 75), oklch(0.145 0.006 75));border-right:1px solid var(--line-soft)}
+.side::-webkit-scrollbar{width:4px}
+.side::-webkit-scrollbar-track{background:transparent}
+.side::-webkit-scrollbar-thumb{background:var(--line);border-radius:999px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:inherit;margin:0 0 24px;padding:0 6px}
+.brand img{width:40px;height:42px;object-fit:contain;background:oklch(0.10 0.004 75);border-radius:9px;flex:0 0 auto}
 .brand-cn{font-family:var(--serif);font-size:18px;font-weight:500;letter-spacing:.14em;line-height:1.25;color:var(--fg)}
 .brand-en{font-family:var(--mono);font-size:9px;letter-spacing:.28em;color:var(--accent);margin-top:3px}
-.side-label{display:flex;justify-content:space-between;align-items:baseline;font:10.5px/1 var(--mono);letter-spacing:.14em;color:var(--fg-3);padding:0 12px 10px;border-bottom:1px solid var(--line-soft);margin-bottom:10px}
+.side-label{display:flex;justify-content:space-between;align-items:baseline;font:10.5px/1 var(--mono);letter-spacing:.14em;color:var(--fg-3);padding:0 10px 9px;border-bottom:1px solid var(--line-soft);margin-bottom:8px}
 .side-label span{color:var(--accent)}
-.cats{display:flex;flex-direction:column;gap:2px}
-.tab{display:flex;align-items:center;gap:10px;width:100%;padding:9px 12px;border:1px solid transparent;border-radius:8px;background:transparent;color:var(--fg-2);font:inherit;font-size:14px;text-align:left;transition:background .18s var(--ease),color .18s var(--ease),border-color .18s var(--ease)}
+.cats{display:flex;flex-direction:column;gap:1px}
+.tab{display:flex;align-items:center;gap:10px;width:100%;padding:7.5px 10px;border:1px solid transparent;border-radius:8px;background:transparent;color:var(--fg-2);font:inherit;font-size:13.5px;text-align:left;transition:background .18s var(--ease),color .18s var(--ease),border-color .18s var(--ease)}
 .tab .dot{width:5px;height:5px;border-radius:50%;border:1px solid var(--line-2);flex:0 0 auto;transition:background .18s,border-color .18s,box-shadow .18s}
 .tab .nm{flex:1;white-space:nowrap}
 .tab .ct{font:11px/1 var(--mono);letter-spacing:.04em;color:var(--fg-3)}
@@ -423,18 +426,27 @@ body.is-entering .shell{opacity:.12;transform:translateY(8px)}
 .mast-link span{display:inline-block;transition:transform .2s var(--ease)}
 .mast-link:hover{color:var(--accent);border-color:var(--accent)}
 .mast-link:hover span{transform:translate(2px,-2px)}
-.side-sister{margin:12px 4px 0;padding:10px 12px;width:calc(100% - 8px);display:flex;align-items:center;justify-content:space-between;gap:8px;border:1px solid oklch(0.72 0.11 148 / .32);border-radius:10px;background:linear-gradient(135deg,oklch(0.21 0.02 148 / .55),oklch(0.18 0.006 75 / .9));color:var(--fg);text-decoration:none;transition:border-color .18s,transform .18s,background .18s}
-.side-sister:hover{border-color:oklch(0.76 0.12 148 / .75);transform:translateY(-1px);background:linear-gradient(135deg,oklch(0.24 0.03 148 / .72),oklch(0.19 0.008 75 / .95))}
-.side-sister-t{display:block;font-size:12px;font-weight:600;color:oklch(0.84 0.10 148);line-height:1.35}
-.side-sister-s{display:block;margin-top:2px;font-size:10.5px;color:var(--fg-3);line-height:1.35}
-.side-cta{margin:8px 4px 0;padding:11px 12px;width:calc(100% - 8px);display:flex;align-items:center;justify-content:space-between;gap:8px;border:1px solid oklch(0.80 0.075 80 / .28);border-radius:10px;background:linear-gradient(135deg,oklch(0.22 0.014 78 / .72),oklch(0.18 0.006 75 / .9));color:var(--fg);text-align:left;transition:border-color .18s,transform .18s,background .18s}
-.side-cta:hover{border-color:var(--accent);transform:translateY(-1px);background:linear-gradient(135deg,oklch(0.25 0.02 78 / .85),oklch(0.19 0.008 75 / .95))}
-.side-cta-t{display:block;font-size:12.5px;font-weight:600;color:var(--accent-2);line-height:1.35}
-.side-cta-s{display:block;margin-top:2px;font-size:10.5px;color:var(--fg-3);line-height:1.35}
-.side-cta-arr{color:var(--accent);font-size:14px;flex:0 0 auto}
-.panel-contact{margin-top:14px;padding:9px 12px;width:100%;display:flex;align-items:center;justify-content:space-between;gap:8px;border:1px dashed oklch(0.80 0.075 80 / .32);border-radius:8px;background:oklch(0.80 0.075 80 / .05);color:var(--fg-2);font-size:11.5px;text-align:left;transition:border-color .18s,color .18s,background .18s}
-.panel-contact:hover{border-color:var(--accent);color:var(--accent-2);background:oklch(0.80 0.075 80 / .10)}
-.panel.is-rolling .panel-contact{display:none}
+.side-dock{margin-top:16px;padding-top:12px;border-top:1px solid var(--line-soft);display:flex;flex-direction:column;gap:4px}
+.side-dock-head{display:flex;justify-content:space-between;align-items:baseline;padding:0 10px 6px;font:9.5px/1 var(--mono);letter-spacing:.16em;color:var(--fg-3)}
+.side-dock-head span:last-child{color:oklch(0.80 0.075 80 / .72)}
+.dock-item{display:flex;align-items:center;gap:10px;width:100%;padding:8px 9px;border:1px solid transparent;border-radius:9px;background:transparent;color:var(--fg);text-decoration:none;text-align:left;transition:background .18s var(--ease),border-color .18s var(--ease)}
+.dock-item:hover{background:oklch(0.205 0.008 75 / .92);border-color:oklch(0.80 0.075 80 / .28)}
+.dock-ico{width:28px;height:28px;border-radius:7px;display:inline-flex;align-items:center;justify-content:center;flex:0 0 auto;background:oklch(0.195 0.007 75);border:1px solid var(--line-soft);color:var(--accent);transition:border-color .18s,background .18s}
+.dock-item:hover .dock-ico{border-color:oklch(0.80 0.075 80 / .45);background:oklch(0.80 0.075 80 / .10)}
+.dock-body{flex:1;min-width:0}
+.dock-row{display:flex;align-items:center;gap:5px}
+.dock-t{font-size:12.5px;font-weight:500;color:var(--fg);line-height:1.3;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;transition:color .18s}
+.dock-item:hover .dock-t{color:var(--accent-2)}
+.dock-s{display:block;margin-top:2px;font-size:10.5px;color:var(--fg-3);line-height:1.3;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.dock-arr{font-size:12px;color:var(--fg-3);flex:0 0 auto;transition:transform .18s var(--ease),color .18s}
+.dock-item:hover .dock-arr{color:var(--accent);transform:translate(2px,-1px)}
+.ad-pill{display:inline-flex;align-items:center;padding:1px 5px;border-radius:4px;border:1px solid var(--line);background:oklch(0.16 0.006 75);color:var(--fg-3);font:9px/1.3 var(--mono);letter-spacing:.04em;flex:0 0 auto}
+.panel-contact{margin-top:14px;padding:9px 12px;width:100%;display:flex;align-items:center;justify-content:space-between;gap:8px;border:1px solid var(--line-soft);border-radius:8px;background:oklch(0.195 0.007 75);color:var(--fg-2);font-size:11.5px;text-align:left;transition:border-color .18s,color .18s,background .18s}
+.panel-contact:hover{border-color:oklch(0.80 0.075 80 / .45);color:var(--accent-2);background:oklch(0.80 0.075 80 / .07)}
+.panel-sponsor{margin-top:7px;padding:8px 12px;width:100%;display:flex;align-items:center;justify-content:space-between;gap:8px;border:1px solid var(--line-soft);border-radius:8px;background:transparent;color:var(--fg-3);font-size:11.5px;text-decoration:none;transition:border-color .18s,color .18s,background .18s}
+.panel-sponsor:hover{border-color:oklch(0.80 0.075 80 / .40);color:var(--fg);background:oklch(0.195 0.007 75)}
+.panel-sponsor-r{display:inline-flex;align-items:center;gap:6px;flex:0 0 auto;color:var(--accent-2);font-weight:500;white-space:nowrap}
+.panel.is-rolling .panel-contact,.panel.is-rolling .panel-sponsor{display:none}
 dialog.contact-dlg{width:min(520px,94vw);max-height:92vh;padding:0;border:1px solid oklch(0.80 0.075 80 / .35);border-radius:16px;background:var(--bg-2);box-shadow:0 24px 72px rgba(0,0,0,.72)}
 .cdlg-wrap{padding:20px 22px 22px;overflow-y:auto;max-height:92vh}
 .cdlg-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:14px}
@@ -683,7 +695,7 @@ dialog[open]{animation:dialogIn .22s var(--ease)}
   .brand img{width:34px;height:36px}
   .brand-cn{font-size:15px}
   .brand-en{font-size:8px}
-  .side-label,.side-sister,.side-cta,.side-foot{display:none}
+  .side-label,.side-dock,.side-foot{display:none}
   .cats{flex-direction:row;gap:6px;overflow-x:auto;padding-bottom:2px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
   .cats::-webkit-scrollbar{display:none}
   .tab{width:auto;flex:0 0 auto;padding:7px 12px;border:1px solid var(--line);border-radius:999px;font-size:12.5px;gap:6px}
@@ -772,20 +784,33 @@ dialog[open]{animation:dialogIn .22s var(--ease)}
     </a>
     <div class="side-label"><span>分类索引</span><span>INDEX</span></div>
     <nav class="cats" id="cats" aria-label="按分类筛选"></nav>
-    <a class="side-sister" href="https://lukaizj.github.io/video-prompt-hub/" target="_blank" rel="noopener">
-      <span>
-        <span class="side-sister-t">姐妹站 · 视频提示词画廊</span>
-        <span class="side-sister-s">6,279 条视频 Prompt · 含 Muse 专区</span>
-      </span>
-      <span class="side-cta-arr" aria-hidden="true">↗</span>
-    </a>
-    <button type="button" class="side-cta" data-open-contact="1">
-      <span>
-        <span class="side-cta-t">公众号 / 加主理人微信</span>
-        <span class="side-cta-s">进 AI 交流群 · 领原图打包 · 合作</span>
-      </span>
-      <span class="side-cta-arr" aria-hidden="true">→</span>
-    </button>
+    <div class="side-dock" aria-label="延伸入口">
+      <div class="side-dock-head"><span>延伸入口</span><span>LINKS</span></div>
+      <a class="dock-item" href="https://lukaizj.github.io/video-prompt-hub/" target="_blank" rel="noopener">
+        <span class="dock-ico" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2.5"/><polygon points="10 9 15 12 10 15 10 9" fill="currentColor" stroke="none"/></svg></span>
+        <span class="dock-body">
+          <span class="dock-row"><span class="dock-t">视频提示词画廊</span></span>
+          <span class="dock-s">6,279 条 · 姐妹站</span>
+        </span>
+        <span class="dock-arr" aria-hidden="true">↗</span>
+      </a>
+      <button type="button" class="dock-item" data-open-contact="1">
+        <span class="dock-ico" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg></span>
+        <span class="dock-body">
+          <span class="dock-row"><span class="dock-t">公众号 · 加微信</span></span>
+          <span class="dock-s">交流群 · 原图包 · 合作</span>
+        </span>
+        <span class="dock-arr" aria-hidden="true">→</span>
+      </button>
+      <a class="dock-item" href="https://cn.goingbus.com/?s=3at9AXEueB" target="_blank" rel="noopener noreferrer sponsored">
+        <span class="dock-ico" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg></span>
+        <span class="dock-body">
+          <span class="dock-row"><span class="dock-t">AI 账号合租</span><span class="ad-pill">推广</span></span>
+          <span class="dock-s">环球巴士 · 首单 95 折</span>
+        </span>
+        <span class="dock-arr" aria-hidden="true">↗</span>
+      </a>
+    </div>
     <div class="side-foot"><span>PROMPT GALLERY</span><span>2026</span></div>
   </aside>
 
@@ -923,6 +948,10 @@ dialog[open]{animation:dialogIn .22s var(--ease)}
           <span>想要全套原图打包或进 AI 工具交流群？加主理人微信 / 关注公众号</span>
           <span aria-hidden="true">→</span>
         </button>
+        <a class="panel-sponsor" href="https://cn.goingbus.com/?s=3at9AXEueB" target="_blank" rel="noopener noreferrer sponsored">
+          <span>缺 ChatGPT / Gemini / AI 账号？</span>
+          <span class="panel-sponsor-r"><span class="ad-pill">推广</span><span>环球巴士 95 折 ↗</span></span>
+        </a>
       </div>
     </aside>
   </div>
