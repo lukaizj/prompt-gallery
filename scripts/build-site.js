@@ -911,7 +911,7 @@ dialog[open]{animation:dialogIn .22s var(--ease)}
           <span class="dock-go">前往 ↗</span>
         </span>
       </a>
-      <a class="dock-card is-video" href="https://lukaizj.github.io/video-prompt-hub/" target="_blank" rel="noopener">
+      <a class="dock-card is-video" href="https://video.qidianforge.com/" target="_blank" rel="noopener">
         <span class="dock-top">
           <span class="dock-ico" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2.5"/><polygon points="10 9 15 12 10 15 10 9" fill="currentColor" stroke="none"/></svg></span>
           <span class="dock-title">视频提示词画廊</span>
@@ -946,7 +946,8 @@ dialog[open]{animation:dialogIn .22s var(--ease)}
         <div class="mast-aside">
           <p class="mast-sub">为灵感而编的 AI 图像与提示词档案，持续更新中。每一张图，都带着完整的创作指令。</p>
           <div class="mast-links">
-            <a class="mast-link is-accent" href="https://lukaizj.github.io/video-prompt-hub/" target="_blank" rel="noopener" title="姐妹站：6,279 条 AI 视频提示词在线画廊">视频提示词站 <span aria-hidden="true">↗</span></a>
+            <a class="mast-link is-accent" href="https://qidianforge.com/" target="_blank" rel="noopener" title="奇点造物所统一入口：图像画廊 / 视频画廊 / 开源工作流">工作站主页 <span aria-hidden="true">↗</span></a>
+            <a class="mast-link is-accent" href="https://video.qidianforge.com/" target="_blank" rel="noopener" title="姐妹站：6,279 条 AI 视频提示词在线画廊">视频提示词站 <span aria-hidden="true">↗</span></a>
             <a class="mast-link" href="https://github.com/lukaizj/video-prompt-hub" target="_blank" rel="noopener" title="Video Prompt Hub GitHub 仓库">视频库 GitHub <span aria-hidden="true">↗</span></a>
             <a class="mast-link" href="https://github.com/lukaizj/prompt-gallery" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
             <a class="mast-link" href="https://github.com/lukaizj/prompt-gallery/releases" target="_blank" rel="noopener">原图 Release <span aria-hidden="true">↗</span></a>
@@ -1126,7 +1127,7 @@ dialog[open]{animation:dialogIn .22s var(--ease)}
         <span class="cdlg-proj-s">6,279 条带真实画面的 AI 视频提示词暗房画廊（含 Muse 专区）</span>
       </span>
       <span class="cdlg-proj-links">
-        <a class="cdlg-proj-pill is-primary" href="https://lukaizj.github.io/video-prompt-hub/" target="_blank" rel="noopener">在线站 ↗</a>
+        <a class="cdlg-proj-pill is-primary" href="https://video.qidianforge.com/" target="_blank" rel="noopener">在线站 ↗</a>
         <a class="cdlg-proj-pill" href="https://github.com/lukaizj/video-prompt-hub" target="_blank" rel="noopener">GitHub ↗</a>
       </span>
     </div>
