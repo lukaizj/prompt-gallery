@@ -5,40 +5,40 @@
   "categories": [
     {
       "name": "人像写真",
-      "count": 12103,
-      "curatedCount": 2562,
+      "count": 12348,
+      "curatedCount": 2569,
       "subcategories": [
         {
           "name": "纯人物摄影",
-          "count": 4607
+          "count": 4594
         },
         {
           "name": "时尚人像",
-          "count": 3547
+          "count": 3461
         },
         {
           "name": "高端女性杂志",
-          "count": 2274
+          "count": 2393
         },
         {
           "name": "古风女生",
-          "count": 649
-        },
-        {
-          "name": "真人日漫",
-          "count": 243
+          "count": 667
         },
         {
           "name": "情侣合照",
-          "count": 237
+          "count": 368
         },
         {
           "name": "男性",
-          "count": 232
+          "count": 309
+        },
+        {
+          "name": "真人日漫",
+          "count": 234
         },
         {
           "name": "多人合照",
-          "count": 122
+          "count": 129
         },
         {
           "name": "高端男性杂志",
@@ -50,7 +50,7 @@
         },
         {
           "name": "证件照",
-          "count": 26
+          "count": 27
         },
         {
           "name": "人物背景",
@@ -60,52 +60,52 @@
     },
     {
       "name": "海报设计",
-      "count": 4472,
-      "curatedCount": 1116,
+      "count": 4397,
+      "curatedCount": 1138,
       "subcategories": [
         {
           "name": "9宫格",
-          "count": 984
+          "count": 987
         },
         {
           "name": "创意海报",
-          "count": 949
+          "count": 817
         },
         {
           "name": "城市海报",
-          "count": 388
+          "count": 401
         },
         {
           "name": "艺术女性海报",
-          "count": 333
+          "count": 332
         },
         {
           "name": "文字+人物海报",
-          "count": 312
+          "count": 327
         },
         {
           "name": "东方文字海报",
-          "count": 276
+          "count": 277
         },
         {
           "name": "电影封面",
-          "count": 247
-        },
-        {
-          "name": "商业海报",
-          "count": 232
+          "count": 252
         },
         {
           "name": "体育海报",
-          "count": 232
+          "count": 238
+        },
+        {
+          "name": "商业海报",
+          "count": 231
         },
         {
           "name": "信息图与卡片",
-          "count": 195
+          "count": 208
         },
         {
           "name": "饮料甜品海报",
-          "count": 161
+          "count": 164
         },
         {
           "name": "新媒体海报",
@@ -123,12 +123,12 @@
     },
     {
       "name": "动漫二次元",
-      "count": 1567,
+      "count": 1560,
       "curatedCount": 1409,
       "subcategories": [
         {
           "name": "动漫插画",
-          "count": 272
+          "count": 273
         },
         {
           "name": "动漫or二次元",
@@ -136,7 +136,7 @@
         },
         {
           "name": "角色板or三视图",
-          "count": 248
+          "count": 243
         },
         {
           "name": "可爱动漫",
@@ -160,7 +160,7 @@
         },
         {
           "name": "复古动漫",
-          "count": 37
+          "count": 34
         },
         {
           "name": "二次元动漫美女",
@@ -170,35 +170,35 @@
     },
     {
       "name": "随手拍",
-      "count": 2300,
+      "count": 2284,
       "curatedCount": 558,
       "subcategories": [
         {
           "name": "随手拍",
-          "count": 2300
+          "count": 2284
         }
       ]
     },
     {
       "name": "插画艺术",
-      "count": 2182,
-      "curatedCount": 474,
+      "count": 2171,
+      "curatedCount": 476,
       "subcategories": [
         {
           "name": "3D微缩与盲盒",
-          "count": 732
+          "count": 756
         },
         {
           "name": "治愈风格",
-          "count": 237
+          "count": 231
         },
         {
           "name": "油画or水彩",
-          "count": 203
+          "count": 192
         },
         {
           "name": "超现实艺术",
-          "count": 193
+          "count": 185
         },
         {
           "name": "涂鸦画",
@@ -206,11 +206,11 @@
         },
         {
           "name": "手绘标注",
-          "count": 165
+          "count": 159
         },
         {
           "name": "漫画",
-          "count": 121
+          "count": 118
         },
         {
           "name": "中国古代",
@@ -218,7 +218,7 @@
         },
         {
           "name": "手工剪纸",
-          "count": 75
+          "count": 74
         },
         {
           "name": "人or物拆解",
@@ -260,16 +260,16 @@
     },
     {
       "name": "性感写真",
-      "count": 1583,
+      "count": 1604,
       "curatedCount": 855,
       "subcategories": [
         {
           "name": "大凶美女",
-          "count": 806
+          "count": 811
         },
         {
           "name": "不漏诱惑",
-          "count": 507
+          "count": 522
         },
         {
           "name": "多图大凶",
@@ -281,7 +281,7 @@
         },
         {
           "name": "古风大凶美女",
-          "count": 75
+          "count": 76
         },
         {
           "name": "媚眼诱惑",
@@ -291,28 +291,28 @@
     },
     {
       "name": "产品电商",
-      "count": 924,
-      "curatedCount": 138,
+      "count": 972,
+      "curatedCount": 148,
       "subcategories": [
         {
           "name": "美食产品海报",
-          "count": 408
+          "count": 468
         },
         {
           "name": "女性产品海报",
-          "count": 240
+          "count": 253
         },
         {
           "name": "商品与静物",
-          "count": 180
+          "count": 147
         },
         {
           "name": "电子产品海报",
-          "count": 69
+          "count": 73
         },
         {
           "name": "手办与周边",
-          "count": 16
+          "count": 20
         },
         {
           "name": "冰箱贴",
@@ -326,88 +326,88 @@
     },
     {
       "name": "自然风景",
-      "count": 140,
+      "count": 43,
       "curatedCount": 0,
       "subcategories": [
         {
           "name": "自然风光",
-          "count": 99
+          "count": 19
         },
         {
           "name": "城市夜景",
-          "count": 22
+          "count": 13
         },
         {
           "name": "奇幻景观",
-          "count": 19
+          "count": 11
         }
       ]
     },
     {
       "name": "建筑空间",
-      "count": 261,
-      "curatedCount": 64,
+      "count": 122,
+      "curatedCount": 37,
       "subcategories": [
         {
           "name": "建筑or空间",
-          "count": 261
+          "count": 122
         }
       ]
     },
     {
       "name": "车辆机械",
-      "count": 168,
-      "curatedCount": 82,
+      "count": 113,
+      "curatedCount": 64,
       "subcategories": [
         {
           "name": "车",
-          "count": 127
-        },
-        {
-          "name": "3D",
-          "count": 27
+          "count": 84
         },
         {
           "name": "汽车拆解",
-          "count": 14
+          "count": 19
+        },
+        {
+          "name": "3D",
+          "count": 10
         }
       ]
     },
     {
       "name": "修图编辑",
-      "count": 82,
+      "count": 52,
       "curatedCount": 0,
       "subcategories": [
         {
           "name": "人像修图",
-          "count": 40
+          "count": 30
         },
         {
           "name": "图生图与换装",
-          "count": 26
+          "count": 14
         },
         {
           "name": "风格转绘",
-          "count": 9
+          "count": 5
         },
         {
           "name": "场景替换",
-          "count": 7
+          "count": 3
         }
       ]
     },
     {
       "name": "游戏",
-      "count": 238,
+      "count": 240,
       "curatedCount": 89,
       "subcategories": [
         {
           "name": "游戏",
-          "count": 140
+          "count": 132
         },
         {
           "name": "原神",
-          "count": 56
+          "count": 69
         },
         {
           "name": "英雄联盟",
@@ -415,11 +415,11 @@
         },
         {
           "name": "卡牌栅格",
-          "count": 15
+          "count": 13
         },
         {
           "name": "高达",
-          "count": 10
+          "count": 9
         }
       ]
     },
@@ -456,28 +456,28 @@
     },
     {
       "name": "其他",
-      "count": 984,
-      "curatedCount": 185,
+      "count": 1098,
+      "curatedCount": 189,
       "subcategories": [
         {
           "name": "其他/未归类",
-          "count": 553
+          "count": 657
         },
         {
           "name": "logo",
-          "count": 117
+          "count": 122
         },
         {
           "name": "表情包",
-          "count": 84
-        },
-        {
-          "name": "动物",
-          "count": 83
+          "count": 85
         },
         {
           "name": "直播画面",
-          "count": 71
+          "count": 80
+        },
+        {
+          "name": "动物",
+          "count": 78
         },
         {
           "name": "手写体",

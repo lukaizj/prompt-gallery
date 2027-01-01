@@ -2,13 +2,13 @@
  {
   "name": "人像写真",
   "slug": "portrait",
-  "count": 2562,
+  "count": 2569,
   "file": "portrait.json"
  },
  {
   "name": "海报设计",
   "slug": "poster",
-  "count": 1116,
+  "count": 1138,
   "file": "poster.json"
  },
  {
@@ -26,7 +26,7 @@
  {
   "name": "插画艺术",
   "slug": "illustration",
-  "count": 474,
+  "count": 476,
   "file": "illustration.json"
  },
  {
@@ -38,19 +38,19 @@
  {
   "name": "产品电商",
   "slug": "product",
-  "count": 138,
+  "count": 148,
   "file": "product.json"
  },
  {
   "name": "建筑空间",
   "slug": "architecture",
-  "count": 64,
+  "count": 37,
   "file": "architecture.json"
  },
  {
   "name": "车辆机械",
   "slug": "vehicle",
-  "count": 82,
+  "count": 64,
   "file": "vehicle.json"
  },
  {
@@ -68,7 +68,7 @@
  {
   "name": "其他",
   "slug": "other",
-  "count": 185,
+  "count": 189,
   "file": "other.json"
  }
 ]
