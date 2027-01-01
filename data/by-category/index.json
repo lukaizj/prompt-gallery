@@ -2,43 +2,43 @@
  {
   "name": "人像写真",
   "slug": "portrait",
-  "count": 2581,
+  "count": 2562,
   "file": "portrait.json"
  },
  {
   "name": "海报设计",
   "slug": "poster",
-  "count": 1066,
+  "count": 1116,
   "file": "poster.json"
  },
  {
   "name": "动漫二次元",
   "slug": "anime",
-  "count": 1414,
+  "count": 1409,
   "file": "anime.json"
  },
  {
   "name": "随手拍",
   "slug": "snapshot",
-  "count": 557,
+  "count": 558,
   "file": "snapshot.json"
  },
  {
   "name": "插画艺术",
   "slug": "illustration",
-  "count": 465,
+  "count": 474,
   "file": "illustration.json"
  },
  {
   "name": "性感写真",
   "slug": "sexy",
-  "count": 854,
+  "count": 855,
   "file": "sexy.json"
  },
  {
   "name": "产品电商",
   "slug": "product",
-  "count": 137,
+  "count": 138,
   "file": "product.json"
  },
  {
@@ -50,13 +50,13 @@
  {
   "name": "车辆机械",
   "slug": "vehicle",
-  "count": 107,
+  "count": 82,
   "file": "vehicle.json"
  },
  {
   "name": "游戏",
   "slug": "game",
-  "count": 88,
+  "count": 89,
   "file": "game.json"
  },
  {
@@ -68,7 +68,7 @@
  {
   "name": "其他",
   "slug": "other",
-  "count": 199,
+  "count": 185,
   "file": "other.json"
  }
 ]
