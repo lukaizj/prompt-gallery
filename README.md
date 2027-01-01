@@ -1,5 +1,5 @@
 <div align="center">
-  <a href="https://lukaizj.github.io/prompt-gallery/">
+  <a href="https://image.qidianforge.com/">
     <img src="assets/singularity-logo.png" alt="奇点造物所 Prompt Gallery" width="112">
   </a>
   <h1>Prompt Gallery</h1>
@@ -13,11 +13,11 @@
     <a href="https://linux.do/t/topic/3434185"><img src="https://img.shields.io/badge/LINUX%20DO-%E5%BC%80%E6%BA%90%E7%A4%BE%E5%8C%BA-F5B041.svg?style=flat-square&labelColor=181614" alt="LINUX DO" /></a>
   </p>
   <p>
-    <a href="https://lukaizj.github.io/prompt-gallery/">
+    <a href="https://image.qidianforge.com/">
       <img src="https://img.shields.io/badge/%E7%AB%8B%E5%8D%B3%E4%BD%93%E9%AA%8C-%E6%89%93%E5%BC%80%E5%9C%A8%E7%BA%BF%E7%94%BB%E5%BB%8A%20%E2%86%97-c9a96e?style=for-the-badge&labelColor=181614" alt="打开在线画廊">
     </a>
     &nbsp;
-    <a href="https://lukaizj.github.io/video-prompt-hub/">
+    <a href="https://video.qidianforge.com/">
       <img src="https://img.shields.io/badge/%E5%A7%90%E5%A6%B9%E7%AB%99-%E8%A7%86%E9%A2%91%E6%8F%90%E7%A4%BA%E8%AF%8D%E7%94%BB%E5%BB%8A%206%2C279%20%E6%9D%A1%20%E2%86%97-4fbf6a?style=for-the-badge&labelColor=181614" alt="打开姐妹站 Video Prompt Hub">
     </a>
   </p>
@@ -33,7 +33,7 @@
 </div>
 
 <p align="center">
-  <a href="https://lukaizj.github.io/prompt-gallery/">
+  <a href="https://image.qidianforge.com/">
     <img src="docs/preview.webp" alt="Prompt Gallery 界面预览（点击进入在线画廊）" width="880">
   </a>
 </p>
@@ -64,25 +64,25 @@
 
 <table align="center" width="100%">
   <tr>
-    <td align="center" width="14.2%"><a href="https://lukaizj.github.io/prompt-gallery/site/index.html?cat=%E4%BA%BA%E5%83%8F%E5%86%99%E7%9C%9F"><b>人像写真</b></a><br><sub>11,135</sub></td>
-    <td align="center" width="14.2%"><a href="https://lukaizj.github.io/prompt-gallery/site/index.html?cat=%E6%B5%B7%E6%8A%A5%E8%AE%BE%E8%AE%A1"><b>海报设计</b></a><br><sub>4,290</sub></td>
-    <td align="center" width="14.2%"><a href="https://lukaizj.github.io/prompt-gallery/site/index.html?cat=%E9%9A%8F%E6%89%8B%E6%8B%8D"><b>随手拍</b></a><br><sub>2,085</sub></td>
-    <td align="center" width="14.2%"><a href="https://lukaizj.github.io/prompt-gallery/site/index.html?cat=%E6%8F%92%E7%94%BB%E8%89%BA%E6%9C%AF"><b>插画艺术</b></a><br><sub>1,976</sub></td>
-    <td align="center" width="14.2%"><a href="https://lukaizj.github.io/prompt-gallery/site/index.html?cat=%E5%8A%A8%E6%BC%AB%E4%BA%8C%E6%AC%A1%E5%85%83"><b>动漫二次元</b></a><br><sub>1,875</sub></td>
-    <td align="center" width="14.2%"><a href="https://lukaizj.github.io/prompt-gallery/site/index.html?cat=%E6%80%A7%E6%84%9F%E5%86%99%E7%9C%9F"><b>性感写真</b></a><br><sub>1,540</sub></td>
-    <td align="center" width="14.2%"><a href="https://lukaizj.github.io/prompt-gallery/site/index.html?cat=%E4%BA%A7%E5%93%81%E7%94%B5%E5%95%86"><b>产品电商</b></a><br><sub>763</sub></td>
+    <td align="center" width="14.2%"><a href="https://image.qidianforge.com/site/index.html?cat=%E4%BA%BA%E5%83%8F%E5%86%99%E7%9C%9F"><b>人像写真</b></a><br><sub>11,135</sub></td>
+    <td align="center" width="14.2%"><a href="https://image.qidianforge.com/site/index.html?cat=%E6%B5%B7%E6%8A%A5%E8%AE%BE%E8%AE%A1"><b>海报设计</b></a><br><sub>4,290</sub></td>
+    <td align="center" width="14.2%"><a href="https://image.qidianforge.com/site/index.html?cat=%E9%9A%8F%E6%89%8B%E6%8B%8D"><b>随手拍</b></a><br><sub>2,085</sub></td>
+    <td align="center" width="14.2%"><a href="https://image.qidianforge.com/site/index.html?cat=%E6%8F%92%E7%94%BB%E8%89%BA%E6%9C%AF"><b>插画艺术</b></a><br><sub>1,976</sub></td>
+    <td align="center" width="14.2%"><a href="https://image.qidianforge.com/site/index.html?cat=%E5%8A%A8%E6%BC%AB%E4%BA%8C%E6%AC%A1%E5%85%83"><b>动漫二次元</b></a><br><sub>1,875</sub></td>
+    <td align="center" width="14.2%"><a href="https://image.qidianforge.com/site/index.html?cat=%E6%80%A7%E6%84%9F%E5%86%99%E7%9C%9F"><b>性感写真</b></a><br><sub>1,540</sub></td>
+    <td align="center" width="14.2%"><a href="https://image.qidianforge.com/site/index.html?cat=%E4%BA%A7%E5%93%81%E7%94%B5%E5%95%86"><b>产品电商</b></a><br><sub>763</sub></td>
   </tr>
   <tr>
-    <td align="center"><a href="https://lukaizj.github.io/prompt-gallery/site/index.html?cat=%E5%BB%BA%E7%AD%91%E7%A9%BA%E9%97%B4"><b>建筑空间</b></a><br><sub>246</sub></td>
-    <td align="center"><a href="https://lukaizj.github.io/prompt-gallery/site/index.html?cat=%E8%BD%A6%E8%BE%86%E6%9C%BA%E6%A2%B0"><b>车辆机械</b></a><br><sub>235</sub></td>
-    <td align="center"><a href="https://lukaizj.github.io/prompt-gallery/site/index.html?cat=%E8%87%AA%E7%84%B6%E9%A3%8E%E6%99%AF"><b>自然风景</b></a><br><sub>222</sub></td>
-    <td align="center"><a href="https://lukaizj.github.io/prompt-gallery/site/index.html?cat=%E6%B8%B8%E6%88%8F"><b>游戏</b></a><br><sub>179</sub></td>
-    <td align="center"><a href="https://lukaizj.github.io/prompt-gallery/site/index.html?cat=%E4%BF%AE%E5%9B%BE%E7%BC%96%E8%BE%91"><b>修图编辑</b></a><br><sub>82</sub></td>
-    <td align="center"><a href="https://lukaizj.github.io/prompt-gallery/site/index.html?cat=%E7%94%BB%E9%A3%8E%E5%9B%BE%E9%89%B4"><b>画风图鉴</b></a><br><sub>32</sub></td>
-    <td align="center"><a href="https://lukaizj.github.io/prompt-gallery/site/index.html?cat=%E5%85%B6%E4%BB%96"><b>其他</b></a><br><sub>2,376</sub></td>
+    <td align="center"><a href="https://image.qidianforge.com/site/index.html?cat=%E5%BB%BA%E7%AD%91%E7%A9%BA%E9%97%B4"><b>建筑空间</b></a><br><sub>246</sub></td>
+    <td align="center"><a href="https://image.qidianforge.com/site/index.html?cat=%E8%BD%A6%E8%BE%86%E6%9C%BA%E6%A2%B0"><b>车辆机械</b></a><br><sub>235</sub></td>
+    <td align="center"><a href="https://image.qidianforge.com/site/index.html?cat=%E8%87%AA%E7%84%B6%E9%A3%8E%E6%99%AF"><b>自然风景</b></a><br><sub>222</sub></td>
+    <td align="center"><a href="https://image.qidianforge.com/site/index.html?cat=%E6%B8%B8%E6%88%8F"><b>游戏</b></a><br><sub>179</sub></td>
+    <td align="center"><a href="https://image.qidianforge.com/site/index.html?cat=%E4%BF%AE%E5%9B%BE%E7%BC%96%E8%BE%91"><b>修图编辑</b></a><br><sub>82</sub></td>
+    <td align="center"><a href="https://image.qidianforge.com/site/index.html?cat=%E7%94%BB%E9%A3%8E%E5%9B%BE%E9%89%B4"><b>画风图鉴</b></a><br><sub>32</sub></td>
+    <td align="center"><a href="https://image.qidianforge.com/site/index.html?cat=%E5%85%B6%E4%BB%96"><b>其他</b></a><br><sub>2,376</sub></td>
   </tr>
   <tr>
-    <td align="center" colspan="7"><a href="https://lukaizj.github.io/prompt-gallery/"><b>浏览全部作品 ↗</b></a> <sub>27,036</sub></td>
+    <td align="center" colspan="7"><a href="https://image.qidianforge.com/"><b>浏览全部作品 ↗</b></a> <sub>27,036</sub></td>
   </tr>
 </table>
 
@@ -117,7 +117,7 @@ node scripts/verify.js
 
 ## 同作者开源
 
-- **[Video Prompt Hub](https://github.com/lukaizj/video-prompt-hub)** ![Stars](https://img.shields.io/github/stars/lukaizj/video-prompt-hub?style=flat-square&color=c9a96e&labelColor=181614) — 6,279 条带真实画面的 AI 视频提示词暗房画廊（15 大类 / 79 模型 + 377 条 Muse 专区），支持 **[在线站直接体验 ↗](https://lukaizj.github.io/video-prompt-hub/)**。
+- **[Video Prompt Hub](https://github.com/lukaizj/video-prompt-hub)** ![Stars](https://img.shields.io/github/stars/lukaizj/video-prompt-hub?style=flat-square&color=c9a96e&labelColor=181614) — 6,279 条带真实画面的 AI 视频提示词暗房画廊（15 大类 / 79 模型 + 377 条 Muse 专区），支持 **[在线站直接体验 ↗](https://video.qidianforge.com/)**。
 - **[gzh-article-pipeline](https://github.com/lukaizj/gzh-article-pipeline)** ![Stars](https://img.shields.io/github/stars/lukaizj/gzh-article-pipeline?style=flat-square&color=c9a96e&labelColor=181614) — 微信公众号 AI 全自动写稿、封面配图、质检排版与草稿箱推送闭环 Skill。
 
 ## 内容说明
