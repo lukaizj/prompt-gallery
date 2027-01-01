@@ -13,6 +13,10 @@
     <a href="https://linux.do/t/topic/3434185"><img src="https://img.shields.io/badge/LINUX%20DO-%E5%BC%80%E6%BA%90%E7%A4%BE%E5%8C%BA-F5B041.svg?style=flat-square&labelColor=181614" alt="LINUX DO" /></a>
   </p>
   <p>
+    <a href="https://qidianforge.com/">
+      <img src="https://img.shields.io/badge/%E5%A5%87%E7%82%B9%E9%80%A0%E7%89%A9%E6%89%80-qidianforge.com%20%E2%86%97-44403c?style=for-the-badge&labelColor=181614" alt="奇点造物所工作站主页">
+    </a>
+    &nbsp;
     <a href="https://image.qidianforge.com/">
       <img src="https://img.shields.io/badge/%E7%AB%8B%E5%8D%B3%E4%BD%93%E9%AA%8C-%E6%89%93%E5%BC%80%E5%9C%A8%E7%BA%BF%E7%94%BB%E5%BB%8A%20%E2%86%97-c9a96e?style=for-the-badge&labelColor=181614" alt="打开在线画廊">
     </a>
@@ -22,6 +26,8 @@
     </a>
   </p>
   <p>
+    <a href="https://qidianforge.com/">工作站主页</a>
+    &nbsp;·&nbsp;
     <a href="#分类概览">分类直达</a>
     &nbsp;·&nbsp;
     <a href="#开放数据">开放数据</a>
