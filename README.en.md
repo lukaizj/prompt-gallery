@@ -13,6 +13,10 @@
     <a href="https://linux.do"><img src="https://img.shields.io/badge/LINUX%20DO-Community-F5B041.svg?style=flat-square&labelColor=181614" alt="LINUX DO" /></a>
   </p>
   <p>
+    <a href="https://qidianforge.com/">
+      <img src="https://img.shields.io/badge/Qidian%20Forge-Workstation%20Hub%20%E2%86%97-44403c?style=for-the-badge&labelColor=181614" alt="Qidian Forge Workstation Hub">
+    </a>
+    &nbsp;
     <a href="https://image.qidianforge.com/">
       <img src="https://img.shields.io/badge/Try%20Now-Open%20Live%20Gallery%20%E2%86%97-c9a96e?style=for-the-badge&labelColor=181614" alt="Open Live Gallery">
     </a>
@@ -22,6 +26,8 @@
     </a>
   </p>
   <p>
+    <a href="https://qidianforge.com/">Workstation Hub</a>
+    &nbsp;·&nbsp;
     <a href="#categories">Categories</a>
     &nbsp;·&nbsp;
     <a href="#open-dataset">Open Dataset</a>
