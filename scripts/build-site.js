@@ -247,6 +247,10 @@ for (const w of allWorks) {
 const precomputedModels = Array.from(openModelTotals, ([name, count]) => ({ name, count }))
   .sort((a, b) => b.count - a.count);
 
+const datedList = allWorks.map((w) => w.date).filter((d) => typeof d === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(d)).sort();
+const latestDate = datedList.length ? datedList[datedList.length - 1] : '';
+const recentCount = latestDate ? allWorks.filter((w) => w.date === latestDate).length : 0;
+
 const worksJs =
   '(function(d){\n' +
   'var c=d.c,s=d.s,m=d.m,ie=d.ie,te=d.te,fk=d.f,r=d.r,out=new Array(r.length);\n' +
@@ -268,6 +272,7 @@ const worksJs =
   'window.PG_CATEGORIES=' + JSON.stringify(cats.categories) + ';\n' +
   'window.PG_PROMPT_SHARDS=' + JSON.stringify(shards) + ';\n' +
   'window.PG_PROMPTS_VER=' + JSON.stringify(promptsHash) + ';\n' +
+  'window.PG_RECENT=' + JSON.stringify(latestDate ? { date: latestDate, count: recentCount } : null) + ';\n' +
   'window.PG_OPENNANA=' + JSON.stringify(openWorks.length ? { file: 'works-opennana.json', v: openHash, count: openWorks.length, total: allWorks.length, models: precomputedModels } : null) + ';\n';
 
 const worksHash = shortHash(worksJs);
@@ -653,10 +658,11 @@ select:hover{border-color:var(--line-2)}
 .media.is-loaded::before{animation:none;opacity:0}
 .media::after{content:"";position:absolute;left:0;right:0;bottom:0;top:48%;z-index:2;background:linear-gradient(to bottom,transparent,rgba(4,4,4,.88));opacity:0;transition:opacity .3s var(--ease);pointer-events:none}
 .badges{position:absolute;left:10px;top:10px;z-index:4;display:flex;align-items:center;gap:5px;pointer-events:none}
-.no,.multi,.heat{font:10px/1 var(--mono);letter-spacing:.06em;padding:5px 6px;border-radius:4px}
+.no,.multi,.heat,.new-badge{font:10px/1 var(--mono);letter-spacing:.06em;padding:5px 6px;border-radius:4px}
 .no{color:rgba(255,255,255,.9);background:rgba(8,8,8,.55)}
 .multi{background:var(--accent);color:var(--dark);font-weight:600}
 .heat{background:rgba(16,12,8,.74);border:1px solid oklch(0.80 0.075 80 / .45);color:var(--accent-2);font-weight:600}
+.new-badge{background:linear-gradient(135deg,#ead19c,#c7a265);color:#12110e;font-weight:700;letter-spacing:.08em;box-shadow:0 2px 10px rgba(0,0,0,.5)}
 .peek{position:absolute;left:12px;right:12px;bottom:12px;z-index:3;color:#f2eee7;font-size:11.5px;line-height:1.55;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;opacity:0;transform:translateY(5px);transition:opacity .25s var(--ease),transform .25s var(--ease);text-shadow:0 1px 10px rgba(0,0,0,.65);pointer-events:none}
 .caption{display:flex;align-items:baseline;justify-content:space-between;gap:10px;padding:9px 2px 0}
 .c-title{font-size:13px;line-height:1.5;color:var(--fg);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;transition:color .18s}
@@ -791,6 +797,10 @@ dialog[open]{animation:dialogIn .22s var(--ease)}
 .panel.is-rolling .sim-box{display:none}
 .tab.is-fav-tab .dot{background:var(--accent);opacity:.65;border-radius:2px;transform:rotate(45deg)}
 .tab.is-fav-tab.on .dot{opacity:1}
+.tab.is-recent-tab .dot{background:var(--accent);border-color:var(--accent);box-shadow:0 0 8px oklch(0.80 0.075 80 / .75)}
+.tab.is-recent-tab .nm{color:var(--accent-2);display:inline-flex;align-items:center;gap:6px}
+.tab.is-recent-tab .ct{color:var(--accent);font-weight:600}
+.tab-date-pill{padding:1.5px 5px;border-radius:4px;background:oklch(0.80 0.075 80 / .14);border:1px solid oklch(0.80 0.075 80 / .36);color:var(--accent-2);font:9px/1.25 var(--mono);letter-spacing:.04em}
 
 .toast{position:fixed;left:50%;bottom:28px;z-index:var(--z-toast);transform:translate(-50%,10px);padding:8px 16px;border-radius:999px;background:var(--accent);color:var(--dark);font-size:12.5px;font-weight:500;opacity:0;pointer-events:none;transition:opacity .2s,transform .2s var(--ease)}
 .toast.is-show{opacity:1;transform:translate(-50%,0)}
@@ -847,7 +857,7 @@ dialog[open]{animation:dialogIn .22s var(--ease)}
   .card-acts{top:8px;right:8px;gap:4px}
   .fav-btn,.quick-copy{font-size:9.5px;padding:4px 6px}
   .badges{left:8px;top:8px;gap:3px}
-  .no,.multi,.heat{font-size:9px;padding:4px 5px}
+  .no,.multi,.heat,.new-badge{font-size:9px;padding:4px 5px}
   .mast-title{letter-spacing:-.02em}
   .listbar{padding:12px 0 10px;gap:10px}
 }
@@ -917,7 +927,7 @@ dialog[open]{animation:dialogIn .22s var(--ease)}
           <span class="dock-title">视频提示词画廊</span>
           <span class="dock-tag">姐妹站</span>
         </span>
-        <span class="dock-desc">6,279 条视频提示词 · 含 Muse</span>
+        <span class="dock-desc">6,399 条视频提示词 · 含 Muse</span>
         <span class="dock-foot">
           <span class="dock-brand">Video Prompt Hub</span>
           <span class="dock-go">逛逛 ↗</span>
@@ -947,7 +957,7 @@ dialog[open]{animation:dialogIn .22s var(--ease)}
           <p class="mast-sub">为灵感而编的 AI 图像与提示词档案，持续更新中。每一张图，都带着完整的创作指令。</p>
           <div class="mast-links">
             <a class="mast-link is-accent" href="https://qidianforge.com/" target="_blank" rel="noopener" title="奇点造物所统一入口：图像画廊 / 视频画廊 / 开源工作流">工作站主页 <span aria-hidden="true">↗</span></a>
-            <a class="mast-link is-accent" href="https://video.qidianforge.com/" target="_blank" rel="noopener" title="姐妹站：6,279 条 AI 视频提示词在线画廊">视频提示词站 <span aria-hidden="true">↗</span></a>
+            <a class="mast-link is-accent" href="https://video.qidianforge.com/" target="_blank" rel="noopener" title="姐妹站：6,399 条 AI 视频提示词在线画廊">视频提示词站 <span aria-hidden="true">↗</span></a>
             <a class="mast-link" href="https://github.com/lukaizj/video-prompt-hub" target="_blank" rel="noopener" title="Video Prompt Hub GitHub 仓库">视频库 GitHub <span aria-hidden="true">↗</span></a>
             <a class="mast-link" href="https://github.com/lukaizj/prompt-gallery" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
             <a class="mast-link" href="https://github.com/lukaizj/prompt-gallery/releases" target="_blank" rel="noopener">原图 Release <span aria-hidden="true">↗</span></a>
@@ -994,6 +1004,7 @@ dialog[open]{animation:dialogIn .22s var(--ease)}
         </button>
         <div class="sort-seg" id="sortSeg" role="group" aria-label="排序方式">
           <button type="button" class="sort-seg-btn is-active" data-sort="shuffle" aria-pressed="true" title="随机漫游">随机</button>
+          <button type="button" class="sort-seg-btn" data-sort="newest" aria-pressed="false" title="按最新入库日期倒序">最新</button>
           <button type="button" class="sort-seg-btn" data-sort="hot" aria-pressed="false" title="按热度从高到低排序">热度</button>
           <button type="button" class="sort-seg-btn" data-sort="seq" aria-pressed="false" title="按收录顺序排序">顺序</button>
         </div>
@@ -1124,7 +1135,7 @@ dialog[open]{animation:dialogIn .22s var(--ease)}
     <div class="cdlg-proj-row">
       <span>
         <span class="cdlg-proj-t">姐妹站 · Video Prompt Hub</span>
-        <span class="cdlg-proj-s">6,279 条带真实画面的 AI 视频提示词暗房画廊（含 Muse 专区）</span>
+        <span class="cdlg-proj-s">6,399 条带真实画面的 AI 视频提示词暗房画廊（含 Muse 专区）</span>
       </span>
       <span class="cdlg-proj-links">
         <a class="cdlg-proj-pill is-primary" href="https://video.qidianforge.com/" target="_blank" rel="noopener">在线站 ↗</a>
@@ -1151,6 +1162,7 @@ var W = Array.isArray(window.PG_WORKS) ? window.PG_WORKS : [];
 var CATS = Array.isArray(window.PG_CATEGORIES) ? window.PG_CATEGORIES : [];
 var PROMPT_SHARDS = Array.isArray(window.PG_PROMPT_SHARDS) ? window.PG_PROMPT_SHARDS : [];
 var PROMPTS_VER = window.PG_PROMPTS_VER || '';
+var RECENT_META = window.PG_RECENT || null;
 var OPENNANA_META = window.PG_OPENNANA || null;
 var DATA_CACHE = 'pg-data-v1';
 function cachedFetchJson(url, opts){
@@ -1182,6 +1194,7 @@ var promptQueue = [];
 var SHARD_CONCURRENCY = 6;
 var PAGE_SIZE = 60;
 var SEXY_CATEGORY = '性感写真';
+var RECENT_CATEGORY = '__recent__';
 var FAV_CATEGORY = '__fav__';
 var FAV_STORAGE_KEY = 'pg_favs_v1';
 var favIds = [];
@@ -1282,12 +1295,22 @@ function seededShuffle(arr, seed){
 }
 function orderWorks(list){
   if (list.length < 2) return list;
+  if (state.sort === 'newest') {
+    return list.slice().sort(function(a, b){
+      var da = a.date || '', db = b.date || '';
+      if (db !== da) return db.localeCompare(da);
+      return (a.seq || 0) - (b.seq || 0);
+    });
+  }
   if (state.sort === 'hot') {
     return list.slice().sort(function(a, b){
       var lb = Number(b.likes || 0), la = Number(a.likes || 0);
       if (lb !== la) return lb - la;
       return (a.seq || 0) - (b.seq || 0);
     });
+  }
+  if (state.cat === RECENT_CATEGORY) {
+    return list.slice().sort(function(a, b){ return (a.seq || 0) - (b.seq || 0); });
   }
   if (state.sort === 'seq' || state.q.trim()) return list;
   // 全部视图下：首屏前 36 张优先从美女/写真/随手拍池中随机抽选，每次进来都养眼且不重样，后面全库自然混排
@@ -1314,7 +1337,7 @@ function syncSortUI(){
       btns[i].setAttribute('aria-pressed', active ? 'true' : 'false');
     }
   }
-  if (reshuffleBtn) reshuffleBtn.hidden = state.sort !== 'shuffle' || !!state.q.trim() || state.cat === FAV_CATEGORY;
+  if (reshuffleBtn) reshuffleBtn.hidden = state.sort !== 'shuffle' || !!state.q.trim() || state.cat === FAV_CATEGORY || state.cat === RECENT_CATEGORY;
   if (exportFavBtn) exportFavBtn.hidden = state.cat !== FAV_CATEGORY || favSet.size === 0;
 }
 function syncFavModalBtn(){
@@ -1620,11 +1643,12 @@ function syncNavUI(push){
   if (useLive) {
     if (state.src) catCounts = new Map();
     var targetSrc = state.src;
-    var targetCat = state.cat === FAV_CATEGORY ? '' : state.cat;
+    var targetCat = (state.cat === FAV_CATEGORY || state.cat === RECENT_CATEGORY) ? '' : state.cat;
     for (var i = 0; i < W.length; i++) {
       var w = W[i];
       if (targetSrc && w.source !== targetSrc) continue;
       if (state.cat === FAV_CATEGORY && !favSet.has(w.id)) continue;
+      if (state.cat === RECENT_CATEGORY && (!RECENT_META || w.date !== RECENT_META.date)) continue;
       if (catCounts) catCounts.set(w.category, (catCounts.get(w.category) || 0) + 1);
       if (targetCat && w.category !== targetCat) continue;
       if (w.subcategory) subCounts.set(w.subcategory, (subCounts.get(w.subcategory) || 0) + 1);
@@ -1642,21 +1666,30 @@ function syncNavUI(push){
       catCounts.set(CATS[m].name, Math.max(0, Number(CATS[m].count || 0) - Number(CATS[m].curatedCount || 0)));
     }
   }
-  var all = [{name:'', count:allTotal}, {name:FAV_CATEGORY, label:'我的收藏', count:favSet.size, isFav:true}].concat(CATS.map(function(c){
+  var all = [{name:'', count:allTotal}];
+  if (RECENT_META && RECENT_META.count > 0) {
+    all.push({name:RECENT_CATEGORY, label:'最近更新', count:RECENT_META.count, isRecent:true, dateShort:String(RECENT_META.date || '').slice(5)});
+  }
+  all.push({name:FAV_CATEGORY, label:'我的收藏', count:favSet.size, isFav:true});
+  all = all.concat(CATS.map(function(c){
     var ct = state.src ? (catCounts.get(c.name) || 0) : Number(c.count || 0);
     return {name:c.name, count:ct};
   }));
   for (var ci = 0; ci < all.length; ci++) {
     var item = all[ci];
-    if (item.name && !item.isFav && !item.count && state.cat !== item.name) continue;
+    if (item.name && !item.isFav && !item.isRecent && !item.count && state.cat !== item.name) continue;
     var button = document.createElement('button');
     button.type = 'button';
-    button.className = 'tab' + (item.isFav ? ' is-fav-tab' : '') + (state.cat === item.name ? ' on' : '');
+    button.className = 'tab' + (item.isFav ? ' is-fav-tab' : '') + (item.isRecent ? ' is-recent-tab' : '') + (state.cat === item.name ? ' on' : '');
     button.dataset.cat = item.name;
     button.setAttribute('aria-pressed', state.cat === item.name ? 'true' : 'false');
     var dot = document.createElement('span'); dot.className = 'dot'; dot.setAttribute('aria-hidden', 'true');
     var nm = document.createElement('span'); nm.className = 'nm'; nm.textContent = item.label || item.name || '全部';
-    var ct = document.createElement('span'); ct.className = 'ct'; ct.textContent = formatCount(item.count);
+    if (item.isRecent && item.dateShort) {
+      var dp = document.createElement('span'); dp.className = 'tab-date-pill'; dp.textContent = item.dateShort;
+      nm.appendChild(dp);
+    }
+    var ct = document.createElement('span'); ct.className = 'ct'; ct.textContent = (item.isRecent ? '+' : '') + formatCount(item.count);
     button.append(dot, nm, ct);
     catsEl.appendChild(button);
   }
@@ -1824,7 +1857,9 @@ function baseFilter(){
   for (var i = 0; i < W.length; i++) {
     var work = W[i];
     if (src && work.source !== src) continue;
-    if (cat && work.category !== cat) continue;
+    if (cat === RECENT_CATEGORY) {
+      if (!RECENT_META || work.date !== RECENT_META.date) continue;
+    } else if (cat && work.category !== cat) continue;
     if (sub && work.subcategory !== sub) continue;
     if (model && work.model !== model) continue;
     if (groups.length && !textMatchesGroups(workText(work), groups)) continue;
@@ -1866,7 +1901,7 @@ function legacyCopy(text){
 }
 function neededPromptShards(){
   return PROMPT_SHARDS.filter(function(s){
-    if (state.cat && state.cat !== FAV_CATEGORY && s.cat !== state.cat) return false;
+    if (state.cat && state.cat !== FAV_CATEGORY && state.cat !== RECENT_CATEGORY && s.cat !== state.cat) return false;
     if (state.src && s.source && s.source !== state.src) return false;
     return true;
   });
@@ -2041,6 +2076,10 @@ function cardFor(work, idx){
   img.src = assetPath(work.thumb);
   media.appendChild(img);
   var badges = document.createElement('span'); badges.className = 'badges';
+  if (RECENT_META && work.date === RECENT_META.date) {
+    var nb = document.createElement('span'); nb.className = 'new-badge'; nb.textContent = 'NEW';
+    badges.appendChild(nb);
+  }
   var no = document.createElement('span'); no.className = 'no'; no.textContent = String(work.seq).padStart(3, '0');
   badges.appendChild(no);
   var extraCount = Array.isArray(work.extraImages) ? work.extraImages.length : 0;
@@ -2197,11 +2236,11 @@ function syncUrl(push){
   var url = new URL(window.location.href);
   url.search = '';
   if (state.q) url.searchParams.set('q', state.q);
-  if (state.cat) url.searchParams.set('cat', state.cat === FAV_CATEGORY ? 'fav' : state.cat);
+  if (state.cat) url.searchParams.set('cat', state.cat === FAV_CATEGORY ? 'fav' : state.cat === RECENT_CATEGORY ? 'recent' : state.cat);
   if (state.sub) url.searchParams.set('sub', state.sub);
   if (state.src) url.searchParams.set('src', state.src);
   if (state.model) url.searchParams.set('model', state.model);
-  if (state.sort === 'seq' || state.sort === 'hot') url.searchParams.set('sort', state.sort);
+  if (state.sort === 'seq' || state.sort === 'hot' || state.sort === 'newest') url.searchParams.set('sort', state.sort);
   if (state.tags.size) url.searchParams.set('tags', Array.from(state.tags).join(','));
   var next = url.pathname + (url.search ? url.search : '') + url.hash;
   if (next === window.location.pathname + window.location.search + window.location.hash) return;
@@ -2214,11 +2253,11 @@ function readUrl(){
   var wantedSrc = params.get('src') || '';
   state.src = (wantedSrc === 'curated' || wantedSrc === 'opennana') ? wantedSrc : '';
   var wantedCat = params.get('cat') || '';
-  state.cat = wantedCat === 'fav' ? FAV_CATEGORY : (CATS.some(function(item){ return item.name === wantedCat; }) ? wantedCat : '');
+  state.cat = wantedCat === 'fav' ? FAV_CATEGORY : wantedCat === 'recent' ? RECENT_CATEGORY : (CATS.some(function(item){ return item.name === wantedCat; }) ? wantedCat : '');
   state.sub = params.get('sub') || '';
   state.model = params.get('model') || '';
   var wantedSort = params.get('sort') || '';
-  state.sort = (wantedSort === 'seq' || wantedSort === 'hot') ? wantedSort : 'shuffle';
+  state.sort = (wantedSort === 'seq' || wantedSort === 'hot' || wantedSort === 'newest') ? wantedSort : 'shuffle';
   state.tags.clear();
   if (state.cat === SEXY_CATEGORY) {
     var valid = new Set();

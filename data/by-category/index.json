@@ -2,31 +2,31 @@
  {
   "name": "人像写真",
   "slug": "portrait",
-  "count": 2569,
+  "count": 2592,
   "file": "portrait.json"
  },
  {
   "name": "海报设计",
   "slug": "poster",
-  "count": 1138,
+  "count": 1165,
   "file": "poster.json"
  },
  {
   "name": "动漫二次元",
   "slug": "anime",
-  "count": 1409,
+  "count": 1425,
   "file": "anime.json"
  },
  {
   "name": "随手拍",
   "slug": "snapshot",
-  "count": 558,
+  "count": 560,
   "file": "snapshot.json"
  },
  {
   "name": "插画艺术",
   "slug": "illustration",
-  "count": 476,
+  "count": 505,
   "file": "illustration.json"
  },
  {
@@ -38,13 +38,13 @@
  {
   "name": "产品电商",
   "slug": "product",
-  "count": 148,
+  "count": 154,
   "file": "product.json"
  },
  {
   "name": "建筑空间",
   "slug": "architecture",
-  "count": 37,
+  "count": 42,
   "file": "architecture.json"
  },
  {
@@ -56,7 +56,7 @@
  {
   "name": "游戏",
   "slug": "game",
-  "count": 89,
+  "count": 104,
   "file": "game.json"
  },
  {
